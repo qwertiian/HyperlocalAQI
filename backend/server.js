@@ -1991,7 +1991,7 @@ app.get("/api/aqi/interpolate", async (req, res) => {
     fusion: { groundKrigedAqi: groundAqi, cams24hAqi: sat24, camsAdjustedAqi: modelAdj, alphaGround: Number(alpha.toFixed(3)), fused24hAqi: fused24, spotAqi: finalAqi },
     pollutants: { pm25, pm10, no2, so2 },
     hourlySeries: anchorSeries(liveAir, finalAqi),
-    source: `Live CPCB stations (data.gov.in) + Ordinary Kriging${liveAir ? " + CAMS via Open-Meteo" : ""}`,
+    source: `Live CPCB stations (${/OpenAQ/.test(liveStatus.sourceLabel || "") ? "via OpenAQ relay" : "data.gov.in"}) + Ordinary Kriging${liveAir ? " + CAMS via Open-Meteo" : ""}`,
     atmosphericPhysicsApplied: physicsApplied,
     sourceAttribution: attribution.attributionPct,
     sourceContributions: attribution.contributions,
