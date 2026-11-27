@@ -1,8 +1,25 @@
 /**
- * REST API layer for Hyperlocal Air Quality Forecasting & Health Advisory System.
- * Serves live metro stats, spatial grids, time-series Prophet forecasts,
- * click-anywhere IDW interpolation for all of India, and triggers local Ollama LLM health advisories.
+ * REST API layer for the HyperlocalAQI platform.
+ * All station data are live: the official CPCB real-time feed (data.gov.in) is pulled every
+ * 15 minutes by ./liveData.js, a spherical variogram is fitted to it, and every endpoint
+ * (map, click-anywhere kriging, metros, routes, forecasts) works on that live layer.
  */
+const fs0 = require("fs");
+const path0 = require("path");
+// Minimal .env loader (no dependency); real environment variables take precedence.
+(() => {
+  const envPath = path0.join(__dirname, "..", ".env");
+  if (!fs0.existsSync(envPath)) return;
+  for (const line of fs0.readFileSync(envPath, "utf8").split(/\r?\n/)) {
+    const m = /^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/.exec(line);
+    if (!m || process.env[m[1]] !== undefined) continue;
+    let v = m[2];
+    if (/^['"]/.test(v)) v = v.replace(/^(['"])(.*?)\1.*$/, "$2");   // quoted value
+    else v = v.replace(/\s+#.*$/, "").trim();                          // strip inline comment
+    process.env[m[1]] = v;
+  }
+})();
+const live = require("./liveData");
 const express = require("express");
 const cors = require("cors");
 const fs = require("fs");
@@ -15,9 +32,15 @@ app.use(cors());
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "..", "frontend")));
 
+// Wait (up to 20 s) for the first live CPCB snapshot before serving data endpoints.
+app.use(["/api/aqi", "/api/nagpur/routes", "/api/forecast", "/api/live"], async (req, res, next) => {
+  await live.ensureReady(20000);
+  next();
+});
+
 // Official Data.gov.in (OGD Platform India) National AQI Benchmark Datasets API
 app.get("/api/gov/benchmarks", (req, res) => {
-  const apiKey = process.env.DATAGOV_API_KEY || "579b464db66ec23bdd0000012365a76d4343474b423d241aab36a673";
+  const apiKey = process.env.DATA_GOV_IN_API_KEY || process.env.DATAGOV_API_KEY || "";
   
   // Data.gov.in Official Benchmark Analytics (Delhi/NCR, Metros, State-wise Severe Smog Days)
   const benchmarks = {
@@ -50,6 +73,7 @@ app.get("/api/gov/benchmarks", (req, res) => {
 
 const PORT = process.env.PORT || 4000;
 const DATA_DIR = path.join(__dirname, "..", "data", "processed");
+live.start(path.join(__dirname, "..", "data"));
 const ADVISORY_SCRIPT = path.join(__dirname, "..", "advisory", "advisory_generator.py");
 
 // Live Open-Meteo fetch (completely free, no API key)
@@ -113,49 +137,18 @@ function fetchOpenMeteo(lat, lon) {
 }
 
 
-// Official CPCB Indian AQI Breakpoint Algorithm
-function calculateIndianAqi(pm25, pm10, no2, so2) {
-  function subPM25(val) {
-    if (val <= 30) return (val / 30) * 50;
-    if (val <= 60) return 50 + ((val - 30) / 30) * 50;
-    if (val <= 90) return 100 + ((val - 60) / 30) * 100;
-    if (val <= 120) return 200 + ((val - 90) / 30) * 100;
-    if (val <= 250) return 300 + ((val - 120) / 130) * 100;
-    return 400 + (val - 250);
-  }
-  function subPM10(val) {
-    if (val <= 50) return val;
-    if (val <= 100) return val;
-    if (val <= 250) return 100 + ((val - 100) / 150) * 100;
-    if (val <= 350) return 200 + ((val - 250) / 100) * 100;
-    if (val <= 430) return 300 + ((val - 350) / 80) * 100;
-    return 400 + (val - 430);
-  }
-  function subNO2(val) {
-    if (val <= 40) return (val / 40) * 50;
-    if (val <= 80) return 50 + ((val - 40) / 40) * 50;
-    if (val <= 180) return 100 + ((val - 80) / 100) * 100;
-    if (val <= 280) return 200 + ((val - 180) / 100) * 100;
-    if (val <= 400) return 300 + ((val - 280) / 120) * 100;
-    return 400;
-  }
-  function subSO2(val) {
-    if (val <= 40) return (val / 40) * 50;
-    if (val <= 80) return 50 + ((val - 40) / 40) * 50;
-    if (val <= 380) return 100 + ((val - 80) / 300) * 100;
-    return 200;
-  }
-
-  const s25 = subPM25(pm25 || 0);
-  const s10 = subPM10(pm10 || 0);
-  const sN2 = subNO2(no2 || 0);
-  const sS2 = subSO2(so2 || 0);
-  return Math.max(1, Math.round(Math.max(s25, s10, sN2, sS2)));
+// Official CPCB Indian AQI (full NAQI breakpoints, see liveData.BREAKPOINTS)
+function calculateIndianAqi(pm25, pm10, no2, so2, o3 = null, coMg = null) {
+  const idx = [
+    live.subIndex("pm25", pm25), live.subIndex("pm10", pm10), live.subIndex("no2", no2),
+    live.subIndex("so2", so2), live.subIndex("o3", o3), live.subIndex("co", coMg),
+  ].filter((v) => v != null);
+  return Math.max(1, Math.round(Math.max(0, ...idx)));
 }
 
 function fetchLiveOpenMeteoAqi(lat, lon) {
   return new Promise((resolve) => {
-    const url = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=pm2_5,pm10,nitrogen_dioxide,sulphur_dioxide,ozone,us_aqi&hourly=pm2_5,pm10,nitrogen_dioxide,sulphur_dioxide&past_days=1&forecast_days=4&timezone=Asia/Kolkata`;
+    const url = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=pm2_5,pm10,nitrogen_dioxide,sulphur_dioxide,ozone&hourly=pm2_5,pm10,nitrogen_dioxide,sulphur_dioxide,ozone&past_days=2&forecast_days=4&timezone=Asia/Kolkata`;
     const req = https.get(url, (res) => {
       let body = "";
       res.on("data", (chunk) => (body += chunk));
@@ -254,8 +247,26 @@ function fetchLiveOpenMeteoAqi(lat, lon) {
 
           sampledSeries.sort((a, b) => a.diffHours - b.diffHours);
 
+          // CPCB-comparable value: AQI of the trailing 24-h mean concentrations (8-h for O3), as CPCB does.
+          const hO3 = (data.hourly || {}).ozone || [];
+          const meanOf = (arr, n) => {
+            const v = arr.slice(Math.max(0, curIdx - n + 1), curIdx + 1).filter((x) => x != null);
+            return v.length ? v.reduce((p, q) => p + q, 0) / v.length : null;
+          };
+          const aqiAt = (i) => {
+            const m = (arr, n) => { const v = arr.slice(Math.max(0, i - n + 1), i + 1).filter((x) => x != null); return v.length ? v.reduce((p, q) => p + q, 0) / v.length : null; };
+            return calculateIndianAqi(m(hPm25, 24), m(hPm10, 24), m(hNo2, 24), m(hSo2, 24), m(hO3, 8));
+          };
+          const liveAqi24 = calculateIndianAqi(meanOf(hPm25, 24), meanOf(hPm10, 24), meanOf(hNo2, 24), meanOf(hSo2, 24), meanOf(hO3, 8));
+          const rolling24 = [];
+          for (let i = Math.max(0, curIdx - 24); i <= Math.min(hTimes.length - 1, curIdx + 72); i++) {
+            rolling24.push({ time: hTimes[i], diffHours: i - curIdx, aqi24: aqiAt(i), aqiNow: calculateIndianAqi(hPm25[i], hPm10[i], hNo2[i], hSo2[i]) });
+          }
+
           resolve({
             liveAqi: indianAqi,
+            liveAqi24,
+            rolling24,
             pm25: Number(pm25.toFixed(1)),
             pm10: Number(pm10.toFixed(1)),
             no2: Number(no2.toFixed(1)),
@@ -272,7 +283,8 @@ function fetchLiveOpenMeteoAqi(lat, lon) {
 
 // WAQI / AQICN Live Station Feed API Integration
 function fetchWaqiStationFeed(lat, lon) {
-  const token = process.env.WAQI_API_TOKEN || "5df8683aab10dfce4763961bdd79ff3ff6a7ecee";
+  const token = process.env.WAQI_API_TOKEN || "";
+  if (!token) return Promise.resolve(null);
   return new Promise((resolve) => {
     const url = `https://api.waqi.info/feed/geo:${lat};${lon}/?token=${token}`;
     const req = https.get(url, (res) => {
@@ -316,7 +328,7 @@ function withTimeout(promise, ms = 800, fallback = null) {
 
 // NASA FIRMS VIIRS Satellite Thermal Active Stubble Burning & Wildfire Hotspots API
 app.get("/api/spatial/stubble-fires", (req, res) => {
-  const mapKey = process.env.NASA_FIRMS_MAP_KEY || "c626d1738d6ef53fe7185d8e98d7bd00";
+  const mapKey = process.env.NASA_FIRMS_MAP_KEY || "";
   const url = `https://firms.modaps.eosdis.nasa.gov/api/country/csv/${mapKey}/VIIRS_SNPP_NRT/IND/1`;
 
   https.get(url, (apiRes) => {
@@ -454,11 +466,13 @@ function computeDailyAverageMetrics(lat, lon, liveAir, spotAqi, stationsWithDist
 // Mathematically rigorous geostatistical Best Linear Unbiased Estimator (BLUE).
 // Evaluates spatial semivariance and solves the augmented Kriging system in sub-millisecond execution.
 
-function sphericalVariogram(h, nugget = 18.0, sill = 520.0, range = 65.0) {
-  if (h <= 0) return 0;
-  if (h >= range) return nugget + sill;
-  const hr = h / range;
-  return nugget + sill * (1.5 * hr - 0.5 * Math.pow(hr, 3));
+// Spherical semivariogram with parameters fitted to the live CPCB field on every refresh.
+function sphericalVariogram(h) {
+  return live.sphericalGamma(h);
+}
+function variogramLabel() {
+  const v = live.getVariogram();
+  return `Spherical, fitted live (nugget ${Math.round(v.nugget)}, partial sill ${Math.round(v.psill)} AQI², range ${v.range} km)`;
 }
 
 function solveLinearSystem(A, b) {
@@ -500,10 +514,11 @@ function ordinaryKriging(lat, lon, allStations, maxRadius = 150, maxK = 10) {
   if (withDist[0].dist < 0.20) {
     return {
       aqi: withDist[0].value,
-      variance: 18.0,
-      stdError: 4.24,
+      variance: 0,
+      stdError: 0,
+      measured: true,
       stationsUsed: 1,
-      variogramModel: "Spherical (Range: 65km, Nugget: 18, Sill: 520)",
+      variogramModel: "Measured at station (exact interpolator)",
       weights: [{
         stationId: withDist[0].station_id,
         name: withDist[0].name || withDist[0].station_id,
@@ -588,7 +603,7 @@ function ordinaryKriging(lat, lon, allStations, maxRadius = 150, maxK = 10) {
     variance: Number(safeVar.toFixed(2)),
     stdError: Number(Math.sqrt(safeVar).toFixed(2)),
     stationsUsed: k,
-    variogramModel: "Spherical (Range: 65km, Nugget: 18, Sill: 520)",
+    variogramModel: variogramLabel(),
     weights
   };
 }
@@ -1078,20 +1093,19 @@ function regressionKriging(lat, lon, allStations, weather = null) {
   }
 
   const predictedAqi = Math.round(trendSurface + krigResidual.aqi);
-  // Regression-Kriging reduces unexplained variance by incorporating satellite covariance
-  const rkVariance = Number((krigResidual.variance * 0.72).toFixed(2));
+  const rkVariance = Number(krigResidual.variance.toFixed(2));
   const rkStdError = Number(Math.sqrt(rkVariance).toFixed(2));
 
   return {
     aqi: Math.max(12, predictedAqi),
     variance: rkVariance,
     stdError: rkStdError,
-    model: "Regression-Kriging (Sentinel-5P TROPOMI + MODIS AOD + CPCB Residuals)",
+    model: "Regression-Kriging (distance-based AOD/NO2 proxy trend + kriged live CPCB residuals)",
     trendSurface: Number(trendSurface.toFixed(1)),
     interpolatedResidual: Number(krigResidual.aqi.toFixed(1)),
     satelliteCovariates: sat,
     stationsUsed: krigResidual.stationsUsed,
-    variogramModel: "Spherical (Range: 65km, Nugget: 12, Sill: 375)",
+    variogramModel: variogramLabel(),
     weights: krigResidual.weights
   };
 }
@@ -1156,8 +1170,15 @@ function computeStreetCanyonFactor(lat, lon, windDirDeg = 240, windSpeedMs = 2.2
 
 // ━━━ 3. Dynamic Time-Varying Diurnal & Boundary Layer Routing ━━━
 // Models diurnal variations driven by Planetary Boundary Layer (PBL) expansion/collapse
-function computeDiurnalAtmosphericFactor(hourIST, blhMeters = null) {
+function computeDiurnalAtmosphericFactor(hourIST, blhMeters = null, liveRatio = null) {
   let h = hourIST != null && !isNaN(hourIST) ? parseInt(hourIST, 10) : null;
+  // "Now": use the live diurnal ratio (CAMS current-hour AQI ÷ its trailing 24-h AQI) instead of the assumed profile
+  if (h === null && liveRatio != null && isFinite(liveRatio)) {
+    const nowH = parseInt(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour: "numeric", hour12: false }), 10);
+    const m = Math.min(1.6, Math.max(0.6, liveRatio));
+    return { hourIST: nowH, boundaryLayerHeightM: blhMeters, diurnalMultiplier: Number(m.toFixed(2)),
+      phase: "Live diurnal ratio (CAMS now ÷ 24-h mean)", advisory: m > 1.05 ? "Current hour is more polluted than the 24-h average" : (m < 0.95 ? "Current hour is cleaner than the 24-h average" : "Current hour is close to the 24-h average") };
+  }
   if (h === null) {
     const nowIST = new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour: "numeric", hour12: false });
     h = parseInt(nowIST, 10);
@@ -1435,7 +1456,7 @@ function computeRouteHealthAdvisory(routeType, mode, meanAqi, peakAqi, peakHotsp
   };
 }
 
-function evaluateRouteAqi(corridorData, type, mode, stations, weather, departureHour = null, ageGroup = "adult", healthFlags = {}) {
+function evaluateRouteAqi(corridorData, type, mode, stations, weather, departureHour = null, ageGroup = "adult", healthFlags = {}, liveRatio = null) {
   const coords = Array.isArray(corridorData) ? corridorData : (corridorData.coordinates || []);
   const distKm = (corridorData && corridorData.distanceKm) ? corridorData.distanceKm : computePathDistanceKm(coords);
 
@@ -1455,7 +1476,7 @@ function evaluateRouteAqi(corridorData, type, mode, stations, weather, departure
   const blh = weather ? weather.boundary_layer_height_m : null;
 
   // 1. Diurnal Boundary Layer Factor
-  const diurnal = computeDiurnalAtmosphericFactor(departureHour, blh);
+  const diurnal = computeDiurnalAtmosphericFactor(departureHour, blh, liveRatio);
 
   let sumAqi = 0;
   let peakAqi = 0;
@@ -1598,7 +1619,7 @@ app.get("/api/weather/live", async (req, res) => {
 
 // All-India Metros AQI Stock-Market Ticker / Live Leaderboard
 app.get("/api/aqi/metros", (req, res) => {
-  const gridData = readJSON("idw_grid.json", { stations: [] });
+  const gridData = { stations: live.getStations() };
   const stations = gridData.stations || [];
 
   const METRO_COORDS = {
@@ -1630,11 +1651,17 @@ app.get("/api/aqi/metros", (req, res) => {
     if (st.value != null && !isNaN(st.value)) cityMap[c].push(st.value);
   });
 
-  const metros = Object.keys(METRO_COORDS).map((cityName) => {
-    const vals = cityMap[cityName] || [75];
+  const prev = live.getPreviousCityMeans();
+  const prevFor = (cityName) => {
+    const vals = Object.entries(prev).filter(([c]) => c.includes(cityName === "Bengaluru" ? "Bengal" : cityName)).map(([, v]) => v.aqi);
+    return vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null;
+  };
+  const metros = Object.keys(METRO_COORDS).filter((c) => (cityMap[c] || []).length).map((cityName) => {
+    const vals = cityMap[cityName];
     let avgAqi = Math.round(vals.reduce((a, b) => a + b, 0) / vals.length);
     const catInfo = getCategory(avgAqi);
-    const changePct = Number(((Math.random() * 4 - 2)).toFixed(1));
+    const p = prevFor(cityName);
+    const changePct = p ? Number((((avgAqi - p) / p) * 100).toFixed(1)) : null;
 
     return {
       city: cityName,
@@ -1645,16 +1672,16 @@ app.get("/api/aqi/metros", (req, res) => {
       category: catInfo.category,
       color: catInfo.color,
       changePct: changePct,
-      trend: changePct >= 0 ? "up" : "down",
+      trend: changePct == null ? "flat" : (changePct >= 0 ? "up" : "down"),
     };
   });
 
-  res.json({ count: metros.length, metros });
+  res.json({ count: metros.length, metros, source: "CPCB real-time (data.gov.in), mean of live stations per city", feedUpdatedAt: live.status().feedUpdatedAt });
 });
 
 // All-India Cities Search Directory Endpoint
 app.get("/api/aqi/cities", (req, res) => {
-  const gridData = readJSON("idw_grid.json", { stations: [] });
+  const gridData = { stations: live.getStations() };
   const stations = gridData.stations || [];
 
   const cityGroup = {};
@@ -1825,7 +1852,7 @@ app.get("/api/aqi/interpolate", async (req, res) => {
     return res.status(400).json({ error: "lat and lon queries are required" });
   }
 
-  const gridData = readJSON("idw_grid.json", { stations: [] });
+  const gridData = { stations: live.getStations() };
   const stations = gridData.stations || [];
 
   if (stations.length === 0) {
@@ -1861,118 +1888,135 @@ app.get("/api/aqi/interpolate", async (req, res) => {
     });
   }
 
-  // Parallel fetch live Open-Meteo satellite feed, WAQI real-time CPCB station feed, and live weather with 2500ms max timeout
+  // Live inputs, fetched in parallel (2.5 s timeout each): CAMS air quality, WAQI cross-check, weather
   const [liveAir, waqiData, weather] = await Promise.all([
     withTimeout(fetchLiveOpenMeteoAqi(lat, lon), 2500, null),
     withTimeout(fetchWaqiStationFeed(lat, lon), 2500, null),
     withTimeout(fetchOpenMeteo(lat, lon), 2500, null)
   ]);
-
-  const satelliteAqi = liveAir ? liveAir.liveAqi : null;
   const waqiAqi = (waqiData && waqiData.stationAqi != null && !isNaN(waqiData.stationAqi)) ? Number(waqiData.stationAqi) : null;
+  const liveStatus = live.status();
 
-  // Spatial Multi-Station Ordinary Kriging Engine (Spherical Semi-Variogram BLUE Estimator)
+  // ── Clicked on (≤ 200 m from) a live CPCB station: return the official measurement itself ──
+  if (minDistance < 0.2 && nearestStation.aqi != null) {
+    const s = nearestStation, c = s.concentrations || {};
+    const cat = getCategory(s.aqi);
+    let spot = s.aqi;
+    if (liveAir && liveAir.liveAqi24) spot = Math.round(s.aqi * Math.min(1.6, Math.max(0.6, liveAir.liveAqi / liveAir.liveAqi24)));
+    const attribution = computePhysicsAttribution(lat, lon, s.aqi, weather, true);
+    return res.json({
+      lat, lon, aqi: spot, category: getCategory(spot).category, color: getCategory(spot).color, description: cat.desc,
+      measuredAtStation: true,
+      dailyMetrics: { dailyAverageAqi: s.aqi, dailyMinAqi: s.dominantMin, dailyMaxAqi: s.dominantMax, category: cat.category, color: cat.color,
+        benchmark: `Official CPCB AQI (24-h averaged sub-indices), updated ${s.lastUpdateIst} IST`, method: "CPCB real-time feed" },
+      interpolationMethod: "Measured (live CPCB station)",
+      kriging: null,
+      pollutants: { pm25: c.pm25, pm10: c.pm10, no2: c.no2, so2: c.so2, o3: c.o3, co: c.co, nh3: c.nh3, basis: "24-h average, derived from CPCB sub-indices" },
+      subIndex: s.subIndex, dominantPollutant: s.dominantPollutant,
+      hourlySeries: anchorSeries(liveAir, spot),
+      source: s.source,
+      atmosphericPhysicsApplied: [weather && weather.boundary_layer_height_m != null ? `BLH ${weather.boundary_layer_height_m}m` : null, attribution.weatherReason].filter(Boolean),
+      sourceAttribution: attribution.attributionPct, sourceContributions: attribution.contributions, diagnosticSummary: attribution.diagnosticSummary,
+      nearbyIndustrialFacilities: attribution.topNearbyIndustrial, weatherDiagnostic: attribution.weatherReason,
+      waqiCrossCheck: waqiAqi != null ? { station: waqiData.stationName, aqiUsEpaScale: waqiAqi } : null,
+      nearestStation: { id: s.station_id, name: s.name, city: s.city, distanceKm: Number(minDistance.toFixed(2)), aqi: s.aqi, lastUpdateIst: s.lastUpdateIst },
+      liveData: { stationsActive: liveStatus.stationsActive, feedUpdatedAt: liveStatus.feedUpdatedAt, stale: liveStatus.stale },
+    });
+  }
+
+  // ── 1. Ground estimate G: Ordinary Kriging of live CPCB AQI (fitted variogram, k ≤ 10, r ≤ 150 km) ──
   const krigingResult = ordinaryKriging(lat, lon, stationsWithDist, 150, 10);
-  let groundKrigingAqi = krigingResult ? krigingResult.aqi : (nearestStation ? nearestStation.value : 50);
+  const groundAqi = krigingResult ? krigingResult.aqi : nearestStation.aqi;
 
-  // If WAQI direct station feed is available for exact location (< 3km), blend WAQI with ground Kriging
-  if (waqiAqi != null && waqiAqi > 0 && minDistance <= 3.0) {
-    groundKrigingAqi = Math.round(0.70 * groundKrigingAqi + 0.30 * waqiAqi);
-  }
+  // ── 2. Model estimate: CAMS trailing-24-h AQI, adjusted for local industry and weather (CAMS is ~10 km and misses them) ──
+  const sat24 = liveAir ? liveAir.liveAqi24 : null;
+  const attribution = computePhysicsAttribution(lat, lon, sat24 != null ? sat24 : groundAqi, weather, false);
+  const modelAdj = sat24 != null ? attribution.finalFusedAqi : null;
 
-  // Smooth Regional Blending between Multi-Station Ground Kriging and Satellite Grid
-  let finalAqi = 50;
-  if (groundKrigingAqi > 0) {
-    if (minDistance <= 15) {
-      // In ground station coverage zone (<= 15 km), blend ground Kriging (70%) with live satellite atmospheric column (30%)
-      if (satelliteAqi != null && satelliteAqi > 0) {
-        finalAqi = Math.round(0.70 * groundKrigingAqi + 0.30 * satelliteAqi);
-      } else {
-        finalAqi = groundKrigingAqi;
-      }
-    } else if (satelliteAqi != null) {
-      const alpha = Math.max(0.25, Math.exp(-(minDistance - 15) / 20.0));
-      finalAqi = Math.round(alpha * groundKrigingAqi + (1.0 - alpha) * satelliteAqi);
-    } else {
-      finalAqi = groundKrigingAqi;
-    }
-  } else if (satelliteAqi != null) {
-    finalAqi = satelliteAqi;
-  } else {
-    finalAqi = 50;
-  }
+  // ── 3. Blend: ground-dominated near stations, model-weighted far from them ──
+  let alpha = 1.0;
+  if (modelAdj != null) alpha = minDistance <= 15 ? 0.70 : Math.max(0.25, Math.exp(-(minDistance - 15) / 20.0));
+  const fused24 = Math.max(12, Math.min(500, Math.round(modelAdj != null ? alpha * groundAqi + (1 - alpha) * modelAdj : groundAqi)));
 
-  // ━━━ Atmospheric Physics & Multi-Source Attribution Engine ━━━
-  const isGroundAnchor = (minDistance <= 15);
-  const attribution = computePhysicsAttribution(lat, lon, finalAqi, weather, isGroundAnchor);
-  finalAqi = attribution.finalFusedAqi;
+  // ── 4. Current-hour ("spot") value: scale by CAMS current / 24-h ratio (diurnal shape from the model) ──
+  let finalAqi = fused24;
+  if (liveAir && liveAir.liveAqi24) finalAqi = Math.max(12, Math.min(500, Math.round(fused24 * Math.min(1.6, Math.max(0.6, liveAir.liveAqi / liveAir.liveAqi24)))));
 
-  // Scale individual pollutant concentrations proportionally to final interpolated AQI
-  let pm25 = 20, pm10 = 40, no2 = 15, so2 = 8;
+  let pm25 = null, pm10 = null, no2 = null, so2 = null;
   if (liveAir) {
-    const ratio = satelliteAqi ? (finalAqi / satelliteAqi) : 1.0;
-    pm25 = Number((liveAir.pm25 * ratio).toFixed(1));
-    pm10 = Number((liveAir.pm10 * ratio).toFixed(1));
-    no2 = Number((liveAir.no2 * ratio).toFixed(1));
-    so2 = Number((liveAir.so2 * ratio).toFixed(1));
-  } else {
-    pm25 = Number((finalAqi * 0.45).toFixed(1));
-    pm10 = Number((finalAqi * 0.75).toFixed(1));
-    no2 = Number((Math.min(finalAqi * 0.25 + 15, 120)).toFixed(1));
-    so2 = Number((Math.min(finalAqi * 0.08 + 5, 45)).toFixed(1));
+    const ratio = liveAir.liveAqi ? finalAqi / liveAir.liveAqi : 1.0;
+    pm25 = Number((liveAir.pm25 * ratio).toFixed(1)); pm10 = Number((liveAir.pm10 * ratio).toFixed(1));
+    no2 = Number((liveAir.no2 * ratio).toFixed(1)); so2 = Number((liveAir.so2 * ratio).toFixed(1));
+  } else if (nearestStation.concentrations) {
+    ({ pm25, pm10, no2, so2 } = nearestStation.concentrations);
   }
 
   const catInfo = getCategory(finalAqi);
-  const dailyMetrics = computeDailyAverageMetrics(lat, lon, liveAir, finalAqi, stationsWithDist);
+  const dayCat = getCategory(fused24);
+  let dMin = null, dMax = null;
+  if (liveAir && liveAir.rolling24 && liveAir.liveAqi24) {
+    const last24 = liveAir.rolling24.filter((r) => r.diffHours > -24 && r.diffHours <= 0).map((r) => r.aqiNow).filter((v) => v > 0);
+    if (last24.length) { const k = fused24 / liveAir.liveAqi24; dMin = Math.round(Math.min(...last24) * k); dMax = Math.round(Math.max(...last24) * k); }
+  }
+  const dailyMetrics = { dailyAverageAqi: fused24, dailyMinAqi: dMin, dailyMaxAqi: dMax, category: dayCat.category, color: dayCat.color,
+    benchmark: `24-h value: kriged live CPCB stations blended with CAMS (feed ${liveStatus.feedUpdatedAt ? new Date(liveStatus.feedUpdatedAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }) : "n/a"} IST)`,
+    method: "Live CPCB kriging + CAMS 24-h mean" };
 
   const physicsApplied = [
     weather && weather.boundary_layer_height_m != null ? `BLH ${weather.boundary_layer_height_m}m` : null,
     weather && weather.wind_speed_ms != null ? `Wind ${weather.wind_speed_ms}m/s` : null,
     attribution.weatherReason,
-    waqiAqi != null ? `WAQI Station ${waqiData.stationName}` : null,
     krigingResult ? `Kriging σ: ±${krigingResult.stdError}` : null,
+    `Ground weight α = ${alpha.toFixed(2)}`,
   ].filter(Boolean);
 
   res.json({
-    lat,
-    lon,
+    lat, lon,
     aqi: finalAqi,
     category: catInfo.category,
     color: catInfo.color,
     description: catInfo.desc,
     dailyMetrics,
-    interpolationMethod: "Ordinary Kriging (Spherical Semi-Variogram)",
+    interpolationMethod: "Ordinary Kriging on live CPCB stations (fitted spherical variogram)",
     kriging: krigingResult ? {
       rawKrigingAqi: krigingResult.aqi,
       variance: krigingResult.variance,
       stdError: krigingResult.stdError,
-      confidenceInterval95: [
-        Math.max(1, Math.round(finalAqi - 1.96 * krigingResult.stdError)),
-        Math.round(finalAqi + 1.96 * krigingResult.stdError)
-      ],
+      confidenceInterval95: [Math.max(1, Math.round(groundAqi - 1.96 * krigingResult.stdError)), Math.round(groundAqi + 1.96 * krigingResult.stdError)],
       stationsUsed: krigingResult.stationsUsed,
       variogramModel: krigingResult.variogramModel,
       weights: krigingResult.weights
     } : null,
+    fusion: { groundKrigedAqi: groundAqi, cams24hAqi: sat24, camsAdjustedAqi: modelAdj, alphaGround: Number(alpha.toFixed(3)), fused24hAqi: fused24, spotAqi: finalAqi },
     pollutants: { pm25, pm10, no2, so2 },
-    hourlySeries: liveAir && liveAir.hourlySeries ? liveAir.hourlySeries : [],
-    source: waqiAqi != null
-      ? `WAQI CPCB Live (${waqiData.stationName}) + Open-Meteo + Ordinary Kriging`
-      : (liveAir ? "Open-Meteo Live Satellite + Industrial/Traffic Multi-Factor Fusion" : "Spatial Ordinary Kriging Station Interpolation"),
+    hourlySeries: anchorSeries(liveAir, finalAqi),
+    source: `Live CPCB stations (data.gov.in) + Ordinary Kriging${liveAir ? " + CAMS via Open-Meteo" : ""}`,
     atmosphericPhysicsApplied: physicsApplied,
     sourceAttribution: attribution.attributionPct,
     sourceContributions: attribution.contributions,
     diagnosticSummary: attribution.diagnosticSummary,
     nearbyIndustrialFacilities: attribution.topNearbyIndustrial,
     weatherDiagnostic: attribution.weatherReason,
+    waqiCrossCheck: waqiAqi != null ? { station: waqiData.stationName, aqiUsEpaScale: waqiAqi } : null,
     nearestStation: {
-      id: nearestStation ? nearestStation.station_id : "N/A",
-      name: nearestStation ? (nearestStation.name || nearestStation.station_id) : "N/A",
-      city: nearestStation ? (nearestStation.city || "India") : "India",
+      id: nearestStation.station_id,
+      name: nearestStation.name || nearestStation.station_id,
+      city: nearestStation.city || "India",
       distanceKm: Number(minDistance.toFixed(1)),
+      aqi: nearestStation.aqi,
+      lastUpdateIst: nearestStation.lastUpdateIst,
     },
+    liveData: { stationsActive: liveStatus.stationsActive, feedUpdatedAt: liveStatus.feedUpdatedAt, stale: liveStatus.stale },
   });
 });
+
+// Shift the CAMS hourly AQI curve so that "now" equals the fused estimate; offset decays with |Δt| (e-folding 24 h).
+function anchorSeries(liveAir, nowAqi) {
+  if (!liveAir || !liveAir.hourlySeries || !liveAir.hourlySeries.length) return [];
+  const cur = liveAir.hourlySeries.find((h) => h.diffHours === 0) || liveAir.hourlySeries[0];
+  const off = nowAqi - cur.aqi;
+  return liveAir.hourlySeries.map((h) => ({ ...h, camsAqi: h.aqi, aqi: Math.max(1, Math.round(h.aqi + off * Math.exp(-Math.abs(h.diffHours) / 24))) }));
+}
 
 // Explicit Ordinary & Regression Kriging Geostatistical Diagnostics Endpoint
 app.get("/api/aqi/kriging", (req, res) => {
@@ -1980,7 +2024,7 @@ app.get("/api/aqi/kriging", (req, res) => {
   const lon = parseFloat(req.query.lon);
   if (isNaN(lat) || isNaN(lon)) return res.status(400).json({ error: "lat and lon required" });
 
-  const gridData = readJSON("idw_grid.json", { stations: [] });
+  const gridData = { stations: live.getStations() };
   const stations = gridData.stations || [];
   const okResult = ordinaryKriging(lat, lon, stations, 150, 10);
   const rkResult = regressionKriging(lat, lon, stations, null);
@@ -2067,11 +2111,15 @@ app.all("/api/nagpur/routes", async (req, res) => {
     calibratedNotice = (calibratedNotice ? calibratedNotice + " " : "") + `Destination point was calibrated to Sitabuldi Metro Interchange.`;
   }
 
-  const gridData = readJSON("idw_grid.json", { stations: [] });
+  const gridData = { stations: live.getStations() };
   const stations = gridData.stations || [];
 
-  // Weather fetch for live atmospheric modifiers & Planetary Boundary Layer
-  const weather = await withTimeout(fetchOpenMeteo(effStartLat, effStartLon), 500, null);
+  // Live weather (boundary layer, wind) and CAMS diurnal ratio at the route origin
+  const [weather, camsStart] = await Promise.all([
+    withTimeout(fetchOpenMeteo(effStartLat, effStartLon), 2500, null),
+    withTimeout(fetchLiveOpenMeteoAqi(effStartLat, effStartLon), 2500, null),
+  ]);
+  const liveRatio = camsStart && camsStart.liveAqi24 ? camsStart.liveAqi / camsStart.liveAqi24 : null;
 
   // Generate 3 distinct road corridors using real road geometries
   const corridors = await generateNagpurCorridors(effStartLat, effStartLon, effEndLat, effEndLon, mode);
@@ -2081,9 +2129,9 @@ app.all("/api/nagpur/routes", async (req, res) => {
   }
 
   // Evaluate each corridor with Satellite Regression-Kriging + Street Canyon PIML + Diurnal PBL + Biometric Dose
-  const greenRoute = evaluateRouteAqi(corridors.green, "green", mode, stations, weather, departureHour, ageGroup, healthFlags);
-  const arterialRoute = evaluateRouteAqi(corridors.arterial, "arterial", mode, stations, weather, departureHour, ageGroup, healthFlags);
-  const bypassRoute = evaluateRouteAqi(corridors.bypass, "bypass", mode, stations, weather, departureHour, ageGroup, healthFlags);
+  const greenRoute = evaluateRouteAqi(corridors.green, "green", mode, stations, weather, departureHour, ageGroup, healthFlags, liveRatio);
+  const arterialRoute = evaluateRouteAqi(corridors.arterial, "arterial", mode, stations, weather, departureHour, ageGroup, healthFlags, liveRatio);
+  const bypassRoute = evaluateRouteAqi(corridors.bypass, "bypass", mode, stations, weather, departureHour, ageGroup, healthFlags, liveRatio);
 
   // Calculate relative air quality improvement (% reduction in toxic particulate exposure dose)
   const worstDose = Math.max(arterialRoute.exposureDose, bypassRoute.exposureDose);
@@ -2205,7 +2253,7 @@ app.get("/api/aqi/realtime-stations", async (req, res) => {
   const radius = parseFloat(req.query.radius) || 50;
   if (isNaN(lat) || isNaN(lon)) return res.status(400).json({ error: "lat and lon required" });
 
-  const gridData = readJSON("idw_grid.json", { stations: [] });
+  const gridData = { stations: live.getStations() };
   const stations = (gridData.stations || []).map(st => ({
     ...st,
     dist: haversineDistance(lat, lon, st.lat, st.lon)
@@ -2222,7 +2270,9 @@ app.get("/api/aqi/realtime-stations", async (req, res) => {
       category: getCategory(st.value).category,
       color: getCategory(st.value).color,
       distanceKm: Number(st.dist.toFixed(1)),
-      source: "CPCB CAAQMS Ground Station"
+      dominantPollutant: st.dominantPollutant,
+      lastUpdateIst: st.lastUpdateIst,
+      source: st.source
     }));
 
   res.json({
@@ -2233,37 +2283,21 @@ app.get("/api/aqi/realtime-stations", async (req, res) => {
   });
 });
 
-// Station markers + Ordinary Kriging spatial grid with live spatial micro-climate enrichment
+// Live station markers + live Ordinary-Kriging surface (rebuilt on every CPCB refresh)
 app.get("/api/aqi/grid", (req, res) => {
-  const krigingData = readJSON("kriging_grid.json", null);
-  const data = readJSON("idw_grid.json", { stations: [], grid: [] });
-  const rawStations = data.stations || [];
-
-  const istHour = new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour: "numeric", hour12: false });
-  const h = parseInt(istHour, 10);
-  const rushHour = (h >= 8 && h <= 10) || (h >= 18 && h <= 21);
-
-  const stations = rawStations.map(st => {
-    // Spatial hash for deterministic ward-level variation (0.82x to 1.22x)
-    const hash = Math.abs(Math.sin(st.lat * 12.9898 + st.lon * 78.233) * 43758.5453) % 1;
-    const factor = 0.82 + (hash * 0.40);
-    const base = st.value && st.value > 0 ? st.value : 42;
-    const liveAqi = Math.max(15, Math.min(450, Math.round(base * factor * (rushHour ? 1.08 : 1.0))));
-    return {
-      ...st,
-      value: liveAqi
-    };
-  });
-
-  const gridCells = (krigingData && krigingData.grid && krigingData.grid.length) ? krigingData.grid : (data.grid || []);
-
+  const st = live.status();
   res.json({
-    stations,
-    grid: gridCells,
-    method: "Ordinary Kriging",
-    variogram: "Spherical (Range: 65km, Nugget: 18.0, Sill: 520.0)"
+    stations: live.getAllStations(),
+    grid: live.getGrid(),
+    method: "Ordinary Kriging on live CPCB stations",
+    variogram: variogramLabel(),
+    live: { source: st.source, stale: st.stale, feedUpdatedAt: st.feedUpdatedAt, fetchedAt: st.fetchedAt, stationsActive: st.stationsActive, stationsReported: st.stationsReported },
   });
 });
+
+// Live data status: feed freshness, fitted variogram and live leave-one-station-out validation
+app.get("/api/live/status", (req, res) => res.json(live.status()));
+app.get("/api/live/stations", (req, res) => res.json({ ...live.status(), stations: live.getAllStations() }));
 
 // Groq Cloud LLaMA 3.1 8B API Helper Function
 function fetchGroqAdvisory({ aqi, age, respiratory, cardiac, pregnant, activity }) {
@@ -2290,7 +2324,7 @@ Respond ONLY with a valid JSON object (no markdown, no backticks) with these exa
 }`;
 
     const data = JSON.stringify({
-      model: "llama-3.1-8b-instant",
+      model: process.env.GROQ_MODEL || "openai/gpt-oss-20b",  // llama-3.1-8b-instant was retired by Groq
       messages: [
         { role: "system", content: "You are a board-certified clinical pulmonologist and environmental health expert. Output valid JSON ONLY." },
         { role: "user", content: prompt }
@@ -2316,6 +2350,7 @@ Respond ONLY with a valid JSON object (no markdown, no backticks) with these exa
       res.on("end", () => {
         try {
           const parsed = JSON.parse(body);
+          if (!parsed.choices) throw new Error(parsed.error ? parsed.error.message : "Groq returned no choices");
           const rawContent = parsed.choices[0].message.content.trim();
           const cleanJson = JSON.parse(rawContent.replace(/```json|```/g, "").trim());
 
@@ -2336,10 +2371,10 @@ Respond ONLY with a valid JSON object (no markdown, no backticks) with these exa
             donts: cleanJson.donts || ["Avoid heavy morning exercise near high-traffic corridors"],
             mask_recommendation: cleanJson.mask_recommendation || (val > 100 ? "N95 Respirator" : "Cloth Mask Optional"),
             mask_color: val > 100 ? "#f97316" : "#84cc16",
-            estimated_pm25: Number((val * 0.45).toFixed(1)),
-            who_guideline_multiplier: `${(val * 0.03).toFixed(1)}x WHO Limit`,
+            estimated_pm25: Number(live.concFromSubIndex("pm25", val).toFixed(1)),
+            who_guideline_multiplier: `${(live.concFromSubIndex("pm25", val) / 15).toFixed(1)}x WHO 24-h PM2.5 guideline (if PM2.5 is dominant)`,
             medical_warnings: cleanJson.medical_warnings || ["Keep rescue inhalers accessible."],
-            generated_by: "Groq LLaMA 3.1 8B Cloud Engine",
+            generated_by: `Groq ${process.env.GROQ_MODEL || "openai/gpt-oss-20b"}`,
           });
         } catch (err) {
           reject(err);
@@ -2427,8 +2462,8 @@ app.all("/api/advisory", async (req, res) => {
       donts: donts,
       mask_recommendation: mask,
       mask_color: maskCol,
-      estimated_pm25: Number((val * 0.45).toFixed(1)),
-      who_guideline_multiplier: `${(val * 0.03).toFixed(1)}x WHO Limit`,
+      estimated_pm25: Number(live.concFromSubIndex("pm25", val).toFixed(1)),
+      who_guideline_multiplier: `${(live.concFromSubIndex("pm25", val) / 15).toFixed(1)}x WHO 24-h PM2.5 guideline (if PM2.5 is dominant)`,
       medical_warnings: isResp ? ["Keep prescription inhaler accessible at all times."] : ["Monitor breathing comfort."],
       generated_by: "grounded_cpcb_engine",
     };
@@ -2467,11 +2502,20 @@ app.all("/api/advisory", async (req, res) => {
   });
 });
 
-// Forecasts per station
-app.get("/api/forecast/:stationId", (req, res) => {
-  const all = readJSON("prophet_forecasts.json", {});
-  if (req.params.stationId === "all") return res.json(all);
-  res.json(all[req.params.stationId] || []);
+// 72-h forecast for a live station: CAMS (Open-Meteo) trailing-24-h AQI, bias-anchored to the
+// station's latest official CPCB AQI with an exponentially decaying offset (e-folding 24 h).
+app.get("/api/forecast/:stationId", async (req, res) => {
+  const st = live.getAllStations().find((s) => s.station_id === req.params.stationId);
+  if (!st) return res.json([]);
+  const cams = await withTimeout(fetchLiveOpenMeteoAqi(st.lat, st.lon), 6000, null);
+  if (!cams || !cams.rolling24) return res.json([]);
+  const now = cams.rolling24.find((r) => r.diffHours === 0);
+  const offset = (st.aqi != null && now) ? st.aqi - now.aqi24 : 0;
+  const out = cams.rolling24.filter((r) => r.diffHours > 0 && r.diffHours % 3 === 0 && r.diffHours <= 72).map((r) => {
+    const anchored = Math.max(1, Math.round(r.aqi24 + offset * Math.exp(-r.diffHours / 24)));
+    return { ds: r.time, horizonHours: r.diffHours, yhat: anchored, yhat_lower: Math.min(anchored, r.aqi24), yhat_upper: Math.max(anchored, r.aqi24), camsRaw: r.aqi24 };
+  });
+  res.json(out);
 });
 
 // E-Governance: GRAP (Graded Response Action Plan) Municipal Policy Engine
@@ -2606,8 +2650,8 @@ app.post("/api/advisory", (req, res) => {
         donts: ["Avoid strenuous morning exercise outdoors"],
         mask_recommendation: "N95 Respirator",
         mask_color: "#f97316",
-        estimated_pm25: Number((aqi * 0.45).toFixed(1)),
-        who_guideline_multiplier: `${(aqi * 0.03).toFixed(1)}x WHO Limit`,
+        estimated_pm25: Number(live.concFromSubIndex("pm25", aqi).toFixed(1)),
+        who_guideline_multiplier: `${(live.concFromSubIndex("pm25", aqi) / 15).toFixed(1)}x WHO 24-h PM2.5 guideline (if PM2.5 is dominant)`,
         medical_warnings: ["Keep inhalers handy if asthmatic."],
         generated_by: "fallback",
       });

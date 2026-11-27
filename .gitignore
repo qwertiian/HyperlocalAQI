@@ -38,3 +38,7 @@ Thumbs.db
 # Presentation & generation scripts
 *.pptx
 generate_seminar2_presentation.py
+
+# Live data runtime files (the hourly CSV archive in data/live/archive/ IS committed: it is the evaluation dataset)
+data/live/latest_snapshot.json
+data/live/archive/.last_archived

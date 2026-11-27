@@ -1,0 +1,6 @@
+{
+  "train_rows": 97664,
+  "test_rows": 66418,
+  "rmse_model": 58.00078059669753,
+  "rmse_persistence": 61.471484551214715
+}

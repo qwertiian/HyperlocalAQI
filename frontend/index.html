@@ -768,7 +768,7 @@
   </div>
   <div class="status-badge">
     <div class="pulse-dot"></div>
-    <span id="sysStatus">650 CPCB Real-Time Stations • Spatial AI Fusion</span>
+    <span id="sysStatus">Connecting to live CPCB feed…</span>
   </div>
 </header>
 
@@ -989,17 +989,17 @@
 
         <div style="margin-top:8px; border-top:1px solid rgba(226,232,240,0.8); padding-top:6px; display:flex; justify-content:space-between; align-items:center;">
           <span id="krigingMethodBadge" style="font-size:10px; font-weight:700; color:#059669; background:#ecfdf5; padding:2px 7px; border-radius:6px; border:1px solid rgba(16,185,129,0.3);">
-            📍 Ordinary Kriging (Spherical Variogram)
+            📍 Ordinary Kriging (live-fitted variogram)
           </span>
           <span id="krigingConfidenceBadge" style="font-size:10px; font-weight:700; color:#64748b;">
-            Confidence σ: ±4.2
+            Confidence σ: —
           </span>
         </div>
       </div>
 
       <div class="glass-card">
         <div class="card-title">
-          <span>72-Hour Prophet AI Forecast</span>
+          <span>72-Hour Forecast (CAMS, anchored to live CPCB)</span>
           <span style="color:var(--text-muted); font-size:11px;">Time-Series Trajectory</span>
         </div>
         <div class="chart-wrapper">
@@ -1160,7 +1160,7 @@
       <div class="glass-card">
         <div class="card-title">
           <span>👤 Patient & Persona Profile</span>
-          <span style="font-size:10px; font-weight:700; color:var(--accent-purple); background:rgba(139,92,246,0.1); padding:3px 8px; border-radius:8px;">Groq LLaMA 3.1 8B Engine</span>
+          <span style="font-size:10px; font-weight:700; color:var(--accent-purple); background:rgba(139,92,246,0.1); padding:3px 8px; border-radius:8px;">Groq open-weight LLM (gpt-oss-20b)</span>
         </div>
         
         <!-- Age Band Selection -->
@@ -1297,8 +1297,9 @@
 </div>
 
 <script>
-const API_BASE = (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") 
-  ? "http://localhost:4000/api" 
+// Served by the Express backend → same origin; opened as a file or via a static dev server → backend on :4000
+const API_BASE = (window.location.protocol === "file:" || window.location.port === "8080")
+  ? "http://localhost:4000/api"
   : `${window.location.origin}/api`;
 let map, forecastChart, clickPinMarker;
 let allCitiesList = [];
@@ -1418,14 +1419,10 @@ function renderActiveLocationDisplay(data) {
   const spotVal = data.aqi != null ? data.aqi : 75;
   const dayVal = (data.dailyMetrics && data.dailyMetrics.dailyAverageAqi != null) 
     ? data.dailyMetrics.dailyAverageAqi 
-    : Math.round(spotVal * 1.08);
+    : spotVal;
 
-  const minVal = (data.dailyMetrics && data.dailyMetrics.dailyMinAqi != null) 
-    ? data.dailyMetrics.dailyMinAqi 
-    : Math.round(dayVal * 0.82);
-  const maxVal = (data.dailyMetrics && data.dailyMetrics.dailyMaxAqi != null) 
-    ? data.dailyMetrics.dailyMaxAqi 
-    : Math.round(dayVal * 1.35);
+  const minVal = (data.dailyMetrics && data.dailyMetrics.dailyMinAqi != null) ? data.dailyMetrics.dailyMinAqi : null;
+  const maxVal = (data.dailyMetrics && data.dailyMetrics.dailyMaxAqi != null) ? data.dailyMetrics.dailyMaxAqi : null;
 
   // Update pills
   const pDay = document.getElementById("modeDayPillVal");
@@ -1459,18 +1456,17 @@ function renderActiveLocationDisplay(data) {
   const subEl = document.getElementById("aqiContextSubtitle");
   if (subEl) {
     subEl.textContent = (currentAqiMode === "day") 
-      ? "Diurnal 24-Hour City Integration · Multi-Station Benchmark" 
-      : "Hyperlocal Spot Microclimate at Selected Coordinate";
+      ? (data.measuredAtStation ? "Official CPCB AQI · 24-h averaged sub-indices" : "24-h value · kriged from live CPCB stations")
+      : "Current-hour estimate at the selected point";
   }
 
   const minMaxEl = document.getElementById("dayMinMaxBadge");
   if (minMaxEl) {
     if (currentAqiMode === "day") {
-      minMaxEl.textContent = `Min: ${minVal} · Peak: ${maxVal}`;
+      minMaxEl.textContent = (minVal != null && maxVal != null) ? `24-h range: ${minVal}–${maxVal}` : "24-h range: n/a";
       minMaxEl.style.display = "inline-block";
     } else {
-      const sigma = (data.kriging && data.kriging.stdError) ? data.kriging.stdError : "4.2";
-      minMaxEl.textContent = `Kriging σ: ±${sigma}`;
+      minMaxEl.textContent = data.measuredAtStation ? "Measured at CPCB station" : ((data.kriging && data.kriging.stdError != null) ? `Kriging σ: ±${data.kriging.stdError}` : "Kriging σ: n/a");
       minMaxEl.style.display = "inline-block";
     }
   }
@@ -1478,20 +1474,15 @@ function renderActiveLocationDisplay(data) {
   const noticeEl = document.getElementById("benchmarkNoticeText");
   const tagEl = document.getElementById("benchmarkNoticeTag");
   if (noticeEl) {
-    // Standard conversion from India NAQI to US EPA / IQAir scale
-    const usEquivAqi = (activeVal <= 50) ? Math.round(activeVal * 1.1) :
-                       (activeVal <= 100) ? Math.round(100 + (activeVal - 50) * 1.4) :
-                       Math.round(150 + (activeVal - 100) * 1.2);
-
     if (currentAqiMode === "day") {
-      noticeEl.innerHTML = `CPCB 24-Hour Regulatory Integration · <span style="font-weight:700; color:#6366f1;">US/IQAir Equiv: ~${usEquivAqi} AQI</span>`;
+      noticeEl.innerHTML = (data.dailyMetrics && data.dailyMetrics.benchmark) ? data.dailyMetrics.benchmark : "CPCB 24-hour AQI";
       if (tagEl) {
-        tagEl.textContent = "Official 24h";
+        tagEl.textContent = data.measuredAtStation ? "Official CPCB" : "24-h";
         tagEl.style.color = "#059669";
         tagEl.style.borderColor = "rgba(5,150,105,0.2)";
       }
     } else {
-      noticeEl.innerHTML = `Hyperlocal Point Microclimate (Kriging BLUE) · <span style="font-weight:700; color:#6366f1;">US/IQAir Equiv: ~${usEquivAqi} AQI</span>`;
+      noticeEl.innerHTML = data.source ? data.source : "Live estimate";
       if (tagEl) {
         tagEl.textContent = "Spot Point";
         tagEl.style.color = "#3b82f6";
@@ -2367,55 +2358,33 @@ function initMap() {
 }
 
 // Instant panel update from station click (no API call delay)
-function updateActiveLocationDirect({ aqi, category, color, stationName, stationCity }) {
-  const dayVal = Math.round(aqi * 1.06);
+function updateActiveLocationDirect(st) {
+  // st is a live CPCB station object from /api/aqi/grid
+  const c = st.concentrations || {};
   const directObj = {
-    aqi: aqi,
-    category: category,
-    color: color,
-    nearestStation: { name: stationName, city: stationCity, distanceKm: 0.0 },
+    aqi: st.aqi, category: getCategory(st.aqi), color: getAqiColor(st.aqi),
+    measuredAtStation: true,
+    source: st.source,
+    nearestStation: { name: st.name, city: st.city, distanceKm: 0.0 },
     dailyMetrics: {
-      dailyAverageAqi: dayVal,
-      dailyMinAqi: Math.round(dayVal * 0.80),
-      dailyMaxAqi: Math.round(dayVal * 1.30),
-      benchmark: "CPCB 24-Hour Diurnal Integration · Multi-Station Benchmark"
+      dailyAverageAqi: st.aqi, dailyMinAqi: st.dominantMin, dailyMaxAqi: st.dominantMax,
+      benchmark: `Official CPCB AQI · updated ${st.lastUpdateIst} IST`
     }
   };
   currentActiveLocationData = directObj;
   renderActiveLocationDisplay(directObj);
-
-  document.getElementById("activeCityTag").textContent = stationCity;
+  document.getElementById("activeCityTag").textContent = st.city;
   const copilotTag = document.getElementById("copilotLocationTag");
-  if (copilotTag) copilotTag.textContent = stationCity;
-  document.getElementById("nearestStationName").textContent = stationName;
+  if (copilotTag) copilotTag.textContent = st.city;
+  document.getElementById("nearestStationName").textContent = st.name;
   document.getElementById("nearestStationDist").textContent = "at station";
-
-  // Station-specific pollutant concentration calculations
-  const estPm25 = Math.round(aqi * 0.48 * 10) / 10;
-  const estPm10 = Math.round(aqi * 0.92 * 10) / 10;
-  const estNo2  = Math.round(Math.min(aqi * 0.25 + 5, 80) * 10) / 10;
-  const estSo2  = Math.round(Math.min(aqi * 0.10 + 3, 30) * 10) / 10;
-
-  document.getElementById("pm25Val").innerHTML = `${estPm25} <span style="font-size:11px; color:var(--text-muted);">µg/m³</span>`;
-  document.getElementById("pm10Val").innerHTML = `${estPm10} <span style="font-size:11px; color:var(--text-muted);">µg/m³</span>`;
-  document.getElementById("no2Val").innerHTML = `${estNo2} <span style="font-size:11px; color:var(--text-muted);">µg/m³</span>`;
-  document.getElementById("so2Val").innerHTML = `${estSo2} <span style="font-size:11px; color:var(--text-muted);">µg/m³</span>`;
-
-  // Immediate preliminary source attribution for instant visual feedback (0ms delay)
-  const initT = 38, initI = 26, initS = 10, initB = 26;
-  document.getElementById("attrTrafficPct").textContent = `${initT}%`;
-  document.getElementById("attrIndustrialPct").textContent = `${initI}%`;
-  document.getElementById("attrStubblePct").textContent = `${initS}%`;
-  document.getElementById("attrBackgroundPct").textContent = `${initB}%`;
-
-  document.getElementById("barTraffic").style.width = `${initT}%`;
-  document.getElementById("barIndustrial").style.width = `${initI}%`;
-  document.getElementById("barStubble").style.width = `${initS}%`;
-  document.getElementById("barBackground").style.width = `${initB}%`;
-
-  document.getElementById("diagSummaryBox").innerHTML = `💡 <b>Atmospheric Diagnostics:</b> Analyzing live traffic bottlenecks & 826 GEM industrial stack plumes for ${stationName}...`;
-
-  updateChartWithRealData(null, aqi);
+  const unit = (v, u = "µg/m³") => v == null ? "n/a" : `${v} <span style="font-size:11px; color:var(--text-muted);">${u}</span>`;
+  document.getElementById("pm25Val").innerHTML = unit(c.pm25);
+  document.getElementById("pm10Val").innerHTML = unit(c.pm10);
+  document.getElementById("no2Val").innerHTML = unit(c.no2);
+  document.getElementById("so2Val").innerHTML = unit(c.so2);
+  document.getElementById("diagSummaryBox").innerHTML = `💡 <b>Live CPCB reading:</b> ${st.name} reports AQI ${st.aqi} (dominant ${String(st.dominantPollutant || "").toUpperCase()}), 24-h averaged, updated ${st.lastUpdateIst} IST. Loading attribution and weather…`;
+  updateChartWithRealData(null, st.aqi);
 }
 
 
@@ -2658,45 +2627,27 @@ async function loadMetrosTicker() {
     container.querySelectorAll(".metro-chip").forEach(c => c.remove());
 
     for (const m of data.metros) {
-      // Enrich with live AQI
-      let liveVal = m.aqi;
-      let liveColor = m.color;
-      let metroData = null;
-      try {
-        const liveRes = await fetch(`${API_BASE}/aqi/interpolate?lat=${m.lat}&lon=${m.lon}`);
-        const liveData = await liveRes.json();
-        if (liveData && liveData.aqi) {
-          metroData = liveData;
-          if (liveData.dailyMetrics && liveData.dailyMetrics.dailyAverageAqi) {
-            liveVal = liveData.dailyMetrics.dailyAverageAqi;
-            liveColor = liveData.dailyMetrics.color || getAqiColor(liveVal);
-          } else {
-            liveVal = liveData.aqi;
-            liveColor = liveData.color;
-          }
-        }
-      } catch(e) {}
-
+      const liveVal = m.aqi, liveColor = m.color, metroData = null;
       const chip = document.createElement("div");
       chip.className = "metro-chip";
       if (m.city === "Nagpur") chip.classList.add("active");
 
-      const arrow = m.trend === "up" ? "▲" : "▼";
+      const arrow = m.trend === "up" ? "▲" : (m.trend === "down" ? "▼" : "●");
       const trendClass = m.trend === "up" ? "trend-up" : "trend-down";
+      const change = m.changePct == null ? "live" : `${m.changePct}%`;
 
       chip.innerHTML = `
         <span class="city-name">${m.city}</span>
-        <span class="aqi-badge" style="background:${liveColor}" title="24-Hour Day Average">${liveVal}</span>
-        <span class="${trendClass}">${arrow} ${m.changePct}%</span>
+        <span class="aqi-badge" style="background:${liveColor}" title="Mean official CPCB AQI of ${m.stationsCount} live stations">${liveVal}</span>
+        <span class="${trendClass}" title="Change since previous CPCB update">${arrow} ${change}</span>
       `;
 
       chip.onclick = () => {
         document.querySelectorAll(".metro-chip").forEach(c => c.classList.remove("active"));
         chip.classList.add("active");
         flyToCity(m.lat, m.lon, m.city);
-        if (metroData) {
-          updateActiveLocation(metroData);
-        } else {
+        fetch(`${API_BASE}/aqi/interpolate?lat=${m.lat}&lon=${m.lon}`).then(r => r.json()).then(d => { if (d && d.aqi != null) updateActiveLocation(d); }).catch(() => {});
+        {
           document.getElementById("aqiInput").value = liveVal;
           document.getElementById("activeCityTag").textContent = m.city;
           document.getElementById("activeAqiVal").textContent = liveVal;
@@ -2711,79 +2662,60 @@ async function loadMetrosTicker() {
   }
 }
 
+let gridLayer = null, stationLayer = null;
 async function loadSpatialGrid() {
   try {
     const res = await fetch(`${API_BASE}/aqi/grid`);
     const data = await res.json();
+    if (gridLayer) map.removeLayer(gridLayer);
+    if (stationLayer) map.removeLayer(stationLayer);
+    gridLayer = L.layerGroup().addTo(map);
+    stationLayer = L.layerGroup().addTo(map);
 
-    // Draw spatial Ordinary Kriging continuous halo cells
-    if (data.grid && data.grid.length) {
-      data.grid.forEach(cell => {
-        L.circle([cell.lat, cell.lon], {
-          radius: 30000,
-          color: getAqiColor(cell.aqi),
-          fillColor: getAqiColor(cell.aqi),
-          fillOpacity: 0.10,
-          stroke: false,
-        }).addTo(map);
-      });
-    }
+    // Live Ordinary-Kriging surface (rebuilt by the server on every CPCB refresh)
+    (data.grid || []).forEach(cell => {
+      L.circle([cell.lat, cell.lon], { radius: 30000, color: getAqiColor(cell.aqi), fillColor: getAqiColor(cell.aqi), fillOpacity: 0.10, stroke: false }).addTo(gridLayer);
+    });
 
-    // Station markers — show CPCB dataset AQI; full live fusion loads only on click
-    if (data.stations && data.stations.length) {
-      document.getElementById("sysStatus").textContent = `${data.stations.length} CPCB Real-Time Stations • Spatial Kriging Surface`;
+    const lv = data.live || {};
+    const t = lv.feedUpdatedAt ? new Date(lv.feedUpdatedAt).toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }) : "—";
+    document.getElementById("sysStatus").textContent = lv.stationsActive
+      ? `${lv.stale ? "⚠️ Last snapshot" : "🟢 Live"} · ${lv.stationsActive} CPCB stations reporting · updated ${t} IST`
+      : "Live CPCB feed unavailable";
 
-      data.stations.forEach(s => {
-        const stAqi = s.value || 0;
-        const stColor = getAqiColor(stAqi);
-        const stCat = getCategory(stAqi);
-
-        L.circleMarker([s.lat, s.lon], {
-          radius: 6,
-          color: "#ffffff",
-          weight: 1.5,
-          fillColor: stColor,
-          fillOpacity: 1,
-        }).addTo(map)
-          .bindPopup(`
-            <div style="padding:4px; min-width:175px;">
-              <div style="font-size:13px; font-weight:700; color:#0f172a; line-height:1.3;">${s.name || s.station_id}</div>
-              <div style="font-size:11px; color:#64748b; margin-top:2px;">📍 ${s.city || 'India'}</div>
-              <div style="font-size:22px; font-weight:800; color:${stColor}; margin-top:6px;">${stAqi} <span style="font-size:12px; font-weight:600;">AQI</span></div>
-              <div style="font-size:11px; font-weight:700; color:${stColor};">${stCat}</div>
-              <div style="font-size:10px; color:#94a3b8; margin-top:5px; border-top:1px solid #f1f5f9; padding-top:5px;">📡 Real-Time CPCB Station Feed<br/>Click for Deep Atmospheric Analytics →</div>
-            </div>
-          `)
-          .on("click", async (e) => {
-            if (e && e.originalEvent) L.DomEvent.stopPropagation(e);
-            if (clickPinMarker) { map.removeLayer(clickPinMarker); clickPinMarker = null; }
-
-            // Immediately update panel with this station's own CPCB dataset value (instant, no lag)
-            updateActiveLocationDirect({
-              aqi: stAqi, category: stCat, color: stColor,
-              stationName: s.name || s.station_id,
-              stationCity: s.city || 'India',
-              lat: s.lat, lon: s.lon, stationId: s.station_id,
-            });
-
-            // Non-blocking live fusion fetch to update panel further
-            fetch(`${API_BASE}/aqi/interpolate?lat=${s.lat}&lon=${s.lon}`)
-              .then(r => r.json())
-              .then(live => { if (live && live.aqi != null) updateActiveLocation(live); })
-              .catch(() => {});
-
-            loadWeather(s.lat, s.lon, s.name || s.city);
-            loadForecastChart(s.station_id);
-          });
-      });
-    }
+    (data.stations || []).forEach(s => {
+      const valid = s.aqi != null && !s.isStale;
+      const stColor = valid ? getAqiColor(s.aqi) : "#94a3b8";
+      const stCat = valid ? getCategory(s.aqi) : (s.aqi == null ? "Insufficient data" : "Stale");
+      const si = s.subIndex || {};
+      const siRows = ["pm25", "pm10", "no2", "so2", "co", "o3", "nh3"].filter(k => si[k] != null)
+        .map(k => `<span style="display:inline-block; margin:1px 4px 1px 0;">${k.toUpperCase().replace("PM25", "PM2.5")}: <b>${Math.round(si[k])}</b></span>`).join("");
+      L.circleMarker([s.lat, s.lon], { radius: valid ? 6 : 4, color: valid ? "#ffffff" : "#64748b", weight: 1.5, fillColor: stColor, fillOpacity: valid ? 1 : 0.35 })
+        .addTo(stationLayer)
+        .bindPopup(`
+          <div style="padding:4px; min-width:200px;">
+            <div style="font-size:13px; font-weight:700; color:#0f172a; line-height:1.3;">${s.name}</div>
+            <div style="font-size:11px; color:#64748b; margin-top:2px;">📍 ${s.city}, ${s.state || ""}</div>
+            <div style="font-size:22px; font-weight:800; color:${stColor}; margin-top:6px;">${s.aqi != null ? s.aqi : "—"} <span style="font-size:12px; font-weight:600;">AQI</span></div>
+            <div style="font-size:11px; font-weight:700; color:${stColor};">${stCat}${s.dominantPollutant ? ` · dominant ${s.dominantPollutant.toUpperCase().replace("PM25", "PM2.5")}` : ""}</div>
+            <div style="font-size:10px; color:#334155; margin-top:4px;">Sub-indices (24-h avg): ${siRows || "n/a"}</div>
+            <div style="font-size:10px; color:#94a3b8; margin-top:5px; border-top:1px solid #f1f5f9; padding-top:5px;">📡 CPCB real-time feed · updated ${s.lastUpdateIst || "?"} IST${s.isStale ? " (stale, excluded from interpolation)" : ""}<br/>Click for live analytics →</div>
+          </div>`)
+        .on("click", async (e) => {
+          if (e && e.originalEvent) L.DomEvent.stopPropagation(e);
+          if (clickPinMarker) { map.removeLayer(clickPinMarker); clickPinMarker = null; }
+          if (s.aqi != null) updateActiveLocationDirect(s);
+          fetch(`${API_BASE}/aqi/interpolate?lat=${s.lat}&lon=${s.lon}`)
+            .then(r => r.json()).then(live => { if (live && live.aqi != null) updateActiveLocation(live); }).catch(() => {});
+          loadWeather(s.lat, s.lon, s.name || s.city);
+          loadForecastChart(s.station_id);
+        });
+    });
   } catch (e) {
     console.error("Could not load spatial grid", e);
+    document.getElementById("sysStatus").textContent = "Live CPCB feed unavailable";
   }
 }
-
-
-
 
 function initChart() {
   const ctx = document.getElementById("forecastChart").getContext("2d");
@@ -2840,7 +2772,7 @@ function initChart() {
           pointHoverRadius: 5
         },
         {
-          label: '72h Prophet AI Forecast (Predicted)',
+          label: '72h Forecast (CAMS anchored to live CPCB)',
           data: forecast,
           borderColor: '#8b5cf6',
           borderDash: [4, 4],
@@ -3023,7 +2955,7 @@ async function generateAIAdvisory() {
   out.innerHTML = `
     <div class="glass-card" style="text-align:center; padding:24px;">
       <div style="font-size:24px; margin-bottom:8px;">🩺</div>
-      <div style="font-weight:700; font-size:14px; color:var(--accent-purple);">Consulting Groq LLaMA 3.1 8B Pulmonology LLM...</div>
+      <div style="font-weight:700; font-size:14px; color:var(--accent-purple);">Consulting Groq open-weight LLM (gpt-oss-20b)...</div>
       <div style="font-size:12px; color:var(--text-muted); margin-top:4px;">Synthesizing WHO 2021 guidelines & CPCB thresholds</div>
     </div>
   `;
@@ -3603,6 +3535,8 @@ window.onload = () => {
   loadCitiesDirectory();
   loadMetrosTicker();
   loadSpatialGrid();
+  // CPCB publishes hourly; the server polls every 15 min — refresh the live layers on the same cadence
+  setInterval(() => { loadSpatialGrid(); loadMetrosTicker(); }, 15 * 60 * 1000);
   initChart();
   loadWeather(21.1458, 79.0882, 'Nagpur Base');
   loadInitialLiveLocation();

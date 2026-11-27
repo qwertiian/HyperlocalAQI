@@ -1,0 +1,32 @@
+# TEMPLATE — copy to .github/workflows/archive-cpcb.yml (GitHub web UI: Add file → Create new file) to enable.
+# Hourly archiver for the live CPCB feed.
+# Requires repository secrets: DATA_GOV_IN_API_KEY (required) and DATABASE_URL (optional, Supabase Postgres).
+# Each run appends the latest CPCB hour to the database (if DATABASE_URL is set) and keeps the CSV as a build artifact,
+# building the multi-week real-data history needed to re-run modeling/interpolation.py and forecast_prophet.py --archive.
+name: Archive live CPCB AQI
+
+on:
+  schedule:
+    - cron: "40 * * * *"      # CPCB publishes on the hour (IST); fetch 40 min later
+  workflow_dispatch:
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests python-dotenv pandas psycopg2-binary
+      - name: Fetch and archive
+        env:
+          DATA_GOV_IN_API_KEY: ${{ secrets.DATA_GOV_IN_API_KEY }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          if [ -n "$DATABASE_URL" ]; then python ingestion/datagovin_ingest.py; else python ingestion/datagovin_ingest.py --no-db; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cpcb-live-${{ github.run_id }}
+          path: data/live/archive/*.csv
+          retention-days: 90

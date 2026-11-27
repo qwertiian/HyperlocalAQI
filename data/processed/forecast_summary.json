@@ -1,0 +1,104 @@
+{
+  "data": "CPCB hourly 2019-2020 (Kaggle, Rao 2020)",
+  "stations": 63,
+  "origins": [
+    "2019-11-15",
+    "2019-12-15",
+    "2020-01-15",
+    "2020-02-15"
+  ],
+  "cases": 238,
+  "bands": {
+    "1-24h": {
+      "persistence": {
+        "rmse_mean": 33.2343514885927,
+        "rmse_median": 23.696169819500604,
+        "mae_mean": 28.738371425125077,
+        "mape_mean": 13.9219116406392
+      },
+      "prophet": {
+        "rmse_mean": 69.96789398071996,
+        "rmse_median": 68.20398515141865,
+        "mae_mean": 66.99978101377988,
+        "mape_mean": 36.98718218189925
+      },
+      "seasonal_naive": {
+        "rmse_mean": 49.127071599171735,
+        "rmse_median": 42.669008186445794,
+        "mae_mean": 43.49809780371479,
+        "mape_mean": 21.032374753988382
+      }
+    },
+    "25-48h": {
+      "persistence": {
+        "rmse_mean": 62.204874127894286,
+        "rmse_median": 48.264534880236155,
+        "mae_mean": 57.6139705882353,
+        "mape_mean": 26.915097841810265
+      },
+      "prophet": {
+        "rmse_mean": 81.25034868463443,
+        "rmse_median": 61.965137517945706,
+        "mae_mean": 76.32194138938475,
+        "mape_mean": 37.05323780454566
+      },
+      "seasonal_naive": {
+        "rmse_mean": 62.857881678996286,
+        "rmse_median": 51.461350573625474,
+        "mae_mean": 55.04359243697479,
+        "mape_mean": 25.32678086561323
+      }
+    },
+    "49-72h": {
+      "persistence": {
+        "rmse_mean": 97.15518705260402,
+        "rmse_median": 58.83907445257434,
+        "mae_mean": 94.5791687887276,
+        "mape_mean": 46.183879231848614
+      },
+      "prophet": {
+        "rmse_mean": 124.47807694598797,
+        "rmse_median": 64.61249363056149,
+        "mae_mean": 121.29889212403961,
+        "mape_mean": 61.162097554018935
+      },
+      "seasonal_naive": {
+        "rmse_mean": 94.5782202460368,
+        "rmse_median": 59.87139704052581,
+        "mae_mean": 90.30631949749598,
+        "mape_mean": 44.11681615943213
+      }
+    },
+    "1-72h": {
+      "persistence": {
+        "rmse_mean": 73.0554304406626,
+        "rmse_median": 51.7723998532698,
+        "mae_mean": 60.306991635962255,
+        "mape_mean": 29.006207625748864
+      },
+      "prophet": {
+        "rmse_mean": 101.66687302730274,
+        "rmse_median": 73.96867651705385,
+        "mae_mean": 88.19802040766399,
+        "mape_mean": 45.06033576660536
+      },
+      "seasonal_naive": {
+        "rmse_mean": 75.76282253309749,
+        "rmse_median": 61.107805492693984,
+        "mae_mean": 62.95117589149139,
+        "mape_mean": 30.163621417853
+      }
+    }
+  },
+  "tests": {
+    "prophet_vs_persistence": {
+      "wilcoxon_p": 5.501196476252475e-11,
+      "share_prophet_better": 0.3487394957983193
+    },
+    "prophet_vs_seasonal_naive": {
+      "wilcoxon_p": 1.6462045012644328e-10,
+      "share_prophet_better": 0.3487394957983193
+    }
+  },
+  "prophet_interval80_coverage_mean": 0.38218302888480055
+}

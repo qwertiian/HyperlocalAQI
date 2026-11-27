@@ -4,22 +4,21 @@ Your original plan doc already flags that free-tier terms shift often — re-ver
 before depending on a limit number below. What's confirmed here is that the
 **endpoint/registration flow itself is live**, checked at build time of this scaffold.
 
-## Ground-station AQI
+## Ground-station AQI (primary, live)
 
-- **OpenAQ v3 API** — https://docs.openaq.org — confirmed live, `X-API-Key` header
-  required, register at https://explore.openaq.org/register. Used by
-  `ingestion/openaq_ingest.py`.
-- **data.gov.in — Real Time AQI resource** — confirmed live (page shows a July 2026
-  update timestamp): https://www.data.gov.in/resource/real-time-air-quality-index-various-locations
-  Register a free key at https://data.gov.in → My Account → API keys. Used by
-  `ingestion/datagovin_ingest.py`.
-- **CPCB CCR portal** (historical CAAQMS): https://app.cpcbccr.com/ccr/#/login —
-  your plan doc's note about recurring uptime issues on this portal specifically
-  (not the data.gov.in mirror) still applies; treat as secondary/backup only.
-- **Kaggle — Air Quality Data in India (2015-2020)**:
-  https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india — good for
-  historical model pretraining / backfilling before your live ingestion accumulates
-  enough history.
+- **data.gov.in — Real Time AQI from various locations** (CPCB, updated hourly) — the platform's
+  primary data source: https://www.data.gov.in/resource/real-time-air-quality-index-various-locations
+  (resource `3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69`). Verified 27 Nov 2026: 565 stations,
+  7 pollutants each. Each record gives the **24-h average / min / max CPCB sub-index** per
+  pollutant (not a concentration), station coordinates and last update (IST). Fetched by
+  `backend/liveData.js` and `ingestion/datagovin_ingest.py`. Note: requests with the default
+  `python-requests` User-Agent stall; send a custom one.
+- **WAQI / AQICN** — https://aqicn.org/api — live relay of CPCB stations on the **US-EPA scale**;
+  shown only as a cross-check, never blended (different scale).
+- **OpenAQ v3** — https://docs.openaq.org — optional, `ingestion/openaq_ingest.py`.
+- **Kaggle — Air Quality Data in India (2015–2020)** (CPCB hourly):
+  https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india — real historical data used
+  for the forecasting / SHAP / LSTM benchmarks.
 
 ## Satellite (AOD / trace gases)
 
