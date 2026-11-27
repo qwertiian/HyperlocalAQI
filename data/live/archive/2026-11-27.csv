@@ -564,3 +564,568 @@ cpcb_employment_office_moradabad_uppcb,"Employment Office, Moradabad - UPPCB",Mo
 cpcb_sector_1_noida_uppcb,"Sector-1, Noida - UPPCB",Noida,Uttar Pradesh,28.5898,77.3101,2026-11-27T14:30:00.000Z,169,pm25,169,138,17,11,52,100,7
 cpcb_talkatora_district_industries_center_lucknow_cpcb,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow,Uttar Pradesh,26.83399722,80.8917361,2026-11-27T14:30:00.000Z,177,pm25,177,126,50,6,69,44,11
 cpcb_mahishkapur_road_b_zone_durgapur_wbpcb,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,West Bengal,23.567923,87.306843,2026-11-27T14:30:00.000Z,90,pm25,90,82,17,6,48,33,2
+cpcb_kamalnath_nagar_bettiah_bspcb,"Kamalnath Nagar, Bettiah - BSPCB",Bettiah,Bihar,26.80365,84.51954,2026-11-27T15:30:00.000Z,176,pm25,176,126,27,14,30,15,3
+cpcb_mayaganj_bhagalpur_bspcb,"Mayaganj, Bhagalpur - BSPCB",Bhagalpur,Bihar,25.265194,87.012947,2026-11-27T15:30:00.000Z,195,pm25,195,125,5,56,10,8,4
+cpcb_dm_office_kachari_chowk_bhagalpur_bspcb,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bhagalpur,Bihar,25.251013,86.989001,2026-11-27T15:30:00.000Z,174,pm25,174,121,21,22,54,29,4
+cpcb_d_m_colony_bihar_sharif_bspcb,"D M Colony, Bihar Sharif - BSPCB",Bihar Sharif,Bihar,25.204762,85.51496,2026-11-27T15:30:00.000Z,,,,,10,7,6,2,3
+cpcb_charitra_van_buxar_bspcb,"Charitra Van, Buxar - BSPCB",Buxar,Bihar,25.56752,83.966379,2026-11-27T15:30:00.000Z,142,pm25,142,107,10,31,25,80,3
+cpcb_darshan_nagar_chhapra_bspcb,"Darshan Nagar, Chhapra - BSPCB",Chhapra,Bihar,25.7808257,84.7446768,2026-11-27T15:30:00.000Z,119,pm10,97,119,2,20,49,17,0
+cpcb_town_hall_lal_bagh_darbhanga_bspcb,"Town Hall - Lal Bagh, Darbhanga - BSPCB",Darbhanga,Bihar,26.112777,85.902825,2026-11-27T15:30:00.000Z,267,pm25,267,196,27,6,57,85,1
+cpcb_railway_colony_guwahati_pcba,"Railway Colony, Guwahati - PCBA",Guwahati,Assam,26.181742,91.78063,2026-11-27T15:30:00.000Z,177,pm25,177,112,,18,30,32,1
+cpcb_tarapur_silchar_pcba,"Tarapur, Silchar - PCBA",Silchar,Assam,24.82827,92.79525,2026-11-27T15:30:00.000Z,47,pm10,40,47,20,6,33,4,1
+cpcb_girls_college_sivasagar_pcba,"Girls College, Sivasagar - PCBA",Sivasagar,Assam,26.987634,94.636574,2026-11-27T15:30:00.000Z,50,pm10,48,50,19,9,21,48,
+cpcb_kharahiya_basti_araria_bspcb,"Kharahiya Basti, Araria - BSPCB",Araria,Bihar,26.146529,87.454184,2026-11-27T15:30:00.000Z,220,pm25,220,172,14,14,24,14,4
+cpcb_new_dm_office_arrah_bspcb,"New DM Office, Arrah - BSPCB",Arrah,Bihar,25.5626095,84.663264,2026-11-27T15:30:00.000Z,138,pm25,138,117,7,5,51,7,2
+cpcb_gurdeo_nagar_aurangabad_bspcb,"Gurdeo Nagar, Aurangabad - BSPCB",Aurangabad,Bihar,24.75746,84.366208,2026-11-27T15:30:00.000Z,127,pm10,124,127,7,7,14,57,2
+cpcb_lohiyanagar_begusarai_bspcb,"Lohiyanagar, Begusarai - BSPCB",Begusarai,Bihar,25.42742023,86.13886079,2026-11-27T15:30:00.000Z,106,pm25,106,98,9,13,15,25,3
+cpcb_malkapuram_visakhapatnam_port_authority,"Malkapuram, Visakhapatnam-Port Authority",Visakhapatnam,Andhra Pradesh,17.696098,83.27331,2026-11-27T15:30:00.000Z,84,pm25,84,61,,47,,,
+cpcb_gvm_corporation_visakhapatnam_appcb,"GVM Corporation, Visakhapatnam - APPCB",Visakhapatnam,Andhra Pradesh,17.72,83.3,2026-11-27T15:30:00.000Z,108,pm10,104,108,36,6,13,64,3
+cpcb_pan_bazaar_guwahati_pcba,"Pan Bazaar, Guwahati - PCBA",Guwahati,Assam,26.1875,91.744194,2026-11-27T15:30:00.000Z,64,so2,55,54,2,64,26,15,1
+cpcb_iitg_guwahati_pcba,"IITG, Guwahati - PCBA",Guwahati,Assam,26.2028636,91.70046436,2026-11-27T15:30:00.000Z,78,co,31,,2,35,78,14,1
+cpcb_lgbi_airport_guwahati_pcba,"LGBI Airport, Guwahati - PCBA",Guwahati,Assam,26.10887,91.589544,2026-11-27T15:30:00.000Z,86,pm25,86,62,14,11,14,14,4
+cpcb_ambedkar_nagar_nellore_appcb,"Ambedkar Nagar, Nellore - APPCB ",Nellore,Andhra Pradesh,14.438164,79.966814,2026-11-27T15:30:00.000Z,59,pm25,59,52,27,15,39,55,7
+cpcb_jakrama_nagar_ongole_appcb,"Jakrama Nagar, Ongole - APPCB",Ongole,Andhra Pradesh,15.499868,80.046599,2026-11-27T15:30:00.000Z,64,pm25,64,61,18,6,24,21,6
+cpcb_anand_kala_kshetram_rajamahendravaram_appcb,"Anand Kala Kshetram, Rajamahendravaram - APPCB",Rajamahendravaram,Andhra Pradesh,16.9872867,81.7363176,2026-11-27T15:30:00.000Z,78,pm10,55,78,17,8,42,61,5
+cpcb_chinna_bharatham_colony_srikakulam_appcb,"Chinna Bharatham Colony, Srikakulam - APPCB",Srikakulam,Andhra Pradesh,18.292191,83.897173,2026-11-27T15:30:00.000Z,77,pm25,77,74,41,13,29,36,5
+cpcb_toll_gate_tirumala_appcb,"Toll Gate, Tirumala - APPCB",Tirumala,Andhra Pradesh,13.67,79.35,2026-11-27T15:30:00.000Z,52,no2,30,37,52,2,21,17,2
+cpcb_gulzarpet_anantapur_appcb,"Gulzarpet, Anantapur - APPCB",Anantapur,Andhra Pradesh,14.675886,77.593027,2026-11-27T15:30:00.000Z,77,pm10,67,77,27,17,38,37,5
+cpcb_gangineni_cheruvu_chittoor_appcb,"Gangineni Cheruvu, Chittoor - APPCB",Chittoor,Andhra Pradesh,13.20488,79.097889,2026-11-27T15:30:00.000Z,66,pm25,66,66,17,15,21,37,8
+cpcb_district_court_eluru_appcb,"District Court, Eluru - APPCB",Eluru,Andhra Pradesh,16.711754,81.092095,2026-11-27T15:30:00.000Z,55,pm10,50,55,25,15,34,40,5
+cpcb_vaikuntapuram_tirupati_appcb,"Vaikuntapuram, Tirupati - APPCB",Tirupati,Andhra Pradesh,13.615387,79.40923,2026-11-27T15:30:00.000Z,59,pm25,59,52,25,21,18,35,6
+cpcb_rajiv_gandhi_park_vijayawada_appcb,"Rajiv Gandhi Park, Vijayawada - APPCB",Vijayawada,Andhra Pradesh,16.509717,80.612222,2026-11-27T15:30:00.000Z,65,pm25,65,63,37,15,32,40,5
+cpcb_hb_colony_vijayawada_appcb,"HB Colony, Vijayawada - APPCB",Vijayawada,Andhra Pradesh,16.536107,80.594233,2026-11-27T15:30:00.000Z,76,pm10,68,76,27,19,38,45,3
+cpcb_srinivas_nagar_colony_machilipatnam_appcb,"Srinivas Nagar Colony, Machilipatnam - APPCB",Machilipatnam,Andhra Pradesh,16.186555,81.13219,2026-11-27T15:30:00.000Z,62,pm10,56,62,29,18,36,38,5
+cpcb_yerramukkapalli_kadapa_appcb,"Yerramukkapalli, Kadapa - APPCB",Kadapa,Andhra Pradesh,14.465052,78.824187,2026-11-27T15:30:00.000Z,63,pm25,63,61,38,11,39,52,6
+cpcb_rama_rao_peta_kakinada_appcb,"Rama Rao Peta, Kakinada - APPCB",Kakinada,Andhra Pradesh,16.962488,82.229513,2026-11-27T15:30:00.000Z,94,pm25,94,78,29,21,14,34,5
+cpcb_sita_rama_nagar_kurnool_appcb,"Sita Rama Nagar, Kurnool - APPCB",Kurnool,Andhra Pradesh,15.83411,78.028546,2026-11-27T15:30:00.000Z,63,pm25,63,59,40,13,16,29,6
+cpcb_sector_53_chandigarh_cpcc,"Sector-53, Chandigarh - CPCC",Chandigarh,Chandigarh,30.719859,76.738637,2026-11-27T15:30:00.000Z,87,pm10,84,87,54,6,61,33,3
+cpcb_32bungalows_bhilai_cecb,"32Bungalows, Bhilai - CECB",Bhilai,Chhattisgarh,21.194815,81.31477,2026-11-27T15:30:00.000Z,66,pm10,60,66,36,9,31,20,2
+cpcb_hathkhoj_bhilai_cecb,"Hathkhoj, Bhilai - CECB",Bhilai,Chhattisgarh,21.224231,81.40835,2026-11-27T15:30:00.000Z,83,pm10,79,83,37,41,27,4,5
+cpcb_mangala_bilaspur_ntpc,"Mangala, Bilaspur - NTPC",Bilaspur,Chhattisgarh,22.08815,82.13737,2026-11-27T15:30:00.000Z,82,pm25,82,80,19,11,31,,
+cpcb_nawapara_secl_colony_chhal_cecb,"Nawapara SECL Colony, Chhal - CECB",Chhal,Chhattisgarh,22.118125,83.140608,2026-11-27T15:30:00.000Z,73,pm10,49,73,13,15,29,28,2
+cpcb_rampur_korba_cecb,"Rampur, Korba - CECB",Korba,Chhattisgarh,22.368195,82.746431,2026-11-27T15:30:00.000Z,66,pm10,54,66,34,9,29,45,1
+cpcb_urja_nagar_korba_cecb,"Urja Nagar, Korba - CECB",Korba,Chhattisgarh,22.348441,82.549611,2026-11-27T15:30:00.000Z,62,pm10,54,62,16,18,20,8,1
+cpcb_op_jindal_school_kunjemura_cecb,"OP Jindal School, Kunjemura - CECB",Kunjemura,Chhattisgarh,22.12665,83.483212,2026-11-27T15:30:00.000Z,78,pm10,45,78,20,20,28,36,2
+cpcb_govt_higher_secondary_school_milupara_cecb,"Govt. Higher Secondary School, Milupara - CECB",Milupara,Chhattisgarh,22.1910172,83.5197009,2026-11-27T15:30:00.000Z,,,,,,,16,63,
+cpcb_krishak_nagar_raipur_cecb,"Krishak Nagar, Raipur - CECB",Raipur,Chhattisgarh,21.237755,81.705301,2026-11-27T15:30:00.000Z,76,pm10,60,76,29,7,31,6,2
+cpcb_aiims_raipur_cecb,"AIIMS, Raipur - CECB",Raipur,Chhattisgarh,21.258815,81.578979,2026-11-27T15:30:00.000Z,97,pm10,87,97,16,5,50,,2
+cpcb_dfo_office_campus_jamui_bspcb,"DFO Office Campus , Jamui - BSPCB",Jamui,Bihar,24.929349,86.230977,2026-11-27T15:30:00.000Z,139,pm25,139,123,28,11,87,118,5
+cpcb_mirchaibari_katihar_bspcb,"Mirchaibari, Katihar - BSPCB",Katihar,Bihar,25.560083,87.553265,2026-11-27T15:30:00.000Z,145,pm10,116,145,9,18,60,10,1
+cpcb_sdm_office_khagra_kishanganj_bspcb,"SDM Office_Khagra, Kishanganj - BSPCB",Kishanganj,Bihar,26.0881305,87.93840336,2026-11-27T15:30:00.000Z,78,pm25,78,53,8,7,43,33,3
+cpcb_forest_office_kiul_bspcb,"Forest Office , Kiul - BSPCB",Kiul,Bihar,25.149489,86.092345,2026-11-27T15:30:00.000Z,131,pm10,79,131,47,10,79,81,7
+cpcb_bhoop_narayan_singh_colony_madhubani_bspcb,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",Madhubani,Bihar,26.336563,86.073658,2026-11-27T15:30:00.000Z,256,pm25,256,192,1,11,59,4,16
+cpcb_forest_rest_house_manguraha_bspcb,"Forest Rest House, Manguraha - BSPCB",Manguraha,Bihar,27.308328,84.531742,2026-11-27T15:30:00.000Z,69,pm25,69,51,1,11,26,28,1
+cpcb_siltara_phase_ii_raipur_cecb,"Siltara Phase-II, Raipur - CECB",Raipur,Chhattisgarh,21.371751,81.664929,2026-11-27T15:30:00.000Z,129,pm10,82,129,34,2,13,4,2
+cpcb_pusa_delhi_dpcc,"Pusa, Delhi - DPCC",Delhi,Delhi,28.636818,77.173597,2026-11-27T15:30:00.000Z,156,pm25,156,142,55,15,102,10,11
+cpcb_sirifort_delhi_cpcb,"Sirifort, Delhi - CPCB",Delhi,Delhi,28.5504249,77.2159377,2026-11-27T15:30:00.000Z,301,pm25,301,252,60,29,91,8,9
+cpcb_iit_delhi_delhi_iitm,"IIT Delhi, Delhi - IITM",Delhi,Delhi,28.54246,77.191651,2026-11-27T15:30:00.000Z,261,pm25,261,173,45,,40,31,
+cpcb_igi_airport_t3_delhi_iitm,"IGI Airport (T3), Delhi - IITM",Delhi,Delhi,28.5627763,77.1180053,2026-11-27T15:30:00.000Z,342,pm10,263,342,110,,87,43,
+cpcb_burari_crossing_delhi_iitm,"Burari Crossing, Delhi - IITM",Delhi,Delhi,28.7256504,77.2011573,2026-11-27T15:30:00.000Z,281,pm25,281,274,26,,54,21,
+cpcb_imd_lodhi_road_delhi_iitm,"IMD Lodhi Road, Delhi - IITM",Delhi,Delhi,28.595528,77.225749,2026-11-27T15:30:00.000Z,153,pm25,153,147,43,,48,114,
+cpcb_samanpura_patna_bspcb,"Samanpura, Patna - BSPCB",Patna,Bihar,25.596727,85.085624,2026-11-27T15:30:00.000Z,,,,,,,55,57,
+cpcb_igsc_planetarium_complex_patna_bspcb,"IGSC Planetarium Complex, Patna - BSPCB",Patna,Bihar,25.610369,85.132568,2026-11-27T15:30:00.000Z,,,,,,,5,20,
+cpcb_dangi_tola_rajgir_bspcb,"Dangi Tola, Rajgir - BSPCB",Rajgir,Bihar,25.0328,85.41948,2026-11-27T15:30:00.000Z,,,,,,,44,7,
+cpcb_jandaha_magrahi_ramgarh_bspcb,"Jandaha Magrahi, Ramgarh-BSPCB",Ramgarh,Bihar,25.3279034,83.6062017,2026-11-27T15:30:00.000Z,114,pm25,114,103,27,20,44,63,2
+cpcb_police_line_saharsa_bspcb,"Police Line, Saharsa - BSPCB",Saharsa,Bihar,25.892357,86.590325,2026-11-27T15:30:00.000Z,169,pm10,84,169,7,18,41,16,4
+cpcb_dm_office_kasipur_samastipur_bspcb,"DM Office_Kasipur, Samastipur - BSPCB",Samastipur,Bihar,25.859655,85.77944,2026-11-27T15:30:00.000Z,65,pm10,54,65,8,12,27,6,1
+cpcb_dada_peer_sasaram_bspcb,"Dada Peer, Sasaram - BSPCB",Sasaram,Bihar,24.952822,84.002396,2026-11-27T15:30:00.000Z,61,pm10,54,61,7,5,14,4,2
+cpcb_buddha_colony_muzaffarpur_bspcb,"Buddha Colony, Muzaffarpur - BSPCB",Muzaffarpur,Bihar,26.11442,85.39813,2026-11-27T15:30:00.000Z,161,pm25,161,96,60,13,30,33,13
+cpcb_muzaffarpur_collectorate_muzaffarpur_bspcb,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Muzaffarpur,Bihar,26.1209,85.3647,2026-11-27T15:30:00.000Z,102,pm25,102,,4,5,21,30,
+cpcb_muradpur_patna_bspcb,"Muradpur, Patna - BSPCB",Patna,Bihar,25.619651,85.147382,2026-11-27T15:30:00.000Z,155,pm10,144,155,12,13,51,71,4
+cpcb_drm_office_danapur_patna_bspcb,"DRM Office Danapur, Patna - BSPCB",Patna,Bihar,25.586562,85.043586,2026-11-27T15:30:00.000Z,201,pm25,201,177,20,9,72,26,3
+cpcb_rajbansi_nagar_patna_bspcb,"Rajbansi Nagar, Patna - BSPCB",Patna,Bihar,25.599486,85.113666,2026-11-27T15:30:00.000Z,130,pm10,75,130,47,12,29,54,7
+cpcb_govt_high_school_shikarpur_patna_bspcb,"Govt. High School Shikarpur, Patna - BSPCB",Patna,Bihar,25.592539,85.227158,2026-11-27T15:30:00.000Z,124,pm25,124,119,50,10,43,71,5
+cpcb_ghoga_delhi_dpcc,"Ghoga, Delhi-DPCC",Delhi,Delhi,28.818435,77.057932,2026-11-27T15:30:00.000Z,282,pm10,175,282,37,17,46,42,12
+cpcb_bawana_delhi_dpcc,"Bawana, Delhi - DPCC",Delhi,Delhi,28.7762,77.051074,2026-11-27T15:30:00.000Z,274,pm25,274,171,52,14,73,18,7
+cpcb_major_dhyan_chand_national_stadium_delhi_dpcc,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,Delhi,28.611281,77.237738,2026-11-27T15:30:00.000Z,133,pm25,133,129,94,20,131,23,9
+cpcb_nih_narela_delhi_dpcc,"NIH Narela, Delhi - DPCC",Delhi,Delhi,28.858447,77.095248,2026-11-27T15:30:00.000Z,260,pm25,260,168,84,12,151,53,5
+cpcb_ihbas_dilshad_garden_delhi_cpcb,"IHBAS, Dilshad Garden, Delhi - CPCB",Delhi,Delhi,28.6811736,77.3025234,2026-11-27T15:30:00.000Z,194,pm25,194,143,27,13,41,19,4
+cpcb_karala_delhi_dpcc,"Karala, Delhi-DPCC",Delhi,Delhi,28.7313303,77.0402585,2026-11-27T15:30:00.000Z,250,pm25,250,159,148,12,20,25,26
+cpcb_nehru_nagar_delhi_dpcc,"Nehru Nagar, Delhi - DPCC",Delhi,Delhi,28.56789,77.250515,2026-11-27T15:30:00.000Z,235,pm25,235,186,78,40,89,31,10
+cpcb_chandni_chowk_delhi_iitm,"Chandni Chowk, Delhi - IITM",Delhi,Delhi,28.656756,77.227234,2026-11-27T15:30:00.000Z,280,pm25,280,258,6,23,84,14,3
+cpcb_chhawla_delhi_dpcc,"Chhawla, Delhi-DPCC",Delhi,Delhi,28.553573,76.993845,2026-11-27T15:30:00.000Z,243,pm10,235,243,36,7,45,32,9
+cpcb_badarpur_delhi_dpcc,"Badarpur, Delhi-DPCC",Delhi,Delhi,28.513305,77.32634,2026-11-27T15:30:00.000Z,227,pm25,227,170,85,7,122,55,33
+cpcb_burari_delhi_dpcc,"Burari, Delhi-DPCC",Delhi,Delhi,28.769667,77.206805,2026-11-27T15:30:00.000Z,260,pm25,260,234,67,20,26,47,10
+cpcb_vasundhara_enclave_delhi_dpcc,"Vasundhara Enclave, Delhi - DPCC",Delhi,Delhi,28.603699,77.321644,2026-11-27T15:30:00.000Z,193,pm10,99,193,63,13,90,16,14
+cpcb_dumra_sitamardhi_bspcb,"Dumra, Sitamardhi - BSPCB",Sitamarhi,Bihar,26.568547,85.517364,2026-11-27T15:30:00.000Z,146,pm10,131,146,41,14,101,30,5
+cpcb_chitragupta_nagar_siwan_bspcb,"Chitragupta Nagar, Siwan - BSPCB",Siwan,Bihar,26.2271665,84.3570427,2026-11-27T15:30:00.000Z,111,pm10,107,111,2,10,73,8,1
+cpcb_sector_25_chandigarh_cpcc,"Sector-25, Chandigarh - CPCC",Chandigarh,Chandigarh,30.751462,76.762879,2026-11-27T15:30:00.000Z,119,pm10,109,119,52,6,42,22,7
+cpcb_sector_22_chandigarh_cpcc,"Sector 22, Chandigarh - CPCC",Chandigarh,Chandigarh,30.735567,76.775714,2026-11-27T15:30:00.000Z,110,pm25,110,108,83,10,80,58,20
+cpcb_kareemganj_gaya_bspcb,"Kareemganj, Gaya - BSPCB",Gaya,Bihar,24.792403,84.992416,2026-11-27T15:30:00.000Z,219,pm10,134,219,6,45,36,21,1
+cpcb_samrat_ashok_nagar_gopalganj_bspcb,"Samrat Ashok Nagar, Gopalganj-BSPCB",Gopalganj,Bihar,26.4690863,84.4480745,2026-11-27T15:30:00.000Z,138,pm25,138,98,31,4,117,25,19
+cpcb_punjabi_bagh_delhi_dpcc,"Punjabi Bagh, Delhi - DPCC",Delhi,Delhi,28.674045,77.131023,2026-11-27T15:30:00.000Z,267,pm25,267,222,68,42,82,37,8
+cpcb_shadipur_delhi_cpcb,"Shadipur, Delhi - CPCB",Delhi,Delhi,28.6514781,77.1473105,2026-11-27T15:30:00.000Z,232,pm25,232,228,,13,79,58,9
+cpcb_sac_isro_satellite_ahmedabad_iitm,"SAC ISRO Satellite, Ahmedabad - IITM",Ahmedabad,Gujarat,23.023389,72.515201,2026-11-27T15:30:00.000Z,108,pm10,69,108,34,12,33,32,5
+cpcb_chandkheda_ahmedabad_iitm,"Chandkheda, Ahmedabad - IITM",Ahmedabad,Gujarat,23.107969,72.574648,2026-11-27T15:30:00.000Z,114,pm10,75,114,46,19,39,32,5
+cpcb_maninagar_ahmedabad_gpcb,"Maninagar, Ahmedabad - GPCB",Ahmedabad,Gujarat,23.002657,72.591912,2026-11-27T15:30:00.000Z,118,pm10,109,118,32,37,40,36,
+cpcb_gyaspur_ahmedabad_iitm,"Gyaspur, Ahmedabad - IITM",Ahmedabad,Gujarat,22.977134,72.553024,2026-11-27T15:30:00.000Z,135,pm10,93,135,70,51,74,14,12
+cpcb_svpi_airport_hansol_ahmedabad_iitm,"SVPI Airport Hansol, Ahmedabad - IITM",Ahmedabad,Gujarat,23.076793,72.627874,2026-11-27T15:30:00.000Z,158,pm10,80,158,59,15,31,33,9
+cpcb_raikhad_ahmedabad_iitm,"Raikhad, Ahmedabad - IITM",Ahmedabad,Gujarat,23.020509,72.579261,2026-11-27T15:30:00.000Z,93,pm10,63,93,72,28,61,20,13
+cpcb_sac_isro_bopal_ahmedabad_iitm,"SAC ISRO Bopal, Ahmedabad - IITM",Ahmedabad,Gujarat,23.041137,72.456691,2026-11-27T15:30:00.000Z,109,pm10,86,109,30,4,24,31,7
+cpcb_rakhial_ahmedabad_iitm,"Rakhial, Ahmedabad - IITM",Ahmedabad,Gujarat,23.016834,72.625775,2026-11-27T15:30:00.000Z,130,no2,69,122,130,22,44,30,15
+cpcb_h_b_colony_bhiwani_hspcb,"H.B. Colony, Bhiwani - HSPCB",Bhiwani,Haryana,28.806223,76.141105,2026-11-27T15:30:00.000Z,236,pm25,236,138,7,3,8,18,5
+cpcb_municipal_corporation_office_dharuhera_hspcb,"Municipal Corporation Office, Dharuhera -  HSPCB",Dharuhera,Haryana,28.2068,76.7997,2026-11-27T15:30:00.000Z,224,pm25,224,206,54,7,30,34,15
+cpcb_sector_11_faridabad_hspcb,"Sector 11, Faridabad - HSPCB",Faridabad,Haryana,28.376058,77.315741,2026-11-27T15:30:00.000Z,253,pm25,253,192,31,11,93,6,6
+cpcb_sector_30_faridabad_hspcb,"Sector 30, Faridabad - HSPCB",Faridabad,Haryana,28.4417,77.3217,2026-11-27T15:30:00.000Z,208,pm25,208,177,38,2,27,3,7
+cpcb_new_industrial_town_faridabad_hspcb,"New Industrial Town, Faridabad - HSPCB",Faridabad,Haryana,28.39072,77.30059,2026-11-27T15:30:00.000Z,260,pm25,260,220,25,6,68,14,11
+cpcb_huda_sector_fatehabad_hspcb,"Huda Sector, Fatehabad - HSPCB",Fatehabad,Haryana,29.503664,75.467934,2026-11-27T15:30:00.000Z,151,pm10,149,151,25,30,51,35,15
+cpcb_vikas_sadan_gurugram_hspcb,"Vikas Sadan, Gurugram - HSPCB",Gurugram,Haryana,28.4501238,77.0263051,2026-11-27T15:30:00.000Z,216,pm25,216,197,8,19,5,34,
+cpcb_sector_51_gurugram_hspcb,"Sector-51, Gurugram - HSPCB",Gurugram,Haryana,28.4227,77.0667,2026-11-27T15:30:00.000Z,223,pm25,223,186,39,7,63,29,13
+cpcb_teri_gram_gurugram_hspcb,"Teri Gram, Gurugram - HSPCB",Gurugram,Haryana,28.4275,77.1465,2026-11-27T15:30:00.000Z,200,pm25,200,169,53,22,41,29,14
+cpcb_gidc_ankleshwar_gpcb,"GIDC, Ankleshwar - GPCB",Ankleshwar,Gujarat,21.613267,73.010555,2026-11-27T15:30:00.000Z,155,pm25,155,,23,6,62,26,4
+cpcb_vidhyanagar_bhavnagar_nexteng_enviro,"Vidhyanagar, Bhavnagar - Nexteng Enviro",Bhavnagar,Gujarat,21.755417,72.139056,2026-11-27T15:30:00.000Z,,,,,,,56,18,
+cpcb_sector_10_gandhinagar_gpcb,"Sector-10, Gandhinagar - GPCB",Gandhinagar,Gujarat,23.221714,72.654328,2026-11-27T15:30:00.000Z,120,pm10,100,120,15,7,38,32,1
+cpcb_gift_city_gandhinagar_iitm,"GIFT City, Gandhinagar - IITM",Gandhinagar,Gujarat,23.163798,72.677768,2026-11-27T15:30:00.000Z,158,pm10,74,158,76,9,38,39,5
+cpcb_iiphg_lekawada_gandhinagar_iitm,"IIPHG Lekawada, Gandhinagar - IITM",Gandhinagar,Gujarat,23.243639,72.68994,2026-11-27T15:30:00.000Z,104,pm10,81,104,40,2,30,21,11
+cpcb_sadanand_nagar_mehsana_nexteng_enviro,"Sadanand Nagar, Mehsana - Nexteng Enviro",Mehsana,Gujarat,23.59315,72.372792,2026-11-27T15:30:00.000Z,80,pm10,,80,28,25,53,14,
+cpcb_gidc_nandesari_nandesari_ind_association,"GIDC, Nandesari - Nandesari Ind. Association",Nandesari,Gujarat,22.410802,73.097923,2026-11-27T15:30:00.000Z,69,pm10,65,69,49,8,41,,
+cpcb_katargam_surat_nexteng_enviro,"Katargam, Surat - Nexteng Enviro",Surat,Gujarat,21.217779,72.834787,2026-11-27T15:30:00.000Z,128,o3,74,98,53,56,47,128,1
+cpcb_dtu_delhi_cpcb,"DTU, Delhi - CPCB",Delhi,Delhi,28.7500499,77.1112615,2026-11-27T15:30:00.000Z,302,pm25,302,225,47,34,29,21,7
+cpcb_jnu_delhi_dpcc,"JNU, Delhi - DPCC",Delhi,Delhi,28.540721,77.168544,2026-11-27T15:30:00.000Z,245,pm25,245,149,72,3,70,22,3
+cpcb_wazirpur_delhi_dpcc,"Wazirpur, Delhi - DPCC",Delhi,Delhi,28.699793,77.165453,2026-11-27T15:30:00.000Z,287,pm10,269,287,107,15,84,29,8
+cpcb_mundka_delhi_dpcc,"Mundka, Delhi - DPCC",Delhi,Delhi,28.684678,77.076574,2026-11-27T15:30:00.000Z,238,pm25,238,235,79,17,72,16,4
+cpcb_uttam_nagar_delhi_dpcc,"Uttam Nagar, Delhi-DPCC",Delhi,Delhi,28.6375265,77.0571176,2026-11-27T15:30:00.000Z,208,pm25,208,124,53,4,54,91,14
+cpcb_crri_mathura_road_delhi_iitm,"CRRI Mathura Road, Delhi - IITM",Delhi,Delhi,28.5512005,77.2735737,2026-11-27T15:30:00.000Z,313,pm10,296,313,35,,79,69,
+cpcb_ignou_maidan_garhi_delhi_dpcc,"IGNOU_Maidan Garhi, Delhi - DPCC",Delhi,Delhi,28.493624,77.201159,2026-11-27T15:30:00.000Z,224,pm25,224,136,49,6,63,63,3
+cpcb_maidan_garhi_delhi_dpcc,"Maidan Garhi, Delhi-DPCC",Delhi,Delhi,28.475672,77.213538,2026-11-27T15:30:00.000Z,155,pm25,155,112,25,10,45,154,2
+cpcb_ghummanhera_delhi_dpcc,"Ghummanhera, Delhi-DPCC",Delhi,Delhi,28.534762,76.91609,2026-11-27T15:30:00.000Z,244,pm10,218,244,84,4,108,21,27
+cpcb_tikri_kalan_delhi_dpcc,"Tikri Kalan, Delhi-DPCC",Delhi,Delhi,28.67518,76.980506,2026-11-27T15:30:00.000Z,168,pm10,131,168,103,9,34,114,5
+cpcb_ashok_vihar_delhi_dpcc,"Ashok Vihar, Delhi - DPCC",Delhi,Delhi,28.695381,77.181665,2026-11-27T15:30:00.000Z,224,pm25,224,190,63,33,85,31,13
+cpcb_talkatora_garden_delhi_dpcc,"Talkatora Garden, Delhi - DPCC",Delhi,Delhi,28.62181,77.1944633,2026-11-27T15:30:00.000Z,171,pm25,171,128,33,5,33,11,1
+cpcb_nsut_jaffarpur_delhi_dpcc,"NSUT Jaffarpur, Delhi - DPCC",Delhi,Delhi,28.594004,76.909423,2026-11-27T15:30:00.000Z,,,,,,,57,70,
+cpcb_najafgarh_delhi_dpcc,"Najafgarh, Delhi - DPCC",Delhi,Delhi,28.570173,76.933762,2026-11-27T15:30:00.000Z,152,pm25,152,113,77,13,22,51,9
+cpcb_anand_vihar_delhi_dpcc,"Anand Vihar, Delhi - DPCC",Delhi,Delhi,28.647622,77.315809,2026-11-27T15:30:00.000Z,249,pm10,216,249,58,74,62,8,7
+cpcb_bapunagar_vadodara_nexteng_enviro,"Bapunagar, Vadodara - Nexteng Enviro",Vadodara,Gujarat,22.320153,73.216285,2026-11-27T15:30:00.000Z,106,pm25,106,88,17,11,97,9,5
+cpcb_phase_1_gidc_vapi_gpcb,"Phase-1 GIDC, Vapi - GPCB",Vapi,Gujarat,20.362421,72.918013,2026-11-27T15:30:00.000Z,97,pm25,97,88,20,16,,13,3
+cpcb_phase_4_gidc_vatva_gpcb,"Phase-4 GIDC, Vatva - GPCB",Vatva,Gujarat,22.969611,72.6435,2026-11-27T15:30:00.000Z,153,pm25,153,131,28,33,31,24,5
+cpcb_patti_mehar_ambala_hspcb,"Patti Mehar, Ambala - HSPCB",Ambala,Haryana,30.379589,76.778328,2026-11-27T15:30:00.000Z,198,pm25,198,142,16,35,89,75,6
+cpcb_arya_nagar_bahadurgarh_hspcb,"Arya Nagar, Bahadurgarh - HSPCB",Bahadurgarh,Haryana,28.6701,76.9254,2026-11-27T15:30:00.000Z,226,pm25,226,216,10,9,50,33,8
+cpcb_jahangirpuri_delhi_dpcc,"Jahangirpuri, Delhi - DPCC",Delhi,Delhi,28.73282,77.170633,2026-11-27T15:30:00.000Z,252,pm25,252,213,96,44,80,33,6
+cpcb_patparganj_delhi_dpcc,"Patparganj, Delhi - DPCC",Delhi,Delhi,28.623763,77.287209,2026-11-27T15:30:00.000Z,164,pm25,164,143,103,12,74,39,1
+cpcb_jawaharlal_nehru_stadium_delhi_dpcc,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,Delhi,28.58028,77.233829,2026-11-27T15:30:00.000Z,202,pm25,202,162,35,41,95,39,15
+cpcb_vivek_vihar_delhi_dpcc,"Vivek Vihar, Delhi - DPCC",Delhi,Delhi,28.672342,77.31526,2026-11-27T15:30:00.000Z,233,pm25,233,177,,37,24,20,7
+cpcb_rohini_delhi_dpcc,"Rohini, Delhi - DPCC",Delhi,Delhi,28.732528,77.11992,2026-11-27T15:30:00.000Z,240,pm25,240,214,80,16,97,23,12
+cpcb_aya_nagar_delhi_iitm,"Aya Nagar, Delhi - IITM",Delhi,Delhi,28.4706914,77.1099364,2026-11-27T15:30:00.000Z,265,pm25,265,168,48,,17,111,
+cpcb_dr_karni_singh_shooting_range_delhi_dpcc,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,Delhi,28.498571,77.26484,2026-11-27T15:30:00.000Z,160,pm25,160,122,68,9,57,60,7
+cpcb_nsit_dwarka_delhi_cpcb,"NSIT Dwarka, Delhi - CPCB",Delhi,Delhi,28.60909,77.0325413,2026-11-27T15:30:00.000Z,160,pm10,155,160,73,13,61,51,7
+cpcb_sector_6_panchkula_hspcb,"Sector-6, Panchkula - HSPCB ",Panchkula,Haryana,30.7057778,76.8531805555555,2026-11-27T15:30:00.000Z,139,pm25,139,,28,11,37,68,
+cpcb_sector_18_panipat_hspcb,"Sector-18, Panipat - HSPCB",Panipat,Haryana,29.432304,76.972765,2026-11-27T15:30:00.000Z,217,pm25,217,126,14,51,18,16,9
+cpcb_f_block_sirsa_hspcb,"F-Block, Sirsa - HSPCB",Sirsa,Haryana,29.5364,75.0158,2026-11-27T15:30:00.000Z,148,pm25,148,124,40,26,86,60,18
+cpcb_murthal_sonipat_hspcb,"Murthal, Sonipat - HSPCB",Sonipat,Haryana,29.0272,77.0621,2026-11-27T15:30:00.000Z,185,pm25,185,119,7,3,24,25,9
+cpcb_gobind_pura_yamuna_nagar_hspcb,"Gobind Pura, Yamuna Nagar - HSPCB",Yamuna Nagar,Haryana,30.1480566,77.2893471,2026-11-27T15:30:00.000Z,,,,,,,51,24,
+cpcb_himuda_complex_phase_1_baddi_hppcb,"HIMUDA Complex Phase-1, Baddi - HPPCB",Baddi,Himachal Pradesh,30.943887,76.801991,2026-11-27T15:30:00.000Z,190,pm25,190,148,,25,33,109,2
+cpcb_khrew_pampore_jkpcc,"Khrew, Pampore - JKPCC",Pampore,Jammu and Kashmir,34.031606,75.009712,2026-11-27T15:30:00.000Z,161,pm25,161,125,10,10,,,
+cpcb_jayanagar_5th_block_bengaluru_kspcb,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru,Karnataka,12.920984,77.584908,2026-11-27T15:30:00.000Z,49,pm10,42,49,19,14,36,13,3
+cpcb_hebbal_bengaluru_kspcb,"Hebbal, Bengaluru - KSPCB",Bengaluru,Karnataka,13.029152,77.585901,2026-11-27T15:30:00.000Z,60,pm10,29,60,29,34,28,36,1
+cpcb_urban_chamarajanagar_kspcb,"Urban, Chamarajanagar - KSPCB",Chamarajanagar,Karnataka,11.55358,76.55521,2026-11-27T15:30:00.000Z,44,pm10,30,44,28,4,24,32,2
+cpcb_kalyana_nagara_chikkamagaluru_kspcb,"Kalyana Nagara, Chikkamagaluru - KSPCB",Chikkamagaluru,Karnataka,13.328028,75.797056,2026-11-27T15:30:00.000Z,40,co,18,31,25,1,40,12,3
+cpcb_kalabhavan_dharwad_kspcb,"Kalabhavan, Dharwad - KSPCB",Dharwad,Karnataka,15.459706,75.008381,2026-11-27T15:30:00.000Z,83,pm10,53,83,28,10,49,24,7
+cpcb_lingaraj_nagar_hubballi_kspcb,"Lingaraj Nagar, Hubballi - KSPCB",Hubballi,Karnataka,15.3714823,75.1160168,2026-11-27T15:30:00.000Z,63,pm10,47,63,9,4,23,21,1
+cpcb_tata_stadium_jorapokhar_jspcb,"Tata Stadium, Jorapokhar - JSPCB",Jorapokhar,Jharkhand,23.707909,86.41467,2026-11-27T15:30:00.000Z,125,pm10,120,125,8,21,39,10,3
+cpcb_sanegurava_halli_bengaluru_kspcb,"Sanegurava Halli, Bengaluru - KSPCB",Bengaluru,Karnataka,12.990328,77.5431385,2026-11-27T15:30:00.000Z,56,pm10,,56,23,6,21,,
+cpcb_shivapura_peenya_bengaluru_kspcb,"Shivapura_Peenya, Bengaluru - KSPCB",Bengaluru,Karnataka,13.0246342,77.5080115,2026-11-27T15:30:00.000Z,,,,,,,51,25,
+cpcb_bapuji_nagar_bengaluru_kspcb,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,Karnataka,12.951913,77.539784,2026-11-27T15:30:00.000Z,32,o3,12,19,26,21,30,32,2
+cpcb_city_railway_station_bengaluru_kspcb,"City Railway Station, Bengaluru - KSPCB",Bengaluru,Karnataka,12.9756843,77.5660749,2026-11-27T15:30:00.000Z,101,co,,95,39,,101,,
+cpcb_btm_layout_bengaluru_cpcb,"BTM Layout, Bengaluru - CPCB",Bengaluru,Karnataka,12.9135218,77.5950804,2026-11-27T15:30:00.000Z,102,pm10,56,102,19,11,,20,2
+cpcb_nise_gwal_pahari_gurugram_iitm,"NISE Gwal Pahari, Gurugram - IITM",Gurugram,Haryana,28.426243,77.160376,2026-11-27T15:30:00.000Z,183,pm25,183,139,31,,34,62,
+cpcb_urban_estate_ii_hisar_hspcb,"Urban Estate-II, Hisar - HSPCB",Hisar,Haryana,29.14056,75.744941,2026-11-27T15:30:00.000Z,,,,,,,48,34,
+cpcb_rishi_nagar_kaithal_hspcb,"Rishi Nagar, Kaithal - HSPCB",Kaithal,Haryana,29.8006,76.4155,2026-11-27T15:30:00.000Z,282,pm25,282,231,22,103,39,16,7
+cpcb_sector_12_karnal_hspcb,"Sector-12, Karnal - HSPCB",Karnal,Haryana,29.6953,77.0027,2026-11-27T15:30:00.000Z,191,pm25,191,150,15,10,25,48,8
+cpcb_general_hospital_mandikhera_nuh_hspcb,"General Hospital, Mandikhera(Nuh) - HSPCB",Mandikhera,Haryana,27.9002,76.9938,2026-11-27T15:30:00.000Z,148,pm25,148,103,43,37,91,60,23
+cpcb_sector_2_imt_manesar_hspcb,"Sector-2 IMT, Manesar - HSPCB",Manesar,Haryana,28.360699,76.93609,2026-11-27T15:30:00.000Z,177,pm25,177,152,34,8,58,28,13
+cpcb_shyam_nagar_palwal_hspcb,"Shyam Nagar, Palwal - HSPCB",Palwal,Haryana,28.1485564,77.3320667,2026-11-27T15:30:00.000Z,87,pm10,32,87,11,22,59,18,3
+cpcb_amity_university_panchgaon_iitm,"Amity University, Panchgaon - IITM",Panchgaon,Haryana,28.3153,76.9143,2026-11-27T15:30:00.000Z,272,pm25,272,153,29,,64,49,4
+cpcb_mahatma_basaveswar_colony_kalaburgi_kspcb,"Mahatma Basaveswar Colony, Kalaburgi - KSPCB",Kalaburagi,Karnataka,17.336318,76.847397,2026-11-27T15:30:00.000Z,40,co,23,32,15,4,40,10,2
+cpcb_diwator_nagar_koppal_kspcb,"Diwator Nagar, Koppal - KSPCB",Koppal,Karnataka,15.34763,76.181767,2026-11-27T15:30:00.000Z,58,no2,25,29,58,22,36,27,3
+cpcb_kadri_mangalore_kspcb,"Kadri, Mangalore - KSPCB",Mangalore,Karnataka,12.88925,74.853,2026-11-27T15:30:00.000Z,65,pm10,56,65,5,7,18,24,3
+cpcb_vijay_nagar_ramanagara_kspcb,"Vijay Nagar, Ramanagara - KSPCB",Ramanagara,Karnataka,12.733409,77.298051,2026-11-27T15:30:00.000Z,42,pm10,27,42,,16,24,26,
+cpcb_rajbagh_srinagar_jkpcc,"Rajbagh, Srinagar - JKPCC",Srinagar,Jammu and Kashmir,34.066206,74.81982,2026-11-27T15:30:00.000Z,116,pm10,92,116,19,3,12,,9
+cpcb_khunmoh_srinagar_jkpcc,"Khunmoh, Srinagar - JKPCC",Srinagar,Jammu and Kashmir,34.06313,74.96017,2026-11-27T15:30:00.000Z,177,pm25,177,166,57,8,,,
+cpcb_vinoba_nagara_shivamogga_kspcb,"Vinoba Nagara, Shivamogga - KSPCB",Shivamogga,Karnataka,13.94,75.555917,2026-11-27T15:30:00.000Z,58,o3,31,44,21,4,21,58,3
+cpcb_thimmalapura_tumakuru_kspcb,"Thimmalapura, Tumakuru - KSPCB",Tumakuru,Karnataka,13.377516,77.099072,2026-11-27T15:30:00.000Z,,,,,,,14,21,
+cpcb_gole_bazar_katni_mppcb,"Gole Bazar, Katni - MPPCB",Katni,Madhya Pradesh,23.50016,80.23284,2026-11-27T15:30:00.000Z,142,pm25,142,132,53,14,55,106,6
+cpcb_sahilara_maihar_kjs_cements,"Sahilara, Maihar - KJS Cements",Maihar,Madhya Pradesh,24.2613009,80.7231783,2026-11-27T15:30:00.000Z,60,pm10,36,60,16,9,21,,
+cpcb_sector_d_industrial_area_mandideep_mppcb,"Sector-D Industrial Area, Mandideep - MPPCB",Mandideep,Madhya Pradesh,23.10844,77.511428,2026-11-27T15:30:00.000Z,231,pm10,231,231,130,46,60,65,6
+cpcb_sector_2_industrial_area_pithampur_mppcb,"Sector-2 Industrial Area, Pithampur - MPPCB",Pithampur,Madhya Pradesh,22.624758,75.675238,2026-11-27T15:30:00.000Z,211,pm25,211,157,32,41,45,61,12
+cpcb_civil_lines_sagar_mppcb,"Civil Lines, Sagar - MPPCB",Sagar,Madhya Pradesh,23.838586,78.759431,2026-11-27T15:30:00.000Z,135,pm25,135,94,27,7,32,117,5
+cpcb_city_center_gwalior_mppcb,"City Center, Gwalior - MPPCB",Gwalior,Madhya Pradesh,26.203442,78.193251,2026-11-27T15:30:00.000Z,155,pm25,155,118,106,13,75,56,4
+cpcb_regional_park_indore_imc,"Regional Park, Indore - IMC",Indore,Madhya Pradesh,22.678,75.8559,2026-11-27T15:30:00.000Z,55,pm25,55,,,13,8,7,0
+cpcb_airport_area_indore_imc,"Airport Area, Indore - IMC",Indore,Madhya Pradesh,22.7289,75.8076,2026-11-27T15:30:00.000Z,88,pm10,,88,18,23,63,11,0
+cpcb_residency_area_indore_imc,"Residency Area, Indore - IMC",Indore,Madhya Pradesh,22.7084,75.8815,2026-11-27T15:30:00.000Z,66,pm25,66,60,14,5,33,13,0
+cpcb_marhatal_jabalpur_mppcb,"Marhatal, Jabalpur - MPPCB",Jabalpur,Madhya Pradesh,23.168606,79.932247,2026-11-27T15:30:00.000Z,145,pm25,145,136,100,14,79,9,6
+cpcb_t_t_nagar_bhopal_mppcb,"T T Nagar, Bhopal - MPPCB",Bhopal,Madhya Pradesh,23.233584,77.400574,2026-11-27T15:30:00.000Z,168,pm10,166,168,60,24,75,102,6
+cpcb_shrivastav_colony_damoh_mppcb,"Shrivastav Colony, Damoh - MPPCB",Damoh,Madhya Pradesh,23.81748678,79.446246,2026-11-27T15:30:00.000Z,139,pm25,139,133,5,31,18,,
+cpcb_maharaj_bada_gwalior_mppcb,"Maharaj Bada, Gwalior - MPPCB",Gwalior,Madhya Pradesh,26.200388,78.147714,2026-11-27T15:30:00.000Z,205,pm10,129,205,67,16,91,128,8
+cpcb_deen_dayal_nagar_gwalior_mppcb,"Deen Dayal Nagar, Gwalior - MPPCB",Gwalior,Madhya Pradesh,26.259242,78.216432,2026-11-27T15:30:00.000Z,244,pm25,244,218,82,19,82,73,7
+cpcb_thavakkara_kannur_kerala_pcb,"Thavakkara, Kannur - Kerala PCB",Kannur,Kerala,11.875,75.3732,2026-11-27T15:30:00.000Z,70,pm10,65,70,15,0,32,27,2
+cpcb_plammoodu_thiruvananthapuram_kerala_pcb,"Plammoodu, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram,Kerala,8.5149093,76.9435879,2026-11-27T15:30:00.000Z,24,pm10,12,24,4,21,19,16,1
+cpcb_corporation_ground_thrissur_kerala_pcb,"Corporation Ground, Thrissur - Kerala PCB",Thrissur,Kerala,10.5324,76.2159,2026-11-27T15:30:00.000Z,51,pm25,51,51,9,1,21,29,0
+cpcb_deen_dayal_nagar_sagar_mppcb,"Deen Dayal Nagar, Sagar - MPPCB",Sagar,Madhya Pradesh,23.8640158,78.80289321,2026-11-27T15:30:00.000Z,65,pm10,63,65,28,4,14,,
+cpcb_bandhavgar_colony_satna_birla_cement,"Bandhavgar Colony, Satna - Birla Cement",Satna,Madhya Pradesh,24.58434363,80.8549414,2026-11-27T15:30:00.000Z,70,pm10,50,70,13,12,20,59,
+cpcb_suryakiran_bhawan_ncl_singrauli_mppcb,"Suryakiran Bhawan NCL, Singrauli - MPPCB",Singrauli,Madhya Pradesh,24.10897,82.64558,2026-11-27T15:30:00.000Z,,,,,,,112,15,
+cpcb_chinchpada_ambernath_mpcb,"Chinchpada, Ambernath - MPCB",Ambernath,Maharashtra,19.215784,73.199781,2026-11-27T15:30:00.000Z,129,pm10,67,129,7,29,46,82,1
+cpcb_shivneri_colony_amravati_mpcb,"Shivneri Colony, Amravati - MPCB",Amravati,Maharashtra,20.9402359,77.7895248,2026-11-27T15:30:00.000Z,90,pm10,62,90,15,13,24,65,2
+cpcb_brahmagiri_udupi_kspcb,"Brahmagiri, Udupi - KSPCB",Udupi,Karnataka,13.34194444,74.74694444,2026-11-27T15:30:00.000Z,64,pm10,53,64,11,10,24,29,2
+cpcb_udyogamandal_eloor_kerala_pcb,"Udyogamandal, Eloor - Kerala PCB",Eloor,Kerala,10.073232,76.302765,2026-11-27T15:30:00.000Z,30,pm10,30,30,5,1,20,18,0
+cpcb_more_chowk_waluj_aurangabad_mpcb,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad,Maharashtra,19.8389439,75.244448,2026-11-27T15:30:00.000Z,74,o3,56,59,17,3,45,74,10
+cpcb_paryavaran_parisar_bhopal_mppcb,"Paryavaran Parisar, Bhopal - MPPCB",Bhopal,Madhya Pradesh,23.210494,77.425409,2026-11-27T15:30:00.000Z,241,pm25,241,192,60,5,87,45,4
+cpcb_midc_chilkalthana_aurangabad_mpcb,"MIDC Chilkalthana, Aurangabad - MPCB",Aurangabad,Maharashtra,19.87562,75.38731,2026-11-27T15:30:00.000Z,141,pm25,141,117,21,9,26,43,1
+cpcb_katrap_badlapur_mpcb,"Katrap, Badlapur - MPCB",Badlapur,Maharashtra,19.16485,73.23409,2026-11-27T15:30:00.000Z,,,,,,,22,34,
+cpcb_bir_beed_mpcb,"Bir, Beed - MPCB",Beed,Maharashtra,18.988474,75.753873,2026-11-27T15:30:00.000Z,83,pm10,53,83,42,14,52,54,4
+cpcb_cbd_belapur_belapur_mpcb,"CBD Belapur, Belapur - MPCB",Belapur,Maharashtra,19.0243902,73.0406721,2026-11-27T15:30:00.000Z,141,pm10,125,141,76,16,32,52,2
+cpcb_midc_khutala_chandrapur_mpcb,"MIDC Khutala, Chandrapur - MPCB",Chandrapur,Maharashtra,19.9775302,79.2337086,2026-11-27T15:30:00.000Z,185,pm25,185,152,13,17,39,58,2
+cpcb_chauhan_colony_chandrapur_mpcb,"Chauhan Colony, Chandrapur - MPCB",Chandrapur,Maharashtra,19.9629,79.298714,2026-11-27T15:30:00.000Z,113,pm25,113,106,11,13,7,42,2
+cpcb_khadakpada_kalyan_mpcb,"Khadakpada, Kalyan - MPCB",Kalyan,Maharashtra,19.25292,73.142019,2026-11-27T15:30:00.000Z,161,pm25,161,129,37,,,8,1
+cpcb_pimpleshwar_mandir_kalyan_mpcb,"Pimpleshwar Mandir, Kalyan - MPCB",Kalyan,Maharashtra,19.192056,72.9585188,2026-11-27T15:30:00.000Z,117,pm25,117,83,10,6,40,82,4
+cpcb_shivaji_university_kolhapur_mpcb,"Shivaji University, Kolhapur - MPCB",Kolhapur,Maharashtra,16.6870449,74.2505872,2026-11-27T15:30:00.000Z,78,pm25,78,71,43,3,34,34,3
+cpcb_sawe_wadi_latur_mpcb,"Sawe Wadi, Latur - MPCB",Latur,Maharashtra,18.39963,76.57452,2026-11-27T15:30:00.000Z,71,pm25,71,63,25,2,29,31,8
+cpcb_kamble_tarf_birwadi_mahad_mpcb,"Kamble Tarf Birwadi, Mahad - MPCB",Mahad,Maharashtra,18.1023399,73.4783687,2026-11-27T15:30:00.000Z,112,pm10,88,112,17,29,15,41,7
+cpcb_mahesh_nagar_malegaon_mpcb,"Mahesh Nagar, Malegaon - MPCB",Malegaon,Maharashtra,20.555712,74.529236,2026-11-27T15:30:00.000Z,153,pm25,153,101,,4,31,31,1
+cpcb_kalu_nagar_dombivli_mpcb,"Kalu Nagar, Dombivli - MPCB",Dombivli,Maharashtra,19.2268427,73.0788456,2026-11-27T15:30:00.000Z,106,pm25,106,101,26,26,48,54,19
+cpcb_ashta_vinayak_nagar_hingoli_mpcb,"Ashta Vinayak Nagar, Hingoli - MPCB",Hingoli,Maharashtra,19.710842,77.151824,2026-11-27T15:30:00.000Z,132,o3,57,54,15,14,24,132,3
+cpcb_prabhat_colony_jalgaon_mpcb,"Prabhat Colony, Jalgaon - MPCB",Jalgaon,Maharashtra,21.001264,75.565602,2026-11-27T15:30:00.000Z,91,pm25,91,91,24,12,46,48,2
+cpcb_old_midc_jalna_mpcb,"Old MIDC, Jalna - MPCB",Jalna,Maharashtra,19.854616,75.905894,2026-11-27T15:30:00.000Z,154,pm10,110,154,31,11,28,70,4
+cpcb_tilak_nagar_kalyan_mpcb,"Tilak Nagar, Kalyan-MPCB",Kalyan,Maharashtra,19.247433,73.120761,2026-11-27T15:30:00.000Z,191,pm25,191,148,46,18,40,64,11
+cpcb_borivali_east_mumbai_iitm,"Borivali East, Mumbai - IITM",Mumbai,Maharashtra,19.23241,72.86895,2026-11-27T15:30:00.000Z,98,pm10,91,98,30,,52,60,3
+cpcb_navy_nagar_colaba_mumbai_iitm,"Navy Nagar-Colaba, Mumbai - IITM",Mumbai,Maharashtra,18.897756,72.81332,2026-11-27T15:30:00.000Z,223,pm25,223,156,70,18,39,97,8
+cpcb_deonar_mumbai_iitm,"Deonar, Mumbai - IITM",Mumbai,Maharashtra,19.04946,72.923,2026-11-27T15:30:00.000Z,119,pm25,119,113,52,4,78,55,13
+cpcb_chakala_andheri_east_mumbai_iitm,"Chakala-Andheri East, Mumbai - IITM",Mumbai,Maharashtra,19.11074,72.86084,2026-11-27T15:30:00.000Z,122,pm10,114,122,69,2,54,46,19
+cpcb_mazgaon_mumbai_iitm,"Mazgaon, Mumbai - IITM",Mumbai,Maharashtra,18.96702,72.84214,2026-11-27T15:30:00.000Z,130,pm10,96,130,92,5,73,97,12
+cpcb_bhayandar_west_mira_bhayandar_mpcb,"Bhayandar West, Mira-Bhayandar - MPCB",Mira-Bhayandar,Maharashtra,19.296481,72.840923,2026-11-27T15:30:00.000Z,,,,,,,33,58,
+cpcb_worli_mumbai_mpcb,"Worli, Mumbai - MPCB",Mumbai,Maharashtra,18.9936162,72.8128113,2026-11-27T15:30:00.000Z,89,pm10,89,89,65,21,65,48,4
+cpcb_kandivali_west_mumbai_bmc,"Kandivali West, Mumbai - BMC",Mumbai,Maharashtra,19.215859,72.831718,2026-11-27T15:30:00.000Z,110,pm25,110,98,80,5,25,40,2
+cpcb_kherwadi_bandra_east_mumbai_mpcb,"Kherwadi_Bandra East, Mumbai - MPCB",Mumbai,Maharashtra,19.0632143,72.8456324,2026-11-27T15:30:00.000Z,142,pm25,142,117,8,1,23,2,3
+cpcb_chembur_mumbai_mpcb,"Chembur, Mumbai - MPCB",Mumbai,Maharashtra,19.0364585,72.8954371,2026-11-27T15:30:00.000Z,99,pm10,80,99,67,9,39,39,7
+cpcb_bandra_kurla_complex_mumbai_iitm,"Bandra Kurla Complex, Mumbai - IITM",Mumbai,Maharashtra,19.053536,72.84643,2026-11-27T15:30:00.000Z,165,pm25,165,142,63,23,66,21,6
+cpcb_bandra_kurla_complex_mumbai_mpcb,"Bandra Kurla Complex, Mumbai - MPCB",Mumbai,Maharashtra,19.065931,72.862131,2026-11-27T15:30:00.000Z,135,pm10,91,135,75,4,17,49,3
+cpcb_borivali_east_mumbai_mpcb,"Borivali East, Mumbai - MPCB",Mumbai,Maharashtra,19.2243333,72.8658113,2026-11-27T15:30:00.000Z,,,,,10,12,5,,2
+cpcb_kurla_mumbai_mpcb,"Kurla, Mumbai - MPCB",Mumbai,Maharashtra,19.0863,72.8888,2026-11-27T15:30:00.000Z,112,pm10,94,112,7,39,,29,0
+cpcb_mindspace_malad_west_mumbai_mpcb,"Mindspace-Malad West, Mumbai - MPCB",Mumbai,Maharashtra,19.1878657,72.8304069,2026-11-27T15:30:00.000Z,130,pm10,122,130,57,27,15,18,13
+cpcb_deopur_dhule_mpcb,"Deopur, Dhule - MPCB",Dhule,Maharashtra,20.918946,74.776388,2026-11-27T15:30:00.000Z,108,pm10,80,108,37,2,21,36,1
+cpcb_malad_west_mumbai_iitm,"Malad West, Mumbai - IITM",Mumbai,Maharashtra,19.19709,72.82204,2026-11-27T15:30:00.000Z,125,pm10,,125,58,44,47,56,7
+cpcb_khindipada_bhandup_west_mumbai_iitm,"Khindipada-Bhandup West, Mumbai - IITM",Mumbai,Maharashtra,19.1653323,72.922099,2026-11-27T15:30:00.000Z,106,pm10,89,106,44,13,36,66,5
+cpcb_dnyaneshwar_nagar_solapur_mpcb,"Dnyaneshwar Nagar, Solapur - MPCB",Solapur,Maharashtra,17.6336264,75.9132495,2026-11-27T15:30:00.000Z,68,pm10,21,68,20,4,35,26,3
+cpcb_kasarvadavali_thane_mpcb,"Kasarvadavali, Thane - MPCB",Thane,Maharashtra,19.26777,72.97182,2026-11-27T15:30:00.000Z,65,pm25,65,,54,,43,48,8
+cpcb_upvan_fort_thane_mpcb,"Upvan Fort, Thane - MPCB",Thane,Maharashtra,19.222279,72.957979,2026-11-27T15:30:00.000Z,97,pm10,78,97,18,12,27,59,4
+cpcb_vithalwadi_ulhasnagar_mpcb,"Vithalwadi, Ulhasnagar - MPCB",Ulhasnagar,Maharashtra,19.2307571,73.155192,2026-11-27T15:30:00.000Z,111,pm10,82,111,1,5,45,73,2
+cpcb_sidhi_vinayak_nagar_ulhasnagar_mpcb,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Ulhasnagar,Maharashtra,19.235581,73.159121,2026-11-27T15:30:00.000Z,122,pm25,122,121,40,30,6,69,6
+cpcb_golani_naka_vasai_mpcb,"Golani Naka, Vasai-MPCB",Vasai,Maharashtra,19.409313,72.86661,2026-11-27T15:30:00.000Z,141,pm10,88,141,72,15,106,4,2
+cpcb_bolinj_virar_mpcb,"Bolinj, Virar - MPCB",Virar,Maharashtra,19.445821,72.7988231,2026-11-27T15:30:00.000Z,102,pm10,96,102,39,5,43,15,4
+cpcb_kopripada_vashi_navi_mumbai_mpcb,"Kopripada-Vashi, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,19.090337,73.014232,2026-11-27T15:30:00.000Z,125,pm25,125,100,31,13,40,52,5
+cpcb_sanpada_navi_mumbai_mpcb,"Sanpada, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,19.0575752,73.0151367,2026-11-27T15:30:00.000Z,89,pm10,47,89,20,4,42,70,10
+cpcb_mahape_navi_mumbai_mpcb,"Mahape, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,19.1135051,73.008978,2026-11-27T15:30:00.000Z,117,pm10,79,117,43,4,,10,1
+cpcb_sector_2e_kalamboli_navi_mumbai_mpcb,"Sector-2E Kalamboli, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,19.02579,73.10297,2026-11-27T15:30:00.000Z,106,pm10,69,106,19,5,27,7,14
+cpcb_masoom_colony_parbhani_mpcb,"Masoom Colony, Parbhani - MPCB",Parbhani,Maharashtra,19.265594,76.761463,2026-11-27T15:30:00.000Z,108,pm10,79,108,14,13,12,71,2
+cpcb_transport_nagar_nigdi_pimpri_chinchwad_iitm,"Transport Nagar-Nigdi, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,Maharashtra,18.664282,73.763966,2026-11-27T15:30:00.000Z,,,,,,,22,29,
+cpcb_jn_stadium_shillong_meghalaya_pcb,"JN Stadium, Shillong - Meghalaya PCB",Shillong,Meghalaya,25.5803419,91.8942571,2026-11-27T15:30:00.000Z,60,o3,,29,1,43,47,60,13
+cpcb_sikulpuikawn_aizawl_mizoram_pcb,"Sikulpuikawn, Aizawl - Mizoram PCB",Aizawl,Mizoram,23.7176342,92.7192841,2026-11-27T15:30:00.000Z,26,pm10,,26,0,9,3,1,0
+cpcb_kalidaspur_balasore_ospcb,"Kalidaspur, Balasore - OSPCB",Balasore,Odisha,21.51161,86.89088,2026-11-27T15:30:00.000Z,138,pm25,138,106,11,11,66,45,6
+cpcb_lingraj_mandir_bhubaneswar_ospcb,"Lingraj Mandir, Bhubaneswar - OSPCB",Bhubaneswar,Odisha,20.24079,85.836784,2026-11-27T15:30:00.000Z,153,pm25,153,111,33,16,21,58,3
+cpcb_tata_township_bileipada_ospcb,"Tata Township, Bileipada - OSPCB",Bileipada,Odisha,22.06156703,85.47409613,2026-11-27T15:30:00.000Z,,,,,15,7,43,15,9
+cpcb_gm_office_brajrajnagar_ospcb,"GM Office, Brajrajnagar - OSPCB",Brajrajnagar,Odisha,21.8004996,83.8396977,2026-11-27T15:30:00.000Z,62,co,33,46,15,18,62,43,11
+cpcb_vijay_nagar_sangli_mpcb,"Vijay Nagar, Sangli - MPCB",Sangli,Maharashtra,16.5038,74.3623,2026-11-27T15:30:00.000Z,82,pm10,77,82,30,3,39,34,10
+cpcb_koyana_nagar_satara_mpcb,"Koyana Nagar, Satara - MPCB",Satara,Maharashtra,17.696651,74.003387,2026-11-27T15:30:00.000Z,73,o3,31,40,30,6,36,73,4
+cpcb_ratandeep_housing_society_solapur_mpcb,"Ratandeep Housing Society, Solapur - MPCB",Solapur,Maharashtra,17.65439,75.90649,2026-11-27T15:30:00.000Z,75,pm10,66,75,36,5,38,31,6
+cpcb_railway_lines_solapur_mpcb_formerly_know_as_solapur_solapur_mpcb,"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",Solapur,Maharashtra,17.668924,75.901173,2026-11-27T15:30:00.000Z,81,co,34,59,45,4,81,58,6
+cpcb_katraj_dairy_pune_mpcb,"Katraj Dairy, Pune - MPCB",Pune,Maharashtra,18.45445,73.854155,2026-11-27T15:30:00.000Z,89,pm10,45,89,58,2,58,33,6
+cpcb_savitribai_phule_pune_university_pune_mpcb,"Savitribai Phule Pune University, Pune - MPCB",Pune,Maharashtra,18.547056,73.826908,2026-11-27T15:30:00.000Z,116,pm10,80,116,50,3,54,74,9
+cpcb_hadapsar_pune_iitm,"Hadapsar, Pune - IITM",Pune,Maharashtra,18.501793,73.927532,2026-11-27T15:30:00.000Z,147,pm10,97,147,98,,62,40,
+cpcb_dhankawadi_pune_iitm,"Dhankawadi, Pune - IITM",Pune,Maharashtra,18.459883,73.852193,2026-11-27T15:30:00.000Z,153,pm10,129,153,35,,22,,
+cpcb_bhumkar_nagar_pimpri_chinchwad_iitm,"Bhumkar Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,Maharashtra,18.60577,73.749976,2026-11-27T15:30:00.000Z,187,pm10,167,187,131,,56,55,
+cpcb_thergaon_pimpri_chinchwad_mpcb,"Thergaon, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Maharashtra,18.616318,73.765797,2026-11-27T15:30:00.000Z,116,pm10,100,116,86,2,31,63,9
+cpcb_bhosari_pimpri_chinchwad_iitm,"Bhosari, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,Maharashtra,18.640051,73.848956,2026-11-27T15:30:00.000Z,163,pm25,163,154,82,,65,22,
+cpcb_park_street_wakad_pimpri_chinchwad_mpcb,"Park Street Wakad, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Maharashtra,18.59051,73.77946,2026-11-27T15:30:00.000Z,116,pm10,58,116,95,7,39,43,2
+cpcb_gavalinagar_pimpri_chinchwad_mpcb,"Gavalinagar, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Maharashtra,18.63673,73.82487,2026-11-27T15:30:00.000Z,126,pm10,80,126,75,2,25,51,13
+cpcb_pandav_nagari_nashik_mpcb,"Pandav Nagari, Nashik - MPCB",Nashik,Maharashtra,19.9591346,73.7788008,2026-11-27T15:30:00.000Z,120,pm10,81,120,23,2,21,26,3
+cpcb_gangapur_road_nashik_mpcb,"Gangapur Road, Nashik - MPCB",Nashik,Maharashtra,20.0073285,73.7762427,2026-11-27T15:30:00.000Z,93,pm10,56,93,,4,26,45,4
+cpcb_hirawadi_nashik_mpcb,"Hirawadi, Nashik - MPCB",Nashik,Maharashtra,20.021503,73.813844,2026-11-27T15:30:00.000Z,133,pm10,98,133,9,16,47,22,3
+cpcb_tondare_taloja_navi_mumbai_mpcb,"Tondare-Taloja, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,19.063,73.1209,2026-11-27T15:30:00.000Z,120,pm10,117,120,16,3,37,11,8
+cpcb_mahal_nagpur_mpcb,"Mahal, Nagpur - MPCB",Nagpur,Maharashtra,21.14472,79.107595,2026-11-27T15:30:00.000Z,260,pm25,260,165,42,49,62,59,10
+cpcb_sneh_nagar_nanded_mpcb,"Sneh Nagar, Nanded - MPCB",Nanded,Maharashtra,19.173852,77.296291,2026-11-27T15:30:00.000Z,,,,,,,23,64,
+cpcb_panchawati_pashan_pune_iitm,"Panchawati_Pashan, Pune - IITM",Pune,Maharashtra,18.536457,73.805454,2026-11-27T15:30:00.000Z,118,pm25,118,117,26,,60,45,
+cpcb_kalal_majra_khanna_ppcb,"Kalal Majra, Khanna - PPCB",Khanna,Punjab,30.736056,76.209694,2026-11-27T15:30:00.000Z,252,pm25,252,140,21,10,67,29,6
+cpcb_punjab_agricultural_university_ludhiana_ppcb,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,Punjab,30.9028,75.8086,2026-11-27T15:30:00.000Z,189,pm25,189,130,24,12,59,37,5
+cpcb_rimt_university_mandi_gobindgarh_ppcb,"RIMT University, Mandi Gobindgarh - PPCB",Mandi Gobindgarh,Punjab,30.649961,76.331442,2026-11-27T15:30:00.000Z,242,pm25,242,214,20,19,56,56,5
+cpcb_model_town_patiala_ppcb,"Model Town, Patiala - PPCB",Patiala,Punjab,30.349388,76.366642,2026-11-27T15:30:00.000Z,160,pm10,137,160,16,41,71,66,6
+cpcb_ratanpura_rupnagar_ambuja_cements,"Ratanpura, Rupnagar - Ambuja Cements",Rupnagar,Punjab,31.0325454,76.5623046,2026-11-27T15:30:00.000Z,,,,,,,39,,
+cpcb_civil_lines_ajmer_rspcb,"Civil Lines,  Ajmer - RSPCB",Ajmer,Rajasthan,26.470859,74.646594,2026-11-27T15:30:00.000Z,101,pm10,91,101,49,8,30,80,3
+cpcb_vigyan_nagar_alwar_rspcb,"Vigyan Nagar, Alwar - RSPCB",Alwar,Rajasthan,27.598796,76.63861,2026-11-27T15:30:00.000Z,126,pm10,126,126,31,8,48,26,2
+cpcb_moti_doongri_alwar_rspcb,"Moti Doongri, Alwar - RSPCB",Alwar,Rajasthan,27.554793,76.611536,2026-11-27T15:30:00.000Z,125,pm25,125,102,69,19,61,38,11
+cpcb_mm_ground_bikaner_rspcb,"MM Ground, Bikaner - RSPCB",Bikaner,Rajasthan,28.018792,73.292658,2026-11-27T15:30:00.000Z,215,pm10,151,215,100,4,110,32,14
+cpcb_new_colony_bundi_rspcb,"New Colony, Bundi - RSPCB",Bundi,Rajasthan,25.435774,75.644272,2026-11-27T15:30:00.000Z,125,pm10,91,125,89,12,43,103,8
+cpcb_shastri_nagar_chittorgarh_rspcb,"Shastri Nagar, Chittorgarh - RSPCB",Chittorgarh,Rajasthan,24.892047,74.623527,2026-11-27T15:30:00.000Z,188,pm25,188,154,61,,,,11
+cpcb_subash_chowk_churu_rspcb,"Subash Chowk, Churu - RSPCB",Churu,Rajasthan,28.296139,74.961696,2026-11-27T15:30:00.000Z,202,pm10,149,202,52,8,37,99,9
+cpcb_shyopura_deeg_rspcb,"Shyopura, Deeg-RSPCB",Deeg,Rajasthan,27.46701,77.30081,2026-11-27T15:30:00.000Z,66,pm10,58,66,25,8,13,38,5
+cpcb_raja_ganj_dholpur_rspcb,"Raja Ganj, Dholpur - RSPCB",Dholpur,Rajasthan,26.699557,77.898881,2026-11-27T15:30:00.000Z,77,pm10,75,77,43,5,40,39,9
+cpcb_housing_board_hanumangarh_rspcb,"Housing Board, Hanumangarh - RSPCB",Hanumangarh,Rajasthan,29.61075,74.283608,2026-11-27T15:30:00.000Z,176,pm10,96,176,41,8,71,45,9
+cpcb_krishna_nagar_bharatpur_rspcb,"Krishna Nagar, Bharatpur - RSPCB",Bharatpur,Rajasthan,27.215415,77.50873,2026-11-27T15:30:00.000Z,190,pm10,140,190,62,4,79,58,20
+cpcb_pratap_nagar_bhilwara_rspcb,"Pratap Nagar, Bhilwara - RSPCB",Bhilwara,Rajasthan,25.339605,74.618883,2026-11-27T15:30:00.000Z,111,pm10,101,111,45,11,43,108,
+cpcb_riico_ind_area_iii_bhiwadi_rspcb,"RIICO Ind. Area III, Bhiwadi - RSPCB",Bhiwadi,Rajasthan,28.194909,76.862296,2026-11-27T15:30:00.000Z,247,pm25,247,236,50,6,55,40,12
+cpcb_ferro_chrome_colony_byasanagar_ospcb,"Ferro Chrome Colony, Byasanagar - OSPCB",Byasanagar,Odisha,20.94185,86.1151,2026-11-27T15:30:00.000Z,136,pm25,136,106,19,11,56,42,4
+cpcb_cda_area_cuttack_ospcb,"CDA Area, Cuttack - OSPCB",Cuttack,Odisha,20.48891,85.84768,2026-11-27T15:30:00.000Z,105,pm25,105,104,11,14,30,61,2
+cpcb_jagamohanpur_keonjhar_ospcb,"Jagamohanpur, Keonjhar - OSPCB",Keonjhar,Odisha,21.6439,85.599355,2026-11-27T15:30:00.000Z,97,pm10,61,97,16,13,92,10,9
+cpcb_raghunathpali_rourkela_ospcb,"Raghunathpali, Rourkela - OSPCB",Rourkela,Odisha,22.220833,84.809444,2026-11-27T15:30:00.000Z,114,pm25,114,104,15,6,19,10,
+cpcb_fertilizer_township_rourkela_ospcb,"Fertilizer Township, Rourkela - OSPCB",Rourkela,Odisha,22.18972222,84.86277778,2026-11-27T15:30:00.000Z,77,pm10,72,77,11,12,26,,
+cpcb_sector_2_rourkela_ospcb,"Sector-2, Rourkela - OSPCB",Rourkela,Odisha,22.245,84.88111111,2026-11-27T15:30:00.000Z,72,pm10,36,72,19,,18,,
+cpcb_omc_colony_suakati_ospcb,"OMC Colony, Suakati - OSPCB",Suakati,Odisha,21.606865,85.510538,2026-11-27T15:30:00.000Z,178,pm25,178,139,10,14,22,74,10
+cpcb_jawahar_nagar_puducherry_ppcc,"Jawahar Nagar, Puducherry - PPCC",Puducherry,Puducherry,11.9309,79.8027,2026-11-27T15:30:00.000Z,34,co,9,15,15,9,34,17,2
+cpcb_golden_temple_amritsar_ppcb,"Golden Temple, Amritsar - PPCB",Amritsar,Punjab,31.62,74.876512,2026-11-27T15:30:00.000Z,178,pm25,178,171,21,19,33,15,4
+cpcb_hardev_nagar_bathinda_ppcb,"Hardev Nagar, Bathinda - PPCB",Bathinda,Punjab,30.233011,74.907758,2026-11-27T15:30:00.000Z,205,pm25,205,168,24,6,3,,
+cpcb_talcher_coalfields_talcher_ospcb,"Talcher Coalfields,Talcher - OSPCB",Talcher,Odisha,20.9360711,85.1707021,2026-11-27T15:30:00.000Z,205,pm25,205,188,19,57,29,20,4
+cpcb_barsua_iron_ore_mines_tensa_ospcb,"Barsua Iron Ore Mines, Tensa - OSPCB",Tensa,Odisha,21.869985,85.167016,2026-11-27T15:30:00.000Z,,,,,,,70,,
+cpcb_dabuna_nayagarh_ospcb,"Dabuna, Nayagarh - OSPCB",Nayagarh,Odisha,21.847279,85.416905,2026-11-27T15:30:00.000Z,154,pm10,119,154,9,5,26,43,9
+cpcb_nua_sandhakuda_paradeep_ospcb,"Nua Sandhakuda, Paradeep - OSPCB",Paradeep,Odisha,20.258828,86.665185,2026-11-27T15:30:00.000Z,246,pm25,246,129,14,22,87,33,5
+cpcb_rati_talai_banswara_rspcb,"Rati Talai, Banswara - RSPCB",Banswara,Rajasthan,23.55519,74.44001,2026-11-27T15:30:00.000Z,121,o3,96,96,35,8,15,121,4
+cpcb_railway_colony_barmer_rspcb,"Railway Colony, Barmer - RSPCB",Barmer,Rajasthan,25.747299,71.393989,2026-11-27T15:30:00.000Z,127,o3,49,87,27,9,38,127,4
+cpcb_govt_iti_kotputli_rspcb,"Govt ITI, Kotputli-RSPCB",Kotputli,Rajasthan,27.701529,76.20681,2026-11-27T15:30:00.000Z,76,o3,56,,58,7,12,76,6
+cpcb_karni_colony_nagaur_rspcb,"Karni Colony, Nagaur - RSPCB",Nagaur,Rajasthan,27.213494,73.734444,2026-11-27T15:30:00.000Z,231,pm10,149,231,55,10,43,72,12
+cpcb_behror_mobile_van_neemrana_rspcb,"Behror Mobile Van, Neemrana - RSPCB",Neemrana,Rajasthan,27.980991,76.398084,2026-11-27T15:30:00.000Z,,,,,,,22,86,
+cpcb_indira_colony_vistar_pali_rspcb,"Indira Colony Vistar, Pali - RSPCB",Pali,Rajasthan,25.771061,73.340227,2026-11-27T15:30:00.000Z,106,pm25,106,84,33,9,43,38,11
+cpcb_dhoinda_rajsamand_rspcb,"Dhoinda, Rajsamand - RSPCB",Rajsamand,Rajasthan,25.03636,73.883502,2026-11-27T15:30:00.000Z,90,pm25,90,82,57,8,40,56,18
+cpcb_sahu_nagar_sawai_madhopur_rspcb,"Sahu Nagar, Sawai Madhopur - RSPCB",Sawai Madhopur,Rajasthan,26.031443,76.359327,2026-11-27T15:30:00.000Z,157,pm25,157,142,46,5,69,79,11
+cpcb_radhakishan_pura_sikar_rspcb,"Radhakishan Pura, Sikar - RSPCB",Sikar,Rajasthan,27.608912,75.153302,2026-11-27T15:30:00.000Z,206,pm10,166,206,60,8,67,85,19
+cpcb_vedhaynath_colony_sirohi_rspcb,"Vedhaynath Colony, Sirohi - RSPCB",Sirohi,Rajasthan,24.885261,72.857549,2026-11-27T15:30:00.000Z,101,pm10,82,101,54,8,35,54,3
+cpcb_sector_2_murlipura_jaipur_rspcb,"Sector-2 Murlipura, Jaipur - RSPCB",Jaipur,Rajasthan,26.960669,75.771817,2026-11-27T15:30:00.000Z,170,pm10,124,170,74,16,121,77,4
+cpcb_riico_sitapura_jaipur_rspcb,"RIICO Sitapura, Jaipur - RSPCB",Jaipur,Rajasthan,26.786682,75.827928,2026-11-27T15:30:00.000Z,213,pm10,165,213,118,4,113,51,18
+cpcb_adarsh_nagar_jaipur_rspcb,"Adarsh Nagar, Jaipur - RSPCB",Jaipur,Rajasthan,26.902909,75.836858,2026-11-27T15:30:00.000Z,142,pm25,142,122,86,23,44,70,13
+cpcb_gandhi_nagar_jaipur_rspcb,"Gandhi Nagar, Jaipur-RSPCB",Jaipur,Rajasthan,26.883708,75.802868,2026-11-27T15:30:00.000Z,123,no2,58,89,123,,,,
+cpcb_police_commissionerate_jaipur_rspcb,"Police Commissionerate, Jaipur - RSPCB",Jaipur,Rajasthan,26.9164092,75.7994901,2026-11-27T15:30:00.000Z,149,pm10,89,149,59,24,53,58,32
+cpcb_sadar_bazar_jaisalmer_rspcb,"Sadar Bazar, Jaisalmer - RSPCB",Jaisalmer,Rajasthan,26.912329,70.909168,2026-11-27T15:30:00.000Z,184,pm10,114,184,77,2,41,75,18
+cpcb_mudtra_sili_jalore_rspcb,"Mudtra Sili, Jalore - RSPCB",Jalore,Rajasthan,25.344694,72.626208,2026-11-27T15:30:00.000Z,178,pm10,144,178,86,8,66,66,10
+cpcb_rajlaxmi_nagar_jhalawar_rspcb,"Rajlaxmi Nagar, Jhalawar - RSPCB",Jhalawar,Rajasthan,24.588397,76.172782,2026-11-27T15:30:00.000Z,222,pm25,222,189,67,19,51,76,
+cpcb_indra_nagar_jhunjhunu_rspcb,"Indra Nagar, Jhunjhunu - RSPCB",Jhunjhunu,Rajasthan,28.108988,75.386577,2026-11-27T15:30:00.000Z,145,pm10,111,145,67,6,44,76,11
+cpcb_old_city_sri_ganganagar_rspcb,"Old City, Sri Ganganagar - RSPCB",Sri Ganganagar,Rajasthan,29.931624,73.864511,2026-11-27T15:30:00.000Z,188,pm10,52,188,98,21,64,92,20
+cpcb_shastri_nagar_tonk_rspcb,"Shastri Nagar, Tonk - RSPCB",Tonk,Rajasthan,26.159933,75.780517,2026-11-27T15:30:00.000Z,212,pm25,212,209,53,5,85,71,10
+cpcb_zero_point_gici_gangtok_sspcb,"Zero Point GICI, Gangtok - SSPCB",Gangtok,Sikkim,27.33853,88.614099,2026-11-27T15:30:00.000Z,35,pm25,35,33,8,1,7,2,2
+cpcb_collectorate_jodhpur_rspcb,"Collectorate, Jodhpur - RSPCB",Jodhpur,Rajasthan,26.268249,73.0193853,2026-11-27T15:30:00.000Z,155,pm10,116,155,29,8,78,79,11
+cpcb_digari_kalan_jodhpur_rspcb,"Digari Kalan, Jodhpur - RSPCB",Jodhpur,Rajasthan,26.29581,73.082283,2026-11-27T15:30:00.000Z,146,pm10,119,146,37,4,45,69,4
+cpcb_mandor_jodhpur_rspcb,"Mandor, Jodhpur - RSPCB",Jodhpur,Rajasthan,26.358805,73.047444,2026-11-27T15:30:00.000Z,122,pm10,74,122,40,8,24,100,4
+cpcb_jhalamand_jodhpur_rspcb,"Jhalamand, Jodhpur - RSPCB",Jodhpur,Rajasthan,26.215415,73.070156,2026-11-27T15:30:00.000Z,121,pm10,83,121,46,8,36,103,14
+cpcb_kodungaiyur_chennai_tnpcb,"Kodungaiyur, Chennai - TNPCB",Chennai,Tamil Nadu,13.1278,80.2642,2026-11-27T15:30:00.000Z,52,co,31,45,13,6,52,31,2
+cpcb_perungudi_chennai_tnpcb,"Perungudi, Chennai - TNPCB",Chennai,Tamil Nadu,12.9533,80.2357,2026-11-27T15:30:00.000Z,34,co,19,,14,2,34,0,4
+cpcb_arumbakkam_chennai_tnpcb,"Arumbakkam, Chennai - TNPCB",Chennai,Tamil Nadu,13.0664,80.2112,2026-11-27T15:30:00.000Z,66,pm10,34,66,18,3,,,3
+cpcb_royapuram_chennai_tnpcb,"Royapuram, Chennai - TNPCB",Chennai,Tamil Nadu,13.1036,80.2909,2026-11-27T15:30:00.000Z,32,co,20,20,14,2,32,15,4
+cpcb_dhanmandi_kota_rspcb,"Dhanmandi, Kota - RSPCB",Kota,Rajasthan,25.16409,75.858137,2026-11-27T15:30:00.000Z,177,pm25,177,151,35,28,49,69,4
+cpcb_shrinath_puram_kota_rspcb,"Shrinath Puram, Kota - RSPCB",Kota,Rajasthan,25.14389,75.821256,2026-11-27T15:30:00.000Z,239,pm25,239,138,28,12,99,73,11
+cpcb_manali_village_chennai_tnpcb,"Manali Village, Chennai - TNPCB",Chennai,Tamil Nadu,13.1662,80.2584,2026-11-27T15:30:00.000Z,40,pm10,28,40,22,11,35,33,2
+cpcb_sidco_kurichi_coimbatore_tnpcb,"SIDCO Kurichi, Coimbatore - TNPCB",Coimbatore,Tamil Nadu,10.942451,76.978996,2026-11-27T15:30:00.000Z,,,,,,,39,20,
+cpcb_shahjahan_garden_agra_uppcb,"Shahjahan Garden, Agra - UPPCB",Agra,Uttar Pradesh,27.169338,78.03582,2026-11-27T15:30:00.000Z,126,pm10,86,126,11,31,39,19,1
+cpcb_shastripuram_agra_uppcb,"Shastripuram, Agra - UPPCB",Agra,Uttar Pradesh,27.19862,77.92066,2026-11-27T15:30:00.000Z,88,pm10,53,88,13,37,6,4,3
+cpcb_sanjay_palace_agra_uppcb,"Sanjay Palace, Agra - UPPCB",Agra,Uttar Pradesh,27.19865833,78.00598056,2026-11-27T15:30:00.000Z,196,pm25,196,,20,20,46,23,
+cpcb_atp_colony_anpara_uppcb,"ATP Colony, Anpara - UPPCB",Anpara,Uttar Pradesh,24.206626,82.775274,2026-11-27T15:30:00.000Z,311,pm25,311,261,47,20,42,16,3
+cpcb_sardar_patel_inter_college_baghpat_uppcb,"Sardar Patel Inter College, Baghpat - UPPCB",Baghpat,Uttar Pradesh,28.964949,77.278761,2026-11-27T15:30:00.000Z,229,pm25,229,204,66,21,61,50,9
+cpcb_nagar_palika_parishad_baraut_uppcb,"Nagar Palika Parishad, Baraut - UPPCB",Baraut,Uttar Pradesh,29.09956,77.26235,2026-11-27T15:30:00.000Z,,,,,,,43,70,
+cpcb_rajendra_nagar_bareilly_uppcb,"Rajendra Nagar, Bareilly - UPPCB",Bareilly,Uttar Pradesh,28.38910936,79.42963708,2026-11-27T15:30:00.000Z,,,,,,,15,10,
+cpcb_civil_lines_bareilly_uppcb,"Civil Lines, Bareilly - UPPCB",Bareilly,Uttar Pradesh,28.359581,79.414455,2026-11-27T15:30:00.000Z,85,co,66,72,6,11,85,2,0
+cpcb_yamunapuram_bulandshahr_uppcb,"Yamunapuram, Bulandshahr - UPPCB",Bulandshahr,Uttar Pradesh,28.406963,77.849831,2026-11-27T15:30:00.000Z,214,pm10,170,214,108,24,73,77,17
+cpcb_dadupura_fatehpur_sikri_uppcb,"Dadupura, Fatehpur Sikri - UPPCB",Fatehpur Sikri,Uttar Pradesh,27.097694,77.671335,2026-11-27T15:30:00.000Z,103,pm10,101,103,53,17,13,38,5
+cpcb_vibhab_nagar_firozabad_uppcb,"Vibhab Nagar, Firozabad - UPPCB",Firozabad,Uttar Pradesh,27.1594,78.3953,2026-11-27T15:30:00.000Z,97,pm10,84,97,25,7,27,1,11
+cpcb_sanathnagar_hyderabad_tspcb,"Sanathnagar, Hyderabad - TSPCB",Hyderabad,Telangana,17.4559458,78.4332152,2026-11-27T15:30:00.000Z,47,pm25,47,,20,3,10,14,
+cpcb_ida_pashamylaram_hyderabad_tspcb,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad,Telangana,17.5316895,78.218939,2026-11-27T15:30:00.000Z,32,pm10,29,32,13,7,18,14,2
+cpcb_somajiguda_hyderabad_tspcb,"Somajiguda, Hyderabad - TSPCB",Hyderabad,Telangana,17.417094,78.457437,2026-11-27T15:30:00.000Z,54,pm10,47,54,22,13,37,22,5
+cpcb_kokapet_hyderabad_tspcb,"Kokapet, Hyderabad - TSPCB",Hyderabad,Telangana,17.393559,78.339194,2026-11-27T15:30:00.000Z,,,,,,,27,23,
+cpcb_ramachandrapuram_hyderabad_tspcb,"Ramachandrapuram, Hyderabad - TSPCB",Hyderabad,Telangana,17.528544,78.286195,2026-11-27T15:30:00.000Z,70,pm10,48,70,15,12,29,22,3
+cpcb_meelavittan_thoothukudi_tnpcb,"Meelavittan, Thoothukudi - TNPCB",Thoothukudi,Tamil Nadu,8.816428,78.099039,2026-11-27T15:30:00.000Z,31,co,,18,16,3,31,30,
+cpcb_ecil_kapra_hyderabad_tspcb,"ECIL Kapra, Hyderabad - TSPCB",Hyderabad,Telangana,17.470431,78.566959,2026-11-27T15:30:00.000Z,65,pm10,52,65,11,12,29,39,2
+cpcb_new_malakpet_hyderabad_tspcb,"New Malakpet, Hyderabad - TSPCB",Hyderabad,Telangana,17.37206,78.50864,2026-11-27T15:30:00.000Z,57,pm10,46,57,13,7,30,23,3
+cpcb_bollaram_industrial_area_hyderabad_tspcb,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,Telangana,17.518,78.383,2026-11-27T15:30:00.000Z,77,co,36,54,13,5,77,34,0
+cpcb_nacharam_tsiic_iala_hyderabad_tspcb,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Hyderabad,Telangana,17.429398,78.569354,2026-11-27T15:30:00.000Z,50,pm10,35,50,10,11,19,33,3
+cpcb_dasna_dehat_ghaziabad_uppcb,"Dasna Dehat, Ghaziabad-UPPCB",Ghaziabad,Uttar Pradesh,28.684514,77.536291,2026-11-27T15:30:00.000Z,275,pm25,275,236,143,,41,29,
+cpcb_new_tehsil_loni_ghaziabad_uppcb,"New Tehsil-Loni, Ghaziabad-UPPCB",Ghaziabad,Uttar Pradesh,28.737621,77.311662,2026-11-27T15:30:00.000Z,303,pm10,282,303,162,16,62,31,
+cpcb_vasundhara_ghaziabad_uppcb,"Vasundhara, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.6603346,77.3572563,2026-11-27T15:30:00.000Z,234,pm25,234,144,121,22,87,51,12
+cpcb_indirapuram_ghaziabad_uppcb,"Indirapuram, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.646233,77.358075,2026-11-27T15:30:00.000Z,185,pm25,185,176,68,25,31,48,10
+cpcb_madan_mohan_malaviya_university_of_technology_gorakhpur_uppcb,"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",Gorakhpur,Uttar Pradesh,26.730136,83.433859,2026-11-27T15:30:00.000Z,134,pm25,134,99,11,58,6,12,1
+cpcb_ghodi_bachheda_greater_noida_uppcb,"Ghodi Bachheda, Greater Noida-UPPCB",Greater Noida,Uttar Pradesh,28.472822,77.588066,2026-11-27T15:30:00.000Z,143,o3,136,138,99,10,67,143,14
+cpcb_knowledge_park_iii_greater_noida_uppcb,"Knowledge Park-III, Greater Noida - UPPCB",Greater Noida,Uttar Pradesh,28.47272,77.482,2026-11-27T15:30:00.000Z,262,pm25,262,256,52,12,55,31,4
+cpcb_gaur_yamuna_city_greater_noida_uppcb,"Gaur Yamuna City, Greater Noida-UPPCB",Greater Noida,Uttar Pradesh,28.303897,77.562774,2026-11-27T15:30:00.000Z,190,pm25,190,150,79,7,50,85,13
+cpcb_kompally_municipal_office_hyderabad_tspcb,"Kompally Municipal Office, Hyderabad - TSPCB",Hyderabad,Telangana,17.544899,78.486949,2026-11-27T15:30:00.000Z,69,pm10,32,69,15,6,34,22,3
+cpcb_zoo_park_hyderabad_tspcb,"Zoo Park, Hyderabad - TSPCB",Hyderabad,Telangana,17.349694,78.451437,2026-11-27T15:30:00.000Z,73,pm10,59,73,9,1,18,12,2
+cpcb_govindpuram_ghaziabad_uppcb,"Govindpuram, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.694528,77.494705,2026-11-27T15:30:00.000Z,219,pm25,219,153,117,18,44,33,
+cpcb_sanjay_nagar_ghaziabad_uppcb,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.685382,77.453839,2026-11-27T15:30:00.000Z,242,pm25,242,159,85,9,64,39,11
+cpcb_rohta_agra_uppcb,"Rohta, Agra - UPPCB",Agra,Uttar Pradesh,27.106972,78.000111,2026-11-27T15:30:00.000Z,137,pm10,60,137,13,28,45,15,5
+cpcb_sector_3b_avas_vikas_colony_agra_uppcb,"Sector-3B Avas Vikas Colony, Agra - UPPCB",Agra,Uttar Pradesh,27.19412,77.96237,2026-11-27T15:30:00.000Z,165,pm10,109,165,31,22,34,4,7
+cpcb_buddhi_vihar_moradabad_uppcb,"Buddhi Vihar, Moradabad - UPPCB",Moradabad,Uttar Pradesh,28.83526,78.7446,2026-11-27T15:30:00.000Z,146,pm10,121,146,29,9,10,34,5
+cpcb_jigar_colony_moradabad_uppcb,"Jigar Colony, Moradabad - UPPCB",Moradabad,Uttar Pradesh,28.856664,78.772638,2026-11-27T15:30:00.000Z,130,pm10,71,130,25,73,40,61,6
+cpcb_eco_herbal_park_moradabad_uppcb,"Eco Herbal Park, Moradabad - UPPCB",Moradabad,Uttar Pradesh,28.840739,78.697531,2026-11-27T15:30:00.000Z,201,pm25,201,128,49,11,21,53,11
+cpcb_new_mandi_muzaffarnagar_uppcb,"New Mandi, Muzaffarnagar - UPPCB",Muzaffarnagar,Uttar Pradesh,29.4723508,77.7194031,2026-11-27T15:30:00.000Z,224,pm25,224,135,72,19,78,67,9
+cpcb_budhana_mod_khanjahanpur_muzaffarnagar_uppcb,"Budhana Mod Khanjahanpur, Muzaffarnagar-UPPCB",Muzaffarnagar,Uttar Pradesh,29.468867,77.668417,2026-11-27T15:30:00.000Z,,,,,59,17,76,38,
+cpcb_sector_39_noida_uppcb,"Sector-39, Noida-UPPCB",Noida,Uttar Pradesh,28.5721609,77.355669,2026-11-27T15:30:00.000Z,274,pm25,274,180,71,24,108,20,
+cpcb_b_r_ambedkar_university_lucknow_uppcb,"B R Ambedkar University, Lucknow - UPPCB",Lucknow,Uttar Pradesh,26.766433,80.927299,2026-11-27T15:30:00.000Z,113,pm25,113,108,14,21,20,11,5
+cpcb_gomti_nagar_lucknow_uppcb,"Gomti Nagar, Lucknow - UPPCB",Lucknow,Uttar Pradesh,26.86812,81.005119,2026-11-27T15:30:00.000Z,89,pm25,89,70,8,16,36,35,
+cpcb_lalbagh_lucknow_cpcb,"Lalbagh, Lucknow - CPCB",Lucknow,Uttar Pradesh,26.8458805,80.9365541,2026-11-27T15:30:00.000Z,155,pm10,101,155,60,6,40,42,15
+cpcb_miet_college_meerut_uppcb,"MIET College, Meerut - UPPCB",Meerut,Uttar Pradesh,28.972677,77.641018,2026-11-27T15:30:00.000Z,361,pm25,361,228,62,10,62,30,6
+cpcb_ganga_nagar_meerut_uppcb,"Ganga Nagar, Meerut - UPPCB",Meerut,Uttar Pradesh,28.999264,77.7590354,2026-11-27T15:30:00.000Z,343,pm25,343,228,103,19,87,84,11
+cpcb_jai_bhim_nagar_meerut_uppcb,"Jai Bhim Nagar, Meerut - UPPCB",Meerut,Uttar Pradesh,28.9535882,77.7622941,2026-11-27T15:30:00.000Z,,,,,,,98,87,
+cpcb_shiv_nadar_university_greater_noida_uppcb,"Shiv Nadar University, Greater Noida-UPPCB",Greater Noida,Uttar Pradesh,28.524866,77.576516,2026-11-27T15:30:00.000Z,270,pm25,270,237,79,4,47,135,16
+cpcb_gautam_buddha_university_greater_noida_uppcb,"Gautam Buddha University, Greater Noida-UPPCB",Greater Noida,Uttar Pradesh,28.4165,77.52034,2026-11-27T15:30:00.000Z,269,pm25,269,193,53,10,64,109,11
+cpcb_knowledge_park_v_greater_noida_uppcb,"Knowledge Park - V, Greater Noida - UPPCB",Greater Noida,Uttar Pradesh,28.557054,77.453663,2026-11-27T15:30:00.000Z,328,pm25,328,255,106,20,63,66,15
+cpcb_rauni_greater_noida_uppcb,"Rauni, Greater Noida-UPPCB",Greater Noida,Uttar Pradesh,28.415872,77.616979,2026-11-27T15:30:00.000Z,273,pm25,273,185,114,15,59,146,22
+cpcb_anand_vihar_hapur_uppcb,"Anand Vihar, Hapur - UPPCB",Hapur,Uttar Pradesh,28.725645,77.749675,2026-11-27T15:30:00.000Z,182,pm25,182,136,44,,115,26,10
+cpcb_shivaji_nagar_jhansi_uppcb,"Shivaji Nagar, Jhansi - UPPCB",Jhansi,Uttar Pradesh,25.4547,78.6039,2026-11-27T15:30:00.000Z,94,co,50,79,6,33,94,4,4
+cpcb_fti_kidwai_nagar_kanpur_uppcb,"FTI Kidwai Nagar, Kanpur - UPPCB",Kanpur,Uttar Pradesh,26.428282,80.327067,2026-11-27T15:30:00.000Z,166,pm10,124,166,25,28,38,13,4
+cpcb_kalindi_kunj_khurja_uppcb,"Kalindi Kunj, Khurja - UPPCB",Khurja,Uttar Pradesh,28.2348927,77.8683002,2026-11-27T15:30:00.000Z,218,pm25,218,161,13,10,25,5,2
+cpcb_talkatora_district_industries_center_lucknow_cpcb,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow,Uttar Pradesh,26.83399722,80.8917361,2026-11-27T15:30:00.000Z,181,pm25,181,126,51,6,77,43,11
+cpcb_kukrail_picnic_spot_1_lucknow_uppcb,"Kukrail Picnic Spot-1, Lucknow - UPPCB",Lucknow,Uttar Pradesh,26.90723,80.98579,2026-11-27T15:30:00.000Z,92,pm10,72,92,32,30,17,37,6
+cpcb_employment_office_moradabad_uppcb,"Employment Office, Moradabad - UPPCB",Moradabad,Uttar Pradesh,28.88528,78.7388,2026-11-27T15:30:00.000Z,140,pm25,140,120,23,44,13,29,3
+cpcb_sector_4c_shatabdi_nagar_meerut_uppcb,"Sector-4C Shatabdi Nagar, Meerut-UPPCB",Meerut,Uttar Pradesh,28.917088,77.664015,2026-11-27T15:30:00.000Z,315,pm10,291,315,,62,52,104,
+cpcb_srm_university_modinagar_uppcb,"SRM University, Modinagar - UPPCB",Modinagar,Uttar Pradesh,28.798171,77.540243,2026-11-27T15:30:00.000Z,,,,,,,78,35,
+cpcb_sector_1_noida_uppcb,"Sector-1, Noida - UPPCB",Noida,Uttar Pradesh,28.5898,77.3101,2026-11-27T15:30:00.000Z,176,pm25,176,143,17,11,55,89,7
+cpcb_sector_125_noida_uppcb,"Sector-125, Noida - UPPCB",Noida,Uttar Pradesh,28.5447608,77.3231257,2026-11-27T15:30:00.000Z,261,pm25,261,194,26,8,12,63,4
+cpcb_nehru_nagar_kanpur_uppcb,"Nehru Nagar, Kanpur - UPPCB",Kanpur,Uttar Pradesh,26.4703136,80.3229863,2026-11-27T15:30:00.000Z,152,pm25,152,106,53,8,65,5,
+cpcb_sector_110_noida_uppcb,"Sector-110, Noida-UPPCB",Noida,Uttar Pradesh,28.538314,77.377366,2026-11-27T15:30:00.000Z,257,pm10,155,257,28,33,53,19,
+cpcb_sector_116_noida_uppcb,"Sector-116, Noida - UPPCB",Noida,Uttar Pradesh,28.56923,77.393848,2026-11-27T15:30:00.000Z,287,pm25,287,145,146,26,140,41,19
+cpcb_jhunsi_prayagraj_uppcb,"Jhunsi, Prayagraj - UPPCB",Prayagraj,Uttar Pradesh,25.425602,81.917152,2026-11-27T15:30:00.000Z,111,pm10,88,111,6,49,48,28,6
+cpcb_nagar_nigam_prayagraj_uppcb,"Nagar Nigam, Prayagraj - UPPCB",Prayagraj,Uttar Pradesh,25.44919916,81.82735986,2026-11-27T15:30:00.000Z,116,pm10,70,116,5,52,56,11,10
+cpcb_motilal_nehru_nit_prayagraj_uppcb,"Motilal Nehru NIT, Prayagraj - UPPCB",Prayagraj,Uttar Pradesh,25.494,81.863,2026-11-27T15:30:00.000Z,104,pm25,104,98,12,29,8,31,8
+cpcb_indira_nagar_raebareli_ntpc_unchahar," Indira Nagar, Raebareli - NTPC Unchahar",Raebareli,Uttar Pradesh,26.207781,81.245571,2026-11-27T15:30:00.000Z,117,pm10,68,117,43,15,98,44,13
+cpcb_new_tehsil_shamli_uppcb,"New Tehsil, Shamli - UPPCB",Shamli,Uttar Pradesh,29.4603683,77.3410291,2026-11-27T15:30:00.000Z,179,pm25,179,98,99,7,,28,4
+cpcb_maldahiya_varanasi_uppcb,"Maldahiya, Varanasi - UPPCB",Varanasi,Uttar Pradesh,25.32393,82.99687,2026-11-27T15:30:00.000Z,164,pm10,,164,15,30,39,10,1
+cpcb_iesd_banaras_hindu_university_varanasi_uppcb,"IESD Banaras Hindu University, Varanasi - UPPCB",Varanasi,Uttar Pradesh,25.262326,82.995408,2026-11-27T15:30:00.000Z,156,pm10,,156,14,47,17,4,0
+cpcb_bhelupur_varanasi_uppcb,"Bhelupur, Varanasi - UPPCB",Varanasi,Uttar Pradesh,25.301778,82.996789,2026-11-27T15:30:00.000Z,247,pm10,242,247,17,36,28,8,1
+cpcb_chhatikara_vrindavan_uppcb," Chhatikara, Vrindavan - UPPCB",Vrindavan,Uttar Pradesh,27.57194,77.62346,2026-11-27T15:30:00.000Z,127,pm10,91,127,50,20,94,48,3
+cpcb_omex_eternity_vrindavan_uppcb,"Omex Eternity, Vrindavan - UPPCB",Vrindavan,Uttar Pradesh,27.571409,77.655757,2026-11-27T15:30:00.000Z,95,pm25,95,89,27,22,21,17,10
+cpcb_govt_girls_inter_college_kashipur_ukpcb,"Govt. Girls Inter College, Kashipur - UKPCB",Kashipur,Uttarakhand,29.2124114,78.9611753,2026-11-27T15:30:00.000Z,115,pm25,115,97,18,,,13,8
+cpcb_trivenidevi_bhalotia_college_asansol_wbpcb,"Trivenidevi Bhalotia College, Asansol - WBPCB",Asansol,West Bengal,23.616515,87.119133,2026-11-27T15:30:00.000Z,93,pm25,93,91,31,7,65,19,5
+cpcb_mahabir_colliery_asansol_wbpcb,"Mahabir Colliery, Asansol - WBPCB",Asansol,West Bengal,23.618183,87.105718,2026-11-27T15:30:00.000Z,175,pm25,175,100,5,14,81,10,11
+cpcb_evelyn_lodge_asansol_wbpcb,"Evelyn Lodge, Asansol - WBPCB",Asansol,West Bengal,23.697936,86.944395,2026-11-27T15:30:00.000Z,136,pm25,136,101,21,13,24,41,6
+cpcb_svspa_campus_barrackpore_wbpcb,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,West Bengal,22.7605581,88.3617589,2026-11-27T15:30:00.000Z,93,pm10,92,93,31,19,83,23,14
+cpcb_womens_college_city_center_durgapur_wbpcb,"Womens College_City Center, Durgapur - WBPCB",Durgapur,West Bengal,23.549395,87.300496,2026-11-27T15:30:00.000Z,97,pm10,86,97,26,18,41,26,3
+cpcb_pcbl_residential_complex_durgapur_wbpcb,"PCBL Residential Complex, Durgapur - WBPCB",Durgapur,West Bengal,23.508764,87.35444,2026-11-27T15:30:00.000Z,97,pm10,87,97,71,22,40,33,17
+cpcb_mahishkapur_road_b_zone_durgapur_wbpcb,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,West Bengal,23.567923,87.306843,2026-11-27T15:30:00.000Z,91,pm25,91,83,17,6,50,28,2
+cpcb_botanical_garden_howrah_wbpcb,"Botanical Garden, Howrah - WBPCB",Howrah,West Bengal,22.554954,88.292568,2026-11-27T15:30:00.000Z,114,pm25,114,84,34,11,47,34,3
+cpcb_ghusuri_howrah_wbpcb,"Ghusuri, Howrah - WBPCB",Howrah,West Bengal,22.611968,88.347422,2026-11-27T15:30:00.000Z,231,pm25,231,150,53,49,50,17,8
+cpcb_belur_math_howrah_wbpcb,"Belur Math, Howrah - WBPCB",Howrah,West Bengal,22.629801,88.352017,2026-11-27T15:30:00.000Z,183,pm25,183,140,80,14,25,37,6
+cpcb_victoria_kolkata_wbpcb,"Victoria, Kolkata - WBPCB",Kolkata,West Bengal,22.5448082,88.3403691,2026-11-27T15:30:00.000Z,192,pm25,192,125,32,16,40,35,6
+cpcb_rabindra_bharati_university_kolkata_wbpcb,"Rabindra Bharati University, Kolkata - WBPCB",Kolkata,West Bengal,22.627847,88.380669,2026-11-27T15:30:00.000Z,88,pm10,81,88,62,9,37,42,16
+cpcb_ballygunge_kolkata_wbpcb,"Ballygunge, Kolkata - WBPCB",Kolkata,West Bengal,22.5367507,88.3638022,2026-11-27T15:30:00.000Z,133,pm25,133,132,84,7,55,23,12
+cpcb_jadavpur_kolkata_wbpcb,"Jadavpur, Kolkata - WBPCB",Kolkata,West Bengal,22.49929,88.36917,2026-11-27T15:30:00.000Z,144,pm25,144,128,57,7,39,22,17
+cpcb_ward_32_bapupara_siliguri_wbpcb,"Ward-32 Bapupara, Siliguri - WBPCB",Siliguri,West Bengal,26.6879226,88.4152495,2026-11-27T15:30:00.000Z,92,pm10,55,92,65,13,27,18,14
+cpcb_sfti_kusdihra_gaya_bspcb,"SFTI Kusdihra, Gaya - BSPCB",Gaya,Bihar,24.762518,84.982348,2026-11-27T15:30:00.000Z,117,pm25,117,108,31,8,31,64,7
+cpcb_industrial_area_hajipur_bspcb,"Industrial Area, Hajipur - BSPCB",Hajipur,Bihar,25.697189,85.2459,2026-11-27T15:30:00.000Z,176,pm25,176,96,53,18,32,47,9
+cpcb_bata_chowk_nalbari_pcba,"Bata Chowk, Nalbari - PCBA",Nalbari,Assam,26.446912,91.439057,2026-11-27T15:30:00.000Z,64,pm25,64,48,14,8,21,19,6
+cpcb_rajiv_nagar_vijayawada_appcb,"Rajiv Nagar, Vijayawada - APPCB",Vijayawada,Andhra Pradesh,16.554731,80.64911,2026-11-27T15:30:00.000Z,65,pm10,62,65,23,15,42,40,5
+cpcb_pandurangapuram_visakhapatnam_appcb,"Pandurangapuram, Visakhapatnam-APPCB",Visakhapatnam,Andhra Pradesh,17.717901,83.317924,2026-11-27T15:30:00.000Z,,,,,36,26,,8,0
+cpcb_central_academy_for_sfs_byrnihat_pcba,"Central Academy for SFS, Byrnihat - PCBA",Byrnihat,Assam,26.071318,91.87488,2026-11-27T15:30:00.000Z,135,pm25,135,93,7,33,56,16,4
+cpcb_gandak_colony_motihari_bspcb,"Gandak Colony, Motihari - BSPCB",Motihari,Bihar,26.63086,84.90051,2026-11-27T15:30:00.000Z,177,pm25,177,144,4,3,19,58,1
+cpcb_town_hall_munger_bspcb,"Town Hall, Munger - BSPCB",Munger,Bihar,25.376776,86.471523,2026-11-27T15:30:00.000Z,129,pm10,59,129,16,47,42,31,3
+cpcb_mit_daudpur_kothi_muzaffarpur_bspcb,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Muzaffarpur,Bihar,26.1403345,85.3650192,2026-11-27T15:30:00.000Z,101,pm25,101,95,4,20,16,49,1
+cpcb_collectorate_gaya_bspcb,"Collectorate, Gaya - BSPCB",Gaya,Bihar,24.7955,84.9994,2026-11-27T15:30:00.000Z,145,pm25,145,,9,7,12,28,
+cpcb_bhatagaon_new_isbt_raipur_cecb,"Bhatagaon New ISBT, Raipur - CECB",Raipur,Chhattisgarh,21.219665,81.630094,2026-11-27T15:30:00.000Z,79,pm10,38,79,37,12,48,6,3
+cpcb_op_jindal_industrial_park_tumidih_cecb,"OP Jindal Industrial Park, Tumidih - CECB",Tumidih,Chhattisgarh,22.06631475,83.33820077,2026-11-27T15:30:00.000Z,80,pm10,55,80,57,7,35,25,2
+cpcb_ito_delhi_cpcb,"ITO, Delhi - CPCB",Delhi,Delhi,28.628624,77.24106,2026-11-27T15:30:00.000Z,285,pm25,285,173,56,29,75,73,7
+cpcb_r_k_puram_delhi_dpcc,"R K Puram, Delhi - DPCC",Delhi,Delhi,28.563262,77.186937,2026-11-27T15:30:00.000Z,234,pm25,234,163,100,11,83,28,7
+cpcb_pusa_delhi_iitm,"Pusa, Delhi - IITM",Delhi,Delhi,28.63611,77.173332,2026-11-27T15:30:00.000Z,285,pm25,285,177,101,,64,38,
+cpcb_sri_aurobindo_marg_delhi_dpcc,"Sri Aurobindo Marg, Delhi - DPCC",Delhi,Delhi,28.531346,77.190156,2026-11-27T15:30:00.000Z,178,pm25,178,117,50,39,47,34,5
+cpcb_dwarka_sector_8_delhi_dpcc,"Dwarka-Sector 8, Delhi - DPCC ",Delhi,Delhi,28.5710274,77.0719006,2026-11-27T15:30:00.000Z,222,pm25,222,191,90,18,141,24,7
+cpcb_lodhi_road_delhi_iitm,"Lodhi Road, Delhi - IITM",Delhi,Delhi,28.588333,77.221667,2026-11-27T15:30:00.000Z,147,pm10,107,147,126,28,,,
+cpcb_commonwealth_sports_complex_delhi_dpcc,"Commonwealth Sports Complex, Delhi - DPCC",Delhi,Delhi,28.615828,77.271992,2026-11-27T15:30:00.000Z,239,pm25,239,169,109,12,64,52,3
+cpcb_mandir_marg_delhi_dpcc,"Mandir Marg, Delhi - DPCC",Delhi,Delhi,28.636429,77.201067,2026-11-27T15:30:00.000Z,152,pm25,152,,63,70,53,62,9
+cpcb_nangloi_delhi_dpcc,"Nangloi, Delhi-DPCC",Delhi,Delhi,28.6835525,77.0742812,2026-11-27T15:30:00.000Z,263,pm10,225,263,143,4,118,26,8
+cpcb_jharoda_kalan_delhi_dpcc,"Jharoda Kalan, Delhi-DPCC",Delhi,Delhi,28.645274,76.956375,2026-11-27T15:30:00.000Z,165,pm10,22,165,38,5,30,48,19
+cpcb_okhla_phase_2_delhi_dpcc,"Okhla Phase-2, Delhi - DPCC",Delhi,Delhi,28.530785,77.271255,2026-11-27T15:30:00.000Z,221,pm25,221,170,83,12,75,37,6
+cpcb_police_lines_jind_hspcb,"Police Lines, Jind - HSPCB",Jind,Haryana,29.307814,76.337619,2026-11-27T15:30:00.000Z,145,pm25,145,107,19,19,5,9,5
+cpcb_sector_7_kurukshetra_hspcb,"Sector-7, Kurukshetra - HSPCB",Kurukshetra,Haryana,29.966942,76.875879,2026-11-27T15:30:00.000Z,240,pm25,240,190,3,14,44,53,2
+cpcb_alipur_delhi_dpcc,"Alipur, Delhi - DPCC",Delhi,Delhi,28.815329,77.15301,2026-11-27T15:30:00.000Z,231,pm25,231,205,58,7,36,33,10
+cpcb_mini_secretariat_charkhi_dadri_hspcb,"Mini Secretariat, Charkhi Dadri - HSPCB",Charkhi Dadri,Haryana,28.593883,76.270653,2026-11-27T15:30:00.000Z,145,pm10,94,145,15,8,40,30,6
+cpcb_mavdi_rajkot_nexteng_enviro,"Mavdi, Rajkot - Nexteng Enviro ",Rajkot,Gujarat,22.248853,70.776774,2026-11-27T15:30:00.000Z,146,pm10,146,146,73,8,47,24,5
+cpcb_science_center_surat_smc,"Science Center, Surat - SMC",Surat,Gujarat,21.170046,72.795405,2026-11-27T15:30:00.000Z,,,,,5,22,101,,
+cpcb_nathu_colony_ballabgarh_hspcb,"Nathu Colony, Ballabgarh - HSPCB",Ballabgarh,Haryana,28.3419248,77.319699,2026-11-27T15:30:00.000Z,370,pm10,345,370,20,4,68,3,5
+cpcb_shastri_nagar_narnaul_hspcb,"Shastri Nagar, Narnaul - HSPCB",Narnaul,Haryana,28.060249,76.113115,2026-11-27T15:30:00.000Z,198,pm25,198,172,44,12,48,52,14
+cpcb_md_university_rohtak_hspcb,"MD University, Rohtak - HSPCB",Rohtak,Haryana,28.52123,76.37138,2026-11-27T15:30:00.000Z,205,pm25,205,134,11,10,33,32,
+cpcb_chikkaballapur_rural_chikkaballapur_kspcb,"Chikkaballapur Rural, Chikkaballapur - KSPCB",Chikkaballapur,Karnataka,13.428828,77.731418,2026-11-27T15:30:00.000Z,27,pm10,23,27,4,15,11,19,1
+cpcb_devaraj_urs_badavane_davanagere_kspcb,"Devaraj Urs Badavane, Davanagere - KSPCB",Davanagere,Karnataka,14.4758,75.9052,2026-11-27T15:30:00.000Z,,,,,,,14,22,
+cpcb_panchal_nagar_gadag_kspcb,"Panchal Nagar, Gadag - KSPCB",Gadag,Karnataka,15.411456,75.638133,2026-11-27T15:30:00.000Z,63,pm10,42,63,18,29,56,16,3
+cpcb_khb_colony_karwar_kspcb,"KHB Colony, Karwar - KSPCB",Karwar,Karnataka,14.816666,74.141003,2026-11-27T15:30:00.000Z,36,pm10,30,36,11,,,,1
+cpcb_tamaka_ind_area_kolar_kspcb,"Tamaka Ind. Area, Kolar - KSPCB",Kolar,Karnataka,13.1276288,78.1570122,2026-11-27T15:30:00.000Z,55,pm10,47,55,8,15,55,24,2
+cpcb_stuart_hill_madikeri_kspcb,"Stuart Hill, Madikeri - KSPCB",Madikeri,Karnataka,12.415911,75.73505,2026-11-27T15:30:00.000Z,33,co,16,22,3,7,33,2,0
+cpcb_bhopal_chauraha_dewas_mppcb,"Bhopal Chauraha, Dewas - MPPCB",Dewas,Madhya Pradesh,22.9682591,76.064118,2026-11-27T15:30:00.000Z,160,no2,106,125,160,22,43,9,13
+cpcb_maguda_nagar_indore_imc,"Maguda Nagar, Indore - IMC",Indore,Madhya Pradesh,22.7524,75.8872,2026-11-27T15:30:00.000Z,59,pm10,57,59,5,13,48,13,
+cpcb_chhoti_gwaltoli_indore_mppcb,"Chhoti Gwaltoli, Indore - MPPCB",Indore,Madhya Pradesh,22.431,75.5213,2026-11-27T15:30:00.000Z,141,o3,97,132,86,27,81,141,19
+cpcb_tarakpur_ahmednagar_mpcb,"Tarakpur, Ahmednagar - MPCB",Ahmednagar,Maharashtra,19.10122,74.73339,2026-11-27T15:30:00.000Z,95,pm10,71,95,34,12,47,35,3
+cpcb_ramdaspeth_akola_mpcb,"Ramdaspeth, Akola - MPCB",Akola,Maharashtra,20.719516,77.000253,2026-11-27T15:30:00.000Z,89,pm10,63,89,32,26,39,66,8
+cpcb_skara_yokma_leh_lpcc,"Skara Yokma, Leh - LPCC",Leh,Ladakh,34.147096,77.55709,2026-11-27T15:30:00.000Z,60,pm10,41,60,,15,1,16,
+cpcb_idgah_hills_bhopal_mppcb,"Idgah Hills, Bhopal - MPPCB",Bhopal,Madhya Pradesh,23.264759,77.381568,2026-11-27T15:30:00.000Z,130,pm25,130,127,27,10,11,101,5
+cpcb_peenya_bengaluru_cpcb,"Peenya, Bengaluru - CPCB",Bengaluru,Karnataka,13.0270199,77.494094,2026-11-27T15:30:00.000Z,79,pm10,63,79,29,10,40,26,3
+cpcb_kariavattom_thiruvananthapuram_kerala_pcb,"Kariavattom, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram,Kerala,8.5637,76.8865,2026-11-27T15:30:00.000Z,45,pm25,45,44,6,4,28,31,0
+cpcb_gupteshwar_jabalpur_jmc,"Gupteshwar, Jabalpur - JMC",Jabalpur,Madhya Pradesh,23.142888,79.916147,2026-11-27T15:30:00.000Z,106,pm10,98,106,19,17,105,37,2
+cpcb_suhagi_jabalpur_jmc,"Suhagi, Jabalpur - JMC",Jabalpur,Madhya Pradesh,23.218135,79.95777,2026-11-27T15:30:00.000Z,134,pm25,134,109,65,6,88,51,2
+cpcb_govindh_bhavan_colony_jabalpur_jmc,"Govindh Bhavan Colony, Jabalpur - JMC",Jabalpur,Madhya Pradesh,23.163174,79.973061,2026-11-27T15:30:00.000Z,77,o3,61,75,20,4,27,77,3
+cpcb_gokul_nagar_bhiwandi_mpcb,"Gokul Nagar, Bhiwandi - MPCB",Bhiwandi,Maharashtra,19.309073,73.057223,2026-11-27T15:30:00.000Z,193,pm25,193,132,31,8,37,34,9
+cpcb_khaira_boisar_mpcb,"Khaira, Boisar - MPCB",Boisar,Maharashtra,19.786089,72.757971,2026-11-27T15:30:00.000Z,81,pm10,70,81,21,14,46,47,6
+cpcb_sinchan_bhavan_kolhapur_mpcb,"Sinchan Bhavan, Kolhapur - MPCB",Kolhapur,Maharashtra,16.7143745,74.2426398,2026-11-27T15:30:00.000Z,73,pm25,73,,19,1,11,36,5
+cpcb_ghatkopar_mumbai_bmc,"Ghatkopar, Mumbai - BMC",Mumbai,Maharashtra,19.083694,72.920967,2026-11-27T15:30:00.000Z,125,pm10,111,125,23,2,14,23,11
+cpcb_shri_shivaji_science_college_amravati_mpcb,"Shri Shivaji Science College, Amravati - MPCB",Amravati,Maharashtra,20.939198,77.765701,2026-11-27T15:30:00.000Z,138,pm10,106,138,26,18,73,82,3
+cpcb_rachnakar_colony_aurangabad_mpcb,"Rachnakar Colony, Aurangabad - MPCB",Aurangabad,Maharashtra,19.863756,75.321188,2026-11-27T15:30:00.000Z,103,pm10,97,103,48,2,92,25,2
+cpcb_colaba_mumbai_mpcb,"Colaba, Mumbai - MPCB",Mumbai,Maharashtra,18.91,72.82,2026-11-27T15:30:00.000Z,104,pm10,68,104,34,22,25,18,3
+cpcb_shivaji_nagar_mumbai_bmc,"Shivaji Nagar, Mumbai - BMC",Mumbai,Maharashtra,19.060498,72.923356,2026-11-27T15:30:00.000Z,133,pm10,121,133,44,9,40,39,11
+cpcb_powai_mumbai_mpcb,"Powai, Mumbai - MPCB",Mumbai,Maharashtra,19.1375,72.915056,2026-11-27T15:30:00.000Z,86,pm10,52,86,12,13,,,
+cpcb_sewri_mumbai_bmc,"Sewri, Mumbai - BMC",Mumbai,Maharashtra,19.000084,72.85673,2026-11-27T15:30:00.000Z,119,pm25,119,95,68,7,22,46,13
+cpcb_siddharth_nagar_worli_mumbai_iitm,"Siddharth Nagar-Worli, Mumbai - IITM",Mumbai,Maharashtra,19.000083,72.813993,2026-11-27T15:30:00.000Z,,,,,,,51,36,
+cpcb_savta_mali_nagar_pimpri_chinchwad_iitm,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,Maharashtra,18.614767,73.799516,2026-11-27T15:30:00.000Z,140,pm25,140,137,62,,36,26,
+cpcb_ram_nagar_nagpur_mpcb,"Ram Nagar, Nagpur - MPCB",Nagpur,Maharashtra,21.143383,79.048912,2026-11-27T15:30:00.000Z,270,pm25,270,154,34,32,53,34,3
+cpcb_ambazari_nagpur_mpcb,"Ambazari, Nagpur - MPCB",Nagpur,Maharashtra,21.121801,79.04952,2026-11-27T15:30:00.000Z,232,pm25,232,149,44,22,55,61,3
+cpcb_opp_gpo_civil_lines_nagpur_mpcb,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur,Maharashtra,21.152875,79.0517531,2026-11-27T15:30:00.000Z,248,pm25,248,158,51,41,71,47,4
+cpcb_mhada_colony_pune_iitm,"Mhada Colony, Pune - IITM",Pune,Maharashtra,18.57304,73.927715,2026-11-27T15:30:00.000Z,163,pm10,139,163,68,,62,37,
+cpcb_revenue_colony_shivajinagar_pune_iitm,"Revenue Colony-Shivajinagar, Pune - IITM",Pune,Maharashtra,18.530085,73.849598,2026-11-27T15:30:00.000Z,126,pm25,126,121,87,13,,47,
+cpcb_civil_line_jalandhar_ppcb,"Civil Line, Jalandhar - PPCB",Jalandhar,Punjab,31.321907,75.578914,2026-11-27T15:30:00.000Z,184,pm25,184,134,46,19,80,42,4
+cpcb_15th_mile_nongthymmai_byrnihat_meghalaya_pcb,"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",Byrnihat,Meghalaya,26.079047,91.875185,2026-11-27T15:30:00.000Z,111,pm10,30,111,,4,3,,0
+cpcb_lumpyngngad_shillong_meghalaya_pcb,"Lumpyngngad, Shillong - Meghalaya PCB",Shillong,Meghalaya,25.5586,91.8985,2026-11-27T15:30:00.000Z,25,o3,,12,0,13,16,25,0
+cpcb_hakimapada_angul_ospcb,"Hakimapada, Angul - OSPCB",Angul,Odisha,20.832874,85.104082,2026-11-27T15:30:00.000Z,102,pm25,102,85,30,30,65,48,3
+cpcb_forest_office_barbil_ospcb,"Forest Office, Barbil - OSPCB",Barbil,Odisha,22.1166054,85.3945546,2026-11-27T15:30:00.000Z,79,pm10,74,79,25,17,13,33,3
+cpcb_meher_colony_baripada_ospcb,"Meher Colony, Baripada - OSPCB",Baripada,Odisha,21.941841,86.728318,2026-11-27T15:30:00.000Z,145,pm25,145,129,39,7,33,77,1
+cpcb_vasundhara_nagar_uit_bhiwadi_rspcb,"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Bhiwadi,Rajasthan,28.207266,76.829265,2026-11-27T15:30:00.000Z,308,pm25,308,257,65,10,63,98,17
+cpcb_khatikan_mohalla_dausa_rspcb,"Khatikan Mohalla, Dausa - RSPCB",Dausa,Rajasthan,26.895552,76.334753,2026-11-27T15:30:00.000Z,111,o3,68,98,49,5,30,111,12
+cpcb_bhoiwada_dungarpur_rspcb,"Bhoiwada, Dungarpur - RSPCB",Dungarpur,Rajasthan,23.837789,73.714926,2026-11-27T15:30:00.000Z,87,o3,73,81,25,5,52,87,6
+cpcb_divisional_forest_office_rairangpur_ospcb,"Divisional Forest Office, Rairangpur - OSPCB",Rairangpur,Odisha,22.265816,86.174829,2026-11-27T15:30:00.000Z,98,pm10,92,98,,,78,14,
+cpcb_bamboliya_baran_rspcb,"Bamboliya, Baran - RSPCB",Baran,Rajasthan,25.106006,76.469948,2026-11-27T15:30:00.000Z,135,o3,108,125,64,11,40,135,6
+cpcb_new_anaj_mandi_khairthal_rspcb,"New Anaj Mandi, Khairthal - RSPCB",Khairthal,Rajasthan,27.8015617,76.6365217,2026-11-27T15:30:00.000Z,263,pm25,263,261,64,5,52,15,9
+cpcb_nayapura_kota_rspcb,"Nayapura, Kota - RSPCB",Kota,Rajasthan,25.196024,75.855668,2026-11-27T15:30:00.000Z,142,pm10,114,142,35,12,54,70,3
+cpcb_samrat_ashok_udhyan_jodhpur_rspcb,"Samrat Ashok Udhyan, Jodhpur - RSPCB",Jodhpur,Rajasthan,26.253384,72.976571,2026-11-27T15:30:00.000Z,151,pm10,120,151,117,8,57,104,5
+cpcb_satyawati_vihar_karauli_rspcb,"Satyawati Vihar, Karauli - RSPCB",Karauli,Rajasthan,26.506177,77.025989,2026-11-27T15:30:00.000Z,101,pm10,62,101,58,8,58,69,28
+cpcb_anthoni_pillai_nagar_gummidipoondi_tnpcb,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Gummidipoondi,Tamil Nadu,13.4127,80.1081,2026-11-27T15:30:00.000Z,59,pm25,59,57,20,21,,,6
+cpcb_shastri_nagar_jaipur_rspcb,"Shastri Nagar, Jaipur - RSPCB",Jaipur,Rajasthan,26.9502929,75.730943,2026-11-27T15:30:00.000Z,173,pm25,173,129,89,24,67,66,25
+cpcb_ashok_nagar_udaipur_rspcb,"Ashok Nagar, Udaipur - RSPCB",Udaipur,Rajasthan,24.5886166,73.6321397,2026-11-27T15:30:00.000Z,261,pm25,261,178,21,8,,,4
+cpcb_icrisat_patancheru_hyderabad_tspcb,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,Telangana,17.5184,78.278777,2026-11-27T15:30:00.000Z,,,,,14,7,10,27,2
+cpcb_central_university_hyderabad_tspcb,"Central University, Hyderabad - TSPCB",Hyderabad,Telangana,17.460103,78.334361,2026-11-27T15:30:00.000Z,65,pm10,51,65,12,14,27,18,2
+cpcb_velachery_res_area_chennai_cpcb,"Velachery Res. Area, Chennai - CPCB",Chennai,Tamil Nadu,13.0052189,80.2398125,2026-11-27T15:30:00.000Z,68,pm10,57,68,14,5,50,,14
+cpcb_manali_chennai_cpcb,"Manali, Chennai - CPCB",Chennai,Tamil Nadu,13.164544,80.26285,2026-11-27T15:30:00.000Z,100,co,31,61,10,5,100,11,6
+cpcb_nagla_bhau_firozabad_uppcb,"Nagla Bhau, Firozabad - UPPCB",Firozabad,Uttar Pradesh,27.168897,78.37696,2026-11-27T15:30:00.000Z,,,,,17,30,23,10,
+cpcb_bardowali_agartala_tripura_spcb,"Bardowali, Agartala - Tripura SPCB",Agartala,Tripura,23.8175497,91.2726974,2026-11-27T15:30:00.000Z,88,pm10,45,88,12,23,43,3,
+cpcb_manoharpur_agra_uppcb,"Manoharpur, Agra - UPPCB",Agra,Uttar Pradesh,27.23711,78.01936,2026-11-27T15:30:00.000Z,134,pm25,134,131,31,7,16,6,2
+cpcb_wave_city_ghaziabad_uppcb,"Wave City, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.646675,77.489049,2026-11-27T15:30:00.000Z,249,pm25,249,206,45,38,45,40,
+cpcb_loni_ghaziabad_uppcb,"Loni, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.757294,77.278792,2026-11-27T15:30:00.000Z,256,pm25,256,162,91,9,96,75,20
+cpcb_ved_vihar_loni_ghaziabad_uppcb,"Ved Vihar-Loni, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,28.739153,77.273668,2026-11-27T15:30:00.000Z,378,pm25,378,269,,5,68,24,
+cpcb_prashant_garden_khora_uppcb,"Prashant Garden, Khora - UPPCB",Khora,Uttar Pradesh,28.61119,77.34206,2026-11-27T15:30:00.000Z,210,pm25,210,132,79,20,40,115,9
+cpcb_kendriya_vidyalaya_lucknow_cpcb,"Kendriya Vidyalaya, Lucknow - CPCB",Lucknow,Uttar Pradesh,26.906111,80.948222,2026-11-27T15:30:00.000Z,251,pm25,251,127,38,3,74,58,15
+cpcb_nsi_kalyanpur_kanpur_uppcb,"NSI Kalyanpur, Kanpur - UPPCB",Kanpur,Uttar Pradesh,26.509954,80.249612,2026-11-27T15:30:00.000Z,113,pm10,70,113,26,30,31,17,2
+cpcb_iith_kandi_hyderabad_tspcb,"IITH Kandi, Hyderabad - TSPCB",Hyderabad,Telangana,17.585705,78.126199,2026-11-27T15:30:00.000Z,64,pm10,38,64,13,11,26,25,3
+cpcb_rajanpur_gajraula_uppcb,"Rajanpur, Gajraula - UPPCB",Gajraula,Uttar Pradesh,28.829109,78.248796,2026-11-27T15:30:00.000Z,270,pm25,270,149,44,28,47,27,2
+cpcb_anand_nagar_raebareli_uppcb,"Anand Nagar, Raebareli - UPPCB",Raebareli,Uttar Pradesh,26.219512,81.237648,2026-11-27T15:30:00.000Z,181,pm25,181,138,23,12,41,52,
+cpcb_ardhali_bazar_varanasi_uppcb,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,Uttar Pradesh,25.3505986,82.9083074,2026-11-27T15:30:00.000Z,141,pm25,141,116,50,33,43,13,
+cpcb_doon_university_dehradun_ukpcb,"Doon University, Dehradun - UKPCB",Dehradun,Uttarakhand,30.269444,78.044167,2026-11-27T15:30:00.000Z,85,pm25,85,74,9,3,28,34,
+cpcb_pali_dungra_mathura_uppcb,"Pali Dungra, Mathura - UPPCB",Mathura,Uttar Pradesh,27.410954,77.550619,2026-11-27T15:30:00.000Z,68,pm10,60,68,25,18,9,45,3
+cpcb_transport_nagar_moradabad_uppcb,"Transport Nagar, Moradabad - UPPCB",Moradabad,Uttar Pradesh,28.802625,78.753728,2026-11-27T15:30:00.000Z,165,pm25,165,128,24,27,32,8,5
+cpcb_kashiram_nagar_moradabad_uppcb,"Kashiram Nagar, Moradabad - UPPCB",Moradabad,Uttar Pradesh,28.849399,78.742362,2026-11-27T15:30:00.000Z,171,pm25,171,133,25,20,56,15,4
+cpcb_sector_62_noida_iitm,"Sector-62, Noida - IITM",Noida,Uttar Pradesh,28.625115,77.360097,2026-11-27T15:30:00.000Z,288,pm25,288,224,62,,86,44,
+cpcb_sector_150_noida_uppcb,"Sector-150, Noida-UPPCB",Noida,Uttar Pradesh,28.433336,77.479508,2026-11-27T15:30:00.000Z,237,pm25,237,204,79,16,,40,
+cpcb_asansol_court_area_asansol_wbpcb,"Asansol Court Area, Asansol - WBPCB",Asansol,West Bengal,23.685297,86.945968,2026-11-27T15:30:00.000Z,136,pm25,136,107,40,17,33,40,5
+cpcb_priyambada_housing_estate_haldia_wbpcb,"Priyambada Housing Estate, Haldia - WBPCB",Haldia,West Bengal,22.06047,88.109737,2026-11-27T15:30:00.000Z,141,pm25,141,123,13,13,39,19,5
+cpcb_sector_143_noida_uppcb,"Sector-143, Noida-UPPCB",Noida,Uttar Pradesh,28.505678,77.426785,2026-11-27T15:30:00.000Z,273,pm25,273,167,,16,65,63,
+cpcb_rabindra_sarobar_kolkata_wbpcb,"Rabindra Sarobar, Kolkata - WBPCB",Kolkata,West Bengal,22.51106,88.35142,2026-11-27T15:30:00.000Z,103,pm10,102,103,86,5,60,29,12
+cpcb_bidhannagar_kolkata_wbpcb,"Bidhannagar, Kolkata - WBPCB",Kolkata,West Bengal,22.58157048,88.41002457,2026-11-27T15:30:00.000Z,102,pm10,39,102,38,10,69,42,8
+cpcb_christianpatty_nagaon_pcba,"Christianpatty, Nagaon - PCBA",Nagaon,Assam,26.349082,92.68449,2026-11-27T15:30:00.000Z,68,pm25,68,60,1,13,25,13,5
+cpcb_mariam_nagar_purnia_bspcb,"Mariam Nagar, Purnia - BSPCB",Purnia,Bihar,25.366336,87.117468,2026-11-27T15:30:00.000Z,115,pm25,115,105,18,20,71,10,4
+cpcb_narela_delhi_dpcc,"Narela, Delhi - DPCC",Delhi,Delhi,28.822836,77.101981,2026-11-27T15:30:00.000Z,243,pm25,243,180,22,14,57,49,6
+cpcb_sonia_vihar_delhi_dpcc,"Sonia Vihar, Delhi - DPCC",Delhi,Delhi,28.710508,77.249485,2026-11-27T15:30:00.000Z,229,pm25,229,154,80,43,44,28,0
+cpcb_north_campus_du_delhi_iitm,"North Campus, DU, Delhi - IITM",Delhi,Delhi,28.689924,77.214261,2026-11-27T15:30:00.000Z,291,pm25,291,248,95,,54,97,
+cpcb_collector_office_yadgir_kspcb,"Collector Office, Yadgir - KSPCB",Yadgir,Karnataka,16.7602,77.1428,2026-11-27T15:30:00.000Z,39,o3,16,33,6,14,34,39,0
+cpcb_hebbal_1st_stage_mysuru_kspcb,"Hebbal 1st Stage, Mysuru - KSPCB",Mysuru,Karnataka,12.21041,76.37376,2026-11-27T15:30:00.000Z,68,pm10,34,68,27,6,22,49,7
+cpcb_sardar_patel_nagar_dhanbad_jspcb,"Sardar Patel Nagar, Dhanbad - JSPCB",Dhanbad,Jharkhand,23.80569,86.44268,2026-11-27T15:30:00.000Z,,,,,92,,16,39,
+cpcb_mahashweta_nagar_ujjain_mppcb,"Mahashweta Nagar, Ujjain - MPPCB",Ujjain,Madhya Pradesh,23.1633321,75.800225,2026-11-27T15:30:00.000Z,136,pm25,136,117,45,12,31,133,8
+cpcb_byculla_mumbai_bmc,"Byculla, Mumbai - BMC",Mumbai,Maharashtra,18.9767,72.838,2026-11-27T15:30:00.000Z,94,pm25,94,94,70,3,33,37,16
+cpcb_mulgaon_vasai_mpcb,"Mulgaon, Vasai-MPCB",Vasai,Maharashtra,19.348465,72.811098,2026-11-27T15:30:00.000Z,134,o3,106,86,34,11,45,134,12
+cpcb_mansarovar_sector_12_jaipur_rspcb,"Mansarovar Sector-12, Jaipur - RSPCB",Jaipur,Rajasthan,26.843698,75.766894,2026-11-27T15:30:00.000Z,218,pm25,218,209,76,9,56,83,9
+cpcb_pragati_nagar_pratapgarh_rspcb,"Pragati Nagar, Pratapgarh - RSPCB",Pratapgarh,Rajasthan,24.041198,74.780702,2026-11-27T15:30:00.000Z,118,o3,90,100,26,12,34,118,9
+cpcb_pallavpuram_phase_2_meerut_uppcb,"Pallavpuram Phase 2, Meerut - UPPCB",Meerut,Uttar Pradesh,29.06351,77.709723,2026-11-27T15:30:00.000Z,258,pm25,258,152,118,24,45,55,15
+cpcb_dasnagar_howrah_wbpcb,"Dasnagar, Howrah - WBPCB",Howrah,West Bengal,22.6025571,88.3105664,2026-11-27T15:30:00.000Z,163,pm25,163,123,16,28,69,42,6
+cpcb_padmapukur_howrah_wbpcb,"Padmapukur, Howrah - WBPCB",Howrah,West Bengal,22.5687319,88.2797276,2026-11-27T15:30:00.000Z,125,pm10,117,125,42,11,59,33,8

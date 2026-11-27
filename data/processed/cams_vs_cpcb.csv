@@ -1,0 +1,533 @@
+station_id,name,city,lat,lon,aqi,cams_aqi24
+cpcb_mirchaibari_katihar_bspcb,"Mirchaibari, Katihar - BSPCB",Katihar,25.560083,87.553265,146.0,256.6666666666667
+cpcb_sdm_office_khagra_kishanganj_bspcb,"SDM Office_Khagra, Kishanganj - BSPCB",Kishanganj,26.0881305,87.93840336,73.0,253.59722222222223
+cpcb_forest_office_kiul_bspcb,"Forest Office , Kiul - BSPCB",Kiul,25.149489,86.092345,130.0,311.4102564102564
+cpcb_bhoop_narayan_singh_colony_madhubani_bspcb,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",Madhubani,26.336563,86.073658,256.0,306.8685897435897
+cpcb_forest_rest_house_manguraha_bspcb,"Forest Rest House, Manguraha - BSPCB",Manguraha,27.308328,84.531742,67.0,207.20833333333337
+cpcb_gandak_colony_motihari_bspcb,"Gandak Colony, Motihari - BSPCB",Motihari,26.63086,84.90051,181.0,309.4358974358974
+cpcb_town_hall_munger_bspcb,"Town Hall, Munger - BSPCB",Munger,25.376776,86.471523,130.0,307.1346153846154
+cpcb_town_hall_lal_bagh_darbhanga_bspcb,"Town Hall - Lal Bagh, Darbhanga - BSPCB",Darbhanga,26.112777,85.902825,265.0,309.08653846153845
+cpcb_collectorate_gaya_bspcb,"Collectorate, Gaya - BSPCB",Gaya,24.7955,84.9994,146.0,317.8621794871795
+cpcb_kareemganj_gaya_bspcb,"Kareemganj, Gaya - BSPCB",Gaya,24.792403,84.992416,219.0,317.8621794871795
+cpcb_sfti_kusdihra_gaya_bspcb,"SFTI Kusdihra, Gaya - BSPCB",Gaya,24.762518,84.982348,117.0,317.8621794871795
+cpcb_samrat_ashok_nagar_gopalganj_bspcb,"Samrat Ashok Nagar, Gopalganj-BSPCB",Gopalganj,26.4690863,84.4480745,137.0,321.0480769230769
+cpcb_industrial_area_hajipur_bspcb,"Industrial Area, Hajipur - BSPCB",Hajipur,25.697189,85.2459,170.0,310.9455128205128
+cpcb_dfo_office_campus_jamui_bspcb,"DFO Office Campus , Jamui - BSPCB",Jamui,24.929349,86.230977,144.0,285.1388888888889
+cpcb_iitg_guwahati_pcba,"IITG, Guwahati - PCBA",Guwahati,26.2028636,91.70046436,76.0,91.40972222222221
+cpcb_railway_colony_guwahati_pcba,"Railway Colony, Guwahati - PCBA",Guwahati,26.181742,91.78063,176.0,90.5
+cpcb_christianpatty_nagaon_pcba,"Christianpatty, Nagaon - PCBA",Nagaon,26.349082,92.68449,68.0,99.0
+cpcb_bata_chowk_nalbari_pcba,"Bata Chowk, Nalbari - PCBA",Nalbari,26.446912,91.439057,61.0,91.40972222222221
+cpcb_tarapur_silchar_pcba,"Tarapur, Silchar - PCBA",Silchar,24.82827,92.79525,47.0,97.875
+cpcb_girls_college_sivasagar_pcba,"Girls College, Sivasagar - PCBA",Sivasagar,26.987634,94.636574,56.0,96.625
+cpcb_kharahiya_basti_araria_bspcb,"Kharahiya Basti, Araria - BSPCB",Araria,26.146529,87.454184,222.0,262.25000000000006
+cpcb_gurdeo_nagar_aurangabad_bspcb,"Gurdeo Nagar, Aurangabad - BSPCB",Aurangabad,24.75746,84.366208,125.0,315.95512820512823
+cpcb_lohiyanagar_begusarai_bspcb,"Lohiyanagar, Begusarai - BSPCB",Begusarai,25.42742023,86.13886079,107.0,309.44871794871796
+cpcb_kamalnath_nagar_bettiah_bspcb,"Kamalnath Nagar, Bettiah - BSPCB",Bettiah,26.80365,84.51954,176.0,310.15705128205127
+cpcb_mayaganj_bhagalpur_bspcb,"Mayaganj, Bhagalpur - BSPCB",Bhagalpur,25.265194,87.012947,198.0,295.91666666666663
+cpcb_dm_office_kachari_chowk_bhagalpur_bspcb,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bhagalpur,25.251013,86.989001,176.0,304.87820512820514
+cpcb_charitra_van_buxar_bspcb,"Charitra Van, Buxar - BSPCB",Buxar,25.56752,83.966379,144.0,324.7275641025641
+cpcb_hb_colony_vijayawada_appcb,"HB Colony, Vijayawada - APPCB",Vijayawada,16.536107,80.594233,76.0,122.79411764705883
+cpcb_rajiv_nagar_vijayawada_appcb,"Rajiv Nagar, Vijayawada - APPCB",Vijayawada,16.554731,80.64911,64.0,120.95588235294117
+cpcb_malkapuram_visakhapatnam_port_authority,"Malkapuram, Visakhapatnam-Port Authority",Visakhapatnam,17.696098,83.27331,83.0,123.71323529411765
+cpcb_gvm_corporation_visakhapatnam_appcb,"GVM Corporation, Visakhapatnam - APPCB",Visakhapatnam,17.72,83.3,106.0,123.71323529411765
+cpcb_central_academy_for_sfs_byrnihat_pcba,"Central Academy for SFS, Byrnihat - PCBA",Byrnihat,26.071318,91.87488,135.0,92.875
+cpcb_ambedkar_nagar_nellore_appcb,"Ambedkar Nagar, Nellore - APPCB ",Nellore,14.438164,79.966814,59.0,70.75
+cpcb_jakrama_nagar_ongole_appcb,"Jakrama Nagar, Ongole - APPCB",Ongole,15.499868,80.046599,63.0,93.25
+cpcb_chinna_bharatham_colony_srikakulam_appcb,"Chinna Bharatham Colony, Srikakulam - APPCB",Srikakulam,18.292191,83.897173,75.0,150.18382352941177
+cpcb_toll_gate_tirumala_appcb,"Toll Gate, Tirumala - APPCB",Tirumala,13.67,79.35,52.0,61.125
+cpcb_yerramukkapalli_kadapa_appcb,"Yerramukkapalli, Kadapa - APPCB",Kadapa,14.465052,78.824187,63.0,74.0
+cpcb_rama_rao_peta_kakinada_appcb,"Rama Rao Peta, Kakinada - APPCB",Kakinada,16.962488,82.229513,86.0,164.88970588235293
+cpcb_sita_rama_nagar_kurnool_appcb,"Sita Rama Nagar, Kurnool - APPCB",Kurnool,15.83411,78.028546,62.0,86.75
+cpcb_srinivas_nagar_colony_machilipatnam_appcb,"Srinivas Nagar Colony, Machilipatnam - APPCB",Machilipatnam,16.186555,81.13219,62.0,118.19852941176471
+cpcb_gulzarpet_anantapur_appcb,"Gulzarpet, Anantapur - APPCB",Anantapur,14.675886,77.593027,78.0,92.125
+cpcb_gangineni_cheruvu_chittoor_appcb,"Gangineni Cheruvu, Chittoor - APPCB",Chittoor,13.20488,79.097889,65.0,71.0
+cpcb_district_court_eluru_appcb,"District Court, Eluru - APPCB",Eluru,16.711754,81.092095,55.0,126.10294117647058
+cpcb_vaikuntapuram_tirupati_appcb,"Vaikuntapuram, Tirupati - APPCB",Tirupati,13.615387,79.40923,59.0,54.375
+cpcb_pan_bazaar_guwahati_pcba,"Pan Bazaar, Guwahati - PCBA",Guwahati,26.1875,91.744194,64.0,90.5
+cpcb_muradpur_patna_bspcb,"Muradpur, Patna - BSPCB",Patna,25.619651,85.147382,161.0,310.9455128205128
+cpcb_drm_office_danapur_patna_bspcb,"DRM Office Danapur, Patna - BSPCB",Patna,25.586562,85.043586,203.0,310.9455128205128
+cpcb_rajbansi_nagar_patna_bspcb,"Rajbansi Nagar, Patna - BSPCB",Patna,25.599486,85.113666,129.0,310.9455128205128
+cpcb_govt_high_school_shikarpur_patna_bspcb,"Govt. High School Shikarpur, Patna - BSPCB",Patna,25.592539,85.227158,128.0,310.9455128205128
+cpcb_mariam_nagar_purnia_bspcb,"Mariam Nagar, Purnia - BSPCB",Purnia,25.366336,87.117468,124.0,295.91666666666663
+cpcb_jandaha_magrahi_ramgarh_bspcb,"Jandaha Magrahi, Ramgarh-BSPCB",Ramgarh,25.3279034,83.6062017,108.0,306.75
+cpcb_police_line_saharsa_bspcb,"Police Line, Saharsa - BSPCB",Saharsa,25.892357,86.590325,170.0,304.53205128205127
+cpcb_rampur_korba_cecb,"Rampur, Korba - CECB",Korba,22.368195,82.746431,67.0,129.58333333333334
+cpcb_urja_nagar_korba_cecb,"Urja Nagar, Korba - CECB",Korba,22.348441,82.549611,59.0,115.58333333333333
+cpcb_op_jindal_school_kunjemura_cecb,"OP Jindal School, Kunjemura - CECB",Kunjemura,22.12665,83.483212,79.0,131.61764705882354
+cpcb_krishak_nagar_raipur_cecb,"Krishak Nagar, Raipur - CECB",Raipur,21.237755,81.705301,74.0,143.13888888888889
+cpcb_aiims_raipur_cecb,"AIIMS, Raipur - CECB",Raipur,21.258815,81.578979,97.0,143.13888888888889
+cpcb_siltara_phase_ii_raipur_cecb,"Siltara Phase-II, Raipur - CECB",Raipur,21.371751,81.664929,129.0,143.13888888888889
+cpcb_op_jindal_industrial_park_tumidih_cecb,"OP Jindal Industrial Park, Tumidih - CECB",Tumidih,22.06631475,83.33820077,84.0,150.30555555555551
+cpcb_sirifort_delhi_cpcb,"Sirifort, Delhi - CPCB",Delhi,28.5504249,77.2159377,301.0,315.97115384615387
+cpcb_ito_delhi_cpcb,"ITO, Delhi - CPCB",Delhi,28.628624,77.24106,285.0,321.71153846153845
+cpcb_r_k_puram_delhi_dpcc,"R K Puram, Delhi - DPCC",Delhi,28.563262,77.186937,238.0,315.97115384615387
+cpcb_pusa_delhi_iitm,"Pusa, Delhi - IITM",Delhi,28.63611,77.173332,289.0,321.71153846153845
+cpcb_iit_delhi_delhi_iitm,"IIT Delhi, Delhi - IITM",Delhi,28.54246,77.191651,261.0,315.97115384615387
+cpcb_igi_airport_t3_delhi_iitm,"IGI Airport (T3), Delhi - IITM",Delhi,28.5627763,77.1180053,345.0,315.97115384615387
+cpcb_burari_crossing_delhi_iitm,"Burari Crossing, Delhi - IITM",Delhi,28.7256504,77.2011573,293.0,321.71153846153845
+cpcb_imd_lodhi_road_delhi_iitm,"IMD Lodhi Road, Delhi - IITM",Delhi,28.595528,77.225749,153.0,315.97115384615387
+cpcb_sector_22_chandigarh_cpcc,"Sector 22, Chandigarh - CPCC",Chandigarh,30.735567,76.775714,109.0,293.86111111111114
+cpcb_sector_53_chandigarh_cpcc,"Sector-53, Chandigarh - CPCC",Chandigarh,30.719859,76.738637,86.0,293.86111111111114
+cpcb_hathkhoj_bhilai_cecb,"Hathkhoj, Bhilai - CECB",Bhilai,21.224231,81.40835,82.0,143.13888888888889
+cpcb_mangala_bilaspur_ntpc,"Mangala, Bilaspur - NTPC",Bilaspur,22.08815,82.13737,82.0,131.69444444444446
+cpcb_nawapara_secl_colony_chhal_cecb,"Nawapara SECL Colony, Chhal - CECB",Chhal,22.118125,83.140608,73.0,150.30555555555551
+cpcb_chhawla_delhi_dpcc,"Chhawla, Delhi-DPCC",Delhi,28.553573,76.993845,242.0,173.81944444444443
+cpcb_narela_delhi_dpcc,"Narela, Delhi - DPCC",Delhi,28.822836,77.101981,242.0,321.71153846153845
+cpcb_badarpur_delhi_dpcc,"Badarpur, Delhi-DPCC",Delhi,28.513305,77.32634,226.0,315.97115384615387
+cpcb_burari_delhi_dpcc,"Burari, Delhi-DPCC",Delhi,28.769667,77.206805,264.0,321.71153846153845
+cpcb_vasundhara_enclave_delhi_dpcc,"Vasundhara Enclave, Delhi - DPCC",Delhi,28.603699,77.321644,186.0,321.71153846153845
+cpcb_dm_office_kasipur_samastipur_bspcb,"DM Office_Kasipur, Samastipur - BSPCB",Samastipur,25.859655,85.77944,65.0,312.9423076923077
+cpcb_dada_peer_sasaram_bspcb,"Dada Peer, Sasaram - BSPCB",Sasaram,24.952822,84.002396,61.0,296.70833333333337
+cpcb_dumra_sitamardhi_bspcb,"Dumra, Sitamardhi - BSPCB",Sitamarhi,26.568547,85.517364,149.0,309.84294871794873
+cpcb_buddha_colony_muzaffarpur_bspcb,"Buddha Colony, Muzaffarpur - BSPCB",Muzaffarpur,26.11442,85.39813,164.0,312.4455128205128
+cpcb_mit_daudpur_kothi_muzaffarpur_bspcb,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Muzaffarpur,26.1403345,85.3650192,103.0,312.4455128205128
+cpcb_muzaffarpur_collectorate_muzaffarpur_bspcb,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Muzaffarpur,26.1209,85.3647,106.0,312.4455128205128
+cpcb_ghoga_delhi_dpcc,"Ghoga, Delhi-DPCC",Delhi,28.818435,77.057932,280.0,321.71153846153845
+cpcb_sonia_vihar_delhi_dpcc,"Sonia Vihar, Delhi - DPCC",Delhi,28.710508,77.249485,232.0,321.71153846153845
+cpcb_sector_25_chandigarh_cpcc,"Sector-25, Chandigarh - CPCC",Chandigarh,30.751462,76.762879,118.0,293.86111111111114
+cpcb_sac_isro_satellite_ahmedabad_iitm,"SAC ISRO Satellite, Ahmedabad - IITM",Ahmedabad,23.023389,72.515201,107.0,147.97794117647058
+cpcb_chandkheda_ahmedabad_iitm,"Chandkheda, Ahmedabad - IITM",Ahmedabad,23.107969,72.574648,112.0,147.97794117647058
+cpcb_maninagar_ahmedabad_gpcb,"Maninagar, Ahmedabad - GPCB",Ahmedabad,23.002657,72.591912,116.0,147.97794117647058
+cpcb_gyaspur_ahmedabad_iitm,"Gyaspur, Ahmedabad - IITM",Ahmedabad,22.977134,72.553024,134.0,154.96323529411765
+cpcb_raikhad_ahmedabad_iitm,"Raikhad, Ahmedabad - IITM",Ahmedabad,23.020509,72.579261,92.0,147.97794117647058
+cpcb_sac_isro_bopal_ahmedabad_iitm,"SAC ISRO Bopal, Ahmedabad - IITM",Ahmedabad,23.041137,72.456691,108.0,147.97794117647058
+cpcb_rakhial_ahmedabad_iitm,"Rakhial, Ahmedabad - IITM",Ahmedabad,23.016834,72.625775,129.0,138.0514705882353
+cpcb_okhla_phase_2_delhi_dpcc,"Okhla Phase-2, Delhi - DPCC",Delhi,28.530785,77.271255,218.0,315.97115384615387
+cpcb_dr_karni_singh_shooting_range_delhi_dpcc,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,28.498571,77.26484,150.0,315.97115384615387
+cpcb_sri_aurobindo_marg_delhi_dpcc,"Sri Aurobindo Marg, Delhi - DPCC",Delhi,28.531346,77.190156,179.0,315.97115384615387
+cpcb_maidan_garhi_delhi_dpcc,"Maidan Garhi, Delhi-DPCC",Delhi,28.475672,77.213538,157.0,315.97115384615387
+cpcb_ghummanhera_delhi_dpcc,"Ghummanhera, Delhi-DPCC",Delhi,28.534762,76.91609,237.0,173.81944444444443
+cpcb_tikri_kalan_delhi_dpcc,"Tikri Kalan, Delhi-DPCC",Delhi,28.67518,76.980506,168.0,256.08333333333337
+cpcb_dwarka_sector_8_delhi_dpcc,"Dwarka-Sector 8, Delhi - DPCC ",Delhi,28.5710274,77.0719006,221.0,315.97115384615387
+cpcb_nih_narela_delhi_dpcc,"NIH Narela, Delhi - DPCC",Delhi,28.858447,77.095248,258.0,321.71153846153845
+cpcb_ihbas_dilshad_garden_delhi_cpcb,"IHBAS, Dilshad Garden, Delhi - CPCB",Delhi,28.6811736,77.3025234,191.0,321.71153846153845
+cpcb_karala_delhi_dpcc,"Karala, Delhi-DPCC",Delhi,28.7313303,77.0402585,252.0,321.71153846153845
+cpcb_nehru_nagar_delhi_dpcc,"Nehru Nagar, Delhi - DPCC",Delhi,28.56789,77.250515,234.0,315.97115384615387
+cpcb_jahangirpuri_delhi_dpcc,"Jahangirpuri, Delhi - DPCC",Delhi,28.73282,77.170633,254.0,321.71153846153845
+cpcb_patparganj_delhi_dpcc,"Patparganj, Delhi - DPCC",Delhi,28.623763,77.287209,162.0,321.71153846153845
+cpcb_uttam_nagar_delhi_dpcc,"Uttam Nagar, Delhi-DPCC",Delhi,28.6375265,77.0571176,208.0,321.71153846153845
+cpcb_north_campus_du_delhi_iitm,"North Campus, DU, Delhi - IITM",Delhi,28.689924,77.214261,296.0,321.71153846153845
+cpcb_crri_mathura_road_delhi_iitm,"CRRI Mathura Road, Delhi - IITM",Delhi,28.5512005,77.2735737,314.0,315.97115384615387
+cpcb_ignou_maidan_garhi_delhi_dpcc,"IGNOU_Maidan Garhi, Delhi - DPCC",Delhi,28.493624,77.201159,223.0,315.97115384615387
+cpcb_punjabi_bagh_delhi_dpcc,"Punjabi Bagh, Delhi - DPCC",Delhi,28.674045,77.131023,265.0,321.71153846153845
+cpcb_shadipur_delhi_cpcb,"Shadipur, Delhi - CPCB",Delhi,28.6514781,77.1473105,230.0,321.71153846153845
+cpcb_dtu_delhi_cpcb,"DTU, Delhi - CPCB",Delhi,28.7500499,77.1112615,302.0,321.71153846153845
+cpcb_jnu_delhi_dpcc,"JNU, Delhi - DPCC",Delhi,28.540721,77.168544,245.0,315.97115384615387
+cpcb_wazirpur_delhi_dpcc,"Wazirpur, Delhi - DPCC",Delhi,28.699793,77.165453,289.0,321.71153846153845
+cpcb_alipur_delhi_dpcc,"Alipur, Delhi - DPCC",Delhi,28.815329,77.15301,233.0,321.71153846153845
+cpcb_ashok_vihar_delhi_dpcc,"Ashok Vihar, Delhi - DPCC",Delhi,28.695381,77.181665,223.0,321.71153846153845
+cpcb_lodhi_road_delhi_iitm,"Lodhi Road, Delhi - IITM",Delhi,28.588333,77.221667,147.0,315.97115384615387
+cpcb_talkatora_garden_delhi_dpcc,"Talkatora Garden, Delhi - DPCC",Delhi,28.62181,77.1944633,172.0,321.71153846153845
+cpcb_jawaharlal_nehru_stadium_delhi_dpcc,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,28.58028,77.233829,200.0,315.97115384615387
+cpcb_mandir_marg_delhi_dpcc,"Mandir Marg, Delhi - DPCC",Delhi,28.636429,77.201067,152.0,321.71153846153845
+cpcb_vivek_vihar_delhi_dpcc,"Vivek Vihar, Delhi - DPCC",Delhi,28.672342,77.31526,227.0,321.71153846153845
+cpcb_rohini_delhi_dpcc,"Rohini, Delhi - DPCC",Delhi,28.732528,77.11992,238.0,321.71153846153845
+cpcb_bawana_delhi_dpcc,"Bawana, Delhi - DPCC",Delhi,28.7762,77.051074,269.0,321.71153846153845
+cpcb_rajbagh_srinagar_jkpcc,"Rajbagh, Srinagar - JKPCC",Srinagar,34.066206,74.81982,117.0,96.20138888888889
+cpcb_khunmoh_srinagar_jkpcc,"Khunmoh, Srinagar - JKPCC",Srinagar,34.06313,74.96017,175.0,96.20138888888889
+cpcb_tata_stadium_jorapokhar_jspcb,"Tata Stadium, Jorapokhar - JSPCB",Jorapokhar,23.707909,86.41467,126.0,302.15384615384613
+cpcb_sanegurava_halli_bengaluru_kspcb,"Sanegurava Halli, Bengaluru - KSPCB",Bengaluru,12.990328,77.5431385,55.0,66.625
+cpcb_city_railway_station_bengaluru_kspcb,"City Railway Station, Bengaluru - KSPCB",Bengaluru,12.9756843,77.5660749,101.0,66.625
+cpcb_btm_layout_bengaluru_cpcb,"BTM Layout, Bengaluru - CPCB",Bengaluru,12.9135218,77.5950804,103.0,66.625
+cpcb_jayanagar_5th_block_bengaluru_kspcb,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru,12.920984,77.584908,50.0,66.625
+cpcb_sector_18_panipat_hspcb,"Sector-18, Panipat - HSPCB",Panipat,29.432304,76.972765,211.0,313.2724358974359
+cpcb_md_university_rohtak_hspcb,"MD University, Rohtak - HSPCB",Rohtak,28.52123,76.37138,206.0,107.3529411764706
+cpcb_f_block_sirsa_hspcb,"F-Block, Sirsa - HSPCB",Sirsa,29.5364,75.0158,158.0,159.87499999999997
+cpcb_murthal_sonipat_hspcb,"Murthal, Sonipat - HSPCB",Sonipat,29.0272,77.0621,183.0,315.84294871794873
+cpcb_himuda_complex_phase_1_baddi_hppcb,"HIMUDA Complex Phase-1, Baddi - HPPCB",Baddi,30.943887,76.801991,191.0,293.86111111111114
+cpcb_khrew_pampore_jkpcc,"Khrew, Pampore - JKPCC",Pampore,34.031606,75.009712,164.0,99.625
+cpcb_bapunagar_vadodara_nexteng_enviro,"Bapunagar, Vadodara - Nexteng Enviro",Vadodara,22.320153,73.216285,104.0,151.83823529411765
+cpcb_phase_1_gidc_vapi_gpcb,"Phase-1 GIDC, Vapi - GPCB",Vapi,20.362421,72.918013,99.0,153.49264705882354
+cpcb_phase_4_gidc_vatva_gpcb,"Phase-4 GIDC, Vatva - GPCB",Vatva,22.969611,72.6435,155.0,140.0735294117647
+cpcb_patti_mehar_ambala_hspcb,"Patti Mehar, Ambala - HSPCB",Ambala,30.379589,76.778328,193.0,317.0352564102564
+cpcb_sector_30_faridabad_hspcb,"Sector 30, Faridabad - HSPCB",Faridabad,28.4417,77.3217,216.0,315.97115384615387
+cpcb_new_industrial_town_faridabad_hspcb,"New Industrial Town, Faridabad - HSPCB",Faridabad,28.39072,77.30059,264.0,315.97115384615387
+cpcb_huda_sector_fatehabad_hspcb,"Huda Sector, Fatehabad - HSPCB",Fatehabad,29.503664,75.467934,151.0,229.50000000000003
+cpcb_vikas_sadan_gurugram_hspcb,"Vikas Sadan, Gurugram - HSPCB",Gurugram,28.4501238,77.0263051,215.0,315.97115384615387
+cpcb_sector_51_gurugram_hspcb,"Sector-51, Gurugram - HSPCB",Gurugram,28.4227,77.0667,224.0,315.97115384615387
+cpcb_teri_gram_gurugram_hspcb,"Teri Gram, Gurugram - HSPCB",Gurugram,28.4275,77.1465,200.0,315.97115384615387
+cpcb_sector_7_kurukshetra_hspcb,"Sector-7, Kurukshetra - HSPCB",Kurukshetra,29.966942,76.875879,238.0,315.7051282051282
+cpcb_general_hospital_mandikhera_nuh_hspcb,"General Hospital, Mandikhera(Nuh) - HSPCB",Mandikhera,27.9002,76.9938,136.0,119.85294117647058
+cpcb_sector_2_imt_manesar_hspcb,"Sector-2 IMT, Manesar - HSPCB",Manesar,28.360699,76.93609,173.0,173.81944444444443
+cpcb_shastri_nagar_narnaul_hspcb,"Shastri Nagar, Narnaul - HSPCB",Narnaul,28.060249,76.113115,198.0,124.08088235294117
+cpcb_nise_gwal_pahari_gurugram_iitm,"NISE Gwal Pahari, Gurugram - IITM",Gurugram,28.426243,77.160376,180.0,315.97115384615387
+cpcb_rishi_nagar_kaithal_hspcb,"Rishi Nagar, Kaithal - HSPCB",Kaithal,29.8006,76.4155,277.0,318.79487179487177
+cpcb_shyam_nagar_palwal_hspcb,"Shyam Nagar, Palwal - HSPCB",Palwal,28.1485564,77.3320667,87.0,228.79166666666669
+cpcb_amity_university_panchgaon_iitm,"Amity University, Panchgaon - IITM",Panchgaon,28.3153,76.9143,269.0,173.81944444444443
+cpcb_sector_6_panchkula_hspcb,"Sector-6, Panchkula - HSPCB ",Panchkula,30.7057778,76.8531805555555,143.0,293.86111111111114
+cpcb_gift_city_gandhinagar_iitm,"GIFT City, Gandhinagar - IITM",Gandhinagar,23.163798,72.677768,157.0,138.0514705882353
+cpcb_iiphg_lekawada_gandhinagar_iitm,"IIPHG Lekawada, Gandhinagar - IITM",Gandhinagar,23.243639,72.68994,105.0,138.0514705882353
+cpcb_katargam_surat_nexteng_enviro,"Katargam, Surat - Nexteng Enviro",Surat,21.217779,72.834787,144.0,117.27941176470588
+cpcb_arya_nagar_bahadurgarh_hspcb,"Arya Nagar, Bahadurgarh - HSPCB",Bahadurgarh,28.6701,76.9254,223.0,256.08333333333337
+cpcb_deen_dayal_nagar_sagar_mppcb,"Deen Dayal Nagar, Sagar - MPPCB",Sagar,23.8640158,78.80289321,65.0,124.08088235294117
+cpcb_bandhavgar_colony_satna_birla_cement,"Bandhavgar Colony, Satna - Birla Cement",Satna,24.58434363,80.8549414,70.0,130.14705882352942
+cpcb_tarakpur_ahmednagar_mpcb,"Tarakpur, Ahmednagar - MPCB",Ahmednagar,19.10122,74.73339,95.0,127.38970588235294
+cpcb_ramdaspeth_akola_mpcb,"Ramdaspeth, Akola - MPCB",Akola,20.719516,77.000253,90.0,180.6985294117647
+cpcb_chinchpada_ambernath_mpcb,"Chinchpada, Ambernath - MPCB",Ambernath,19.215784,73.199781,131.0,173.16176470588235
+cpcb_shivneri_colony_amravati_mpcb,"Shivneri Colony, Amravati - MPCB",Amravati,20.9402359,77.7895248,90.0,177.20588235294116
+cpcb_t_t_nagar_bhopal_mppcb,"T T Nagar, Bhopal - MPPCB",Bhopal,23.233584,77.400574,167.0,122.42647058823529
+cpcb_shrivastav_colony_damoh_mppcb,"Shrivastav Colony, Damoh - MPPCB",Damoh,23.81748678,79.446246,142.0,126.83823529411765
+cpcb_bhopal_chauraha_dewas_mppcb,"Bhopal Chauraha, Dewas - MPPCB",Dewas,22.9682591,76.064118,160.0,130.51470588235293
+cpcb_deen_dayal_nagar_gwalior_mppcb,"Deen Dayal Nagar, Gwalior - MPPCB",Gwalior,26.259242,78.216432,236.0,124.81617647058823
+cpcb_city_center_gwalior_mppcb,"City Center, Gwalior - MPPCB",Gwalior,26.203442,78.193251,153.0,128.125
+cpcb_maguda_nagar_indore_imc,"Maguda Nagar, Indore - IMC",Indore,22.7524,75.8872,59.0,130.51470588235293
+cpcb_kariavattom_thiruvananthapuram_kerala_pcb,"Kariavattom, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram,8.5637,76.8865,47.0,120.03676470588235
+cpcb_plammoodu_thiruvananthapuram_kerala_pcb,"Plammoodu, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram,8.5149093,76.9435879,25.0,120.03676470588235
+cpcb_corporation_ground_thrissur_kerala_pcb,"Corporation Ground, Thrissur - Kerala PCB",Thrissur,10.5324,76.2159,52.0,88.625
+cpcb_skara_yokma_leh_lpcc,"Skara Yokma, Leh - LPCC",Leh,34.147096,77.55709,61.0,81.875
+cpcb_idgah_hills_bhopal_mppcb,"Idgah Hills, Bhopal - MPPCB",Bhopal,23.264759,77.381568,134.0,125.73529411764706
+cpcb_suhagi_jabalpur_jmc,"Suhagi, Jabalpur - JMC",Jabalpur,23.218135,79.95777,129.0,127.38970588235294
+cpcb_sahilara_maihar_kjs_cements,"Sahilara, Maihar - KJS Cements",Maihar,24.2613009,80.7231783,60.0,130.14705882352942
+cpcb_sector_d_industrial_area_mandideep_mppcb,"Sector-D Industrial Area, Mandideep - MPPCB",Mandideep,23.10844,77.511428,226.0,122.42647058823529
+cpcb_sector_2_industrial_area_pithampur_mppcb,"Sector-2 Industrial Area, Pithampur - MPPCB",Pithampur,22.624758,75.675238,215.0,143.38235294117646
+cpcb_civil_lines_sagar_mppcb,"Civil Lines, Sagar - MPPCB",Sagar,23.838586,78.759431,142.0,124.08088235294117
+cpcb_residency_area_indore_imc,"Residency Area, Indore - IMC",Indore,22.7084,75.8815,67.0,130.51470588235293
+cpcb_chhoti_gwaltoli_indore_mppcb,"Chhoti Gwaltoli, Indore - MPPCB",Indore,22.431,75.5213,151.0,137.86764705882354
+cpcb_marhatal_jabalpur_mppcb,"Marhatal, Jabalpur - MPPCB",Jabalpur,23.168606,79.932247,147.0,127.38970588235294
+cpcb_gupteshwar_jabalpur_jmc,"Gupteshwar, Jabalpur - JMC",Jabalpur,23.142888,79.916147,106.0,127.38970588235294
+cpcb_hebbal_bengaluru_kspcb,"Hebbal, Bengaluru - KSPCB",Bengaluru,13.029152,77.585901,61.0,65.5
+cpcb_peenya_bengaluru_cpcb,"Peenya, Bengaluru - CPCB",Bengaluru,13.0270199,77.494094,79.0,65.5
+cpcb_urban_chamarajanagar_kspcb,"Urban, Chamarajanagar - KSPCB",Chamarajanagar,11.55358,76.55521,44.0,61.625
+cpcb_kalyana_nagara_chikkamagaluru_kspcb,"Kalyana Nagara, Chikkamagaluru - KSPCB",Chikkamagaluru,13.328028,75.797056,45.0,75.0
+cpcb_tamaka_ind_area_kolar_kspcb,"Tamaka Ind. Area, Kolar - KSPCB",Kolar,13.1276288,78.1570122,55.0,69.375
+cpcb_kadri_mangalore_kspcb,"Kadri, Mangalore - KSPCB",Mangalore,12.88925,74.853,66.0,161.9485294117647
+cpcb_hebbal_1st_stage_mysuru_kspcb,"Hebbal 1st Stage, Mysuru - KSPCB",Mysuru,12.21041,76.37376,67.0,86.25
+cpcb_vinoba_nagara_shivamogga_kspcb,"Vinoba Nagara, Shivamogga - KSPCB",Shivamogga,13.94,75.555917,60.0,100.18382352941177
+cpcb_kalabhavan_dharwad_kspcb,"Kalabhavan, Dharwad - KSPCB",Dharwad,15.459706,75.008381,83.0,125.91911764705883
+cpcb_panchal_nagar_gadag_kspcb,"Panchal Nagar, Gadag - KSPCB",Gadag,15.411456,75.638133,63.0,118.93382352941177
+cpcb_mahatma_basaveswar_colony_kalaburgi_kspcb,"Mahatma Basaveswar Colony, Kalaburgi - KSPCB",Kalaburagi,17.336318,76.847397,40.0,112.5
+cpcb_brahmagiri_udupi_kspcb,"Brahmagiri, Udupi - KSPCB",Udupi,13.34194444,74.74694444,64.0,116.91176470588235
+cpcb_collector_office_yadgir_kspcb,"Collector Office, Yadgir - KSPCB",Yadgir,16.7602,77.1428,38.0,94.875
+cpcb_prabhat_colony_jalgaon_mpcb,"Prabhat Colony, Jalgaon - MPCB",Jalgaon,21.001264,75.565602,91.0,151.10294117647058
+cpcb_old_midc_jalna_mpcb,"Old MIDC, Jalna - MPCB",Jalna,19.854616,75.905894,163.0,138.0514705882353
+cpcb_tilak_nagar_kalyan_mpcb,"Tilak Nagar, Kalyan-MPCB",Kalyan,19.247433,73.120761,197.0,173.16176470588235
+cpcb_pimpleshwar_mandir_kalyan_mpcb,"Pimpleshwar Mandir, Kalyan - MPCB",Kalyan,19.192056,72.9585188,113.0,251.875
+cpcb_sinchan_bhavan_kolhapur_mpcb,"Sinchan Bhavan, Kolhapur - MPCB",Kolhapur,16.7143745,74.2426398,73.0,162.13235294117646
+cpcb_shivaji_university_kolhapur_mpcb,"Shivaji University, Kolhapur - MPCB",Kolhapur,16.6870449,74.2505872,79.0,162.13235294117646
+cpcb_mulund_west_mumbai_mpcb,"Mulund West, Mumbai - MPCB",Mumbai,19.175,72.9419,123.0,251.875
+cpcb_colaba_mumbai_mpcb,"Colaba, Mumbai - MPCB",Mumbai,18.91,72.82,105.0,303.6574074074074
+cpcb_shivaji_nagar_mumbai_bmc,"Shivaji Nagar, Mumbai - BMC",Mumbai,19.060498,72.923356,133.0,251.875
+cpcb_powai_mumbai_mpcb,"Powai, Mumbai - MPCB",Mumbai,19.1375,72.915056,86.0,251.875
+cpcb_navy_nagar_colaba_mumbai_iitm,"Navy Nagar-Colaba, Mumbai - IITM",Mumbai,18.897756,72.81332,221.0,303.6574074074074
+cpcb_deonar_mumbai_iitm,"Deonar, Mumbai - IITM",Mumbai,19.04946,72.923,116.0,251.875
+cpcb_cbd_belapur_belapur_mpcb,"CBD Belapur, Belapur - MPCB",Belapur,19.0243902,73.0406721,141.0,173.16176470588235
+cpcb_gokul_nagar_bhiwandi_mpcb,"Gokul Nagar, Bhiwandi - MPCB",Bhiwandi,19.309073,73.057223,184.0,173.16176470588235
+cpcb_khaira_boisar_mpcb,"Khaira, Boisar - MPCB",Boisar,19.786089,72.757971,82.0,184.19117647058823
+cpcb_chauhan_colony_chandrapur_mpcb,"Chauhan Colony, Chandrapur - MPCB",Chandrapur,19.9629,79.298714,114.0,166.91176470588235
+cpcb_deopur_dhule_mpcb,"Deopur, Dhule - MPCB",Dhule,20.918946,74.776388,107.0,140.25735294117646
+cpcb_kalu_nagar_dombivli_mpcb,"Kalu Nagar, Dombivli - MPCB",Dombivli,19.2268427,73.0788456,105.0,173.16176470588235
+cpcb_shri_shivaji_science_college_amravati_mpcb,"Shri Shivaji Science College, Amravati - MPCB",Amravati,20.939198,77.765701,139.0,177.20588235294116
+cpcb_more_chowk_waluj_aurangabad_mpcb,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad,19.8389439,75.244448,82.0,120.77205882352942
+cpcb_rachnakar_colony_aurangabad_mpcb,"Rachnakar Colony, Aurangabad - MPCB",Aurangabad,19.863756,75.321188,105.0,120.77205882352942
+cpcb_midc_chilkalthana_aurangabad_mpcb,"MIDC Chilkalthana, Aurangabad - MPCB",Aurangabad,19.87562,75.38731,142.0,120.77205882352942
+cpcb_mahesh_nagar_malegaon_mpcb,"Mahesh Nagar, Malegaon - MPCB",Malegaon,20.555712,74.529236,159.0,128.86029411764707
+cpcb_worli_mumbai_mpcb,"Worli, Mumbai - MPCB",Mumbai,18.9936162,72.8128113,88.0,303.6574074074074
+cpcb_ghatkopar_mumbai_bmc,"Ghatkopar, Mumbai - BMC",Mumbai,19.083694,72.920967,125.0,251.875
+cpcb_kandivali_west_mumbai_bmc,"Kandivali West, Mumbai - BMC",Mumbai,19.215859,72.831718,108.0,251.875
+cpcb_kherwadi_bandra_east_mumbai_mpcb,"Kherwadi_Bandra East, Mumbai - MPCB",Mumbai,19.0632143,72.8456324,141.0,251.875
+cpcb_bandra_kurla_complex_mumbai_iitm,"Bandra Kurla Complex, Mumbai - IITM",Mumbai,19.053536,72.84643,164.0,251.875
+cpcb_bandra_kurla_complex_mumbai_mpcb,"Bandra Kurla Complex, Mumbai - MPCB",Mumbai,19.065931,72.862131,133.0,251.875
+cpcb_bir_beed_mpcb,"Bir, Beed - MPCB",Beed,18.988474,75.753873,86.0,124.08088235294117
+cpcb_kurla_mumbai_mpcb,"Kurla, Mumbai - MPCB",Mumbai,19.0863,72.8888,111.0,251.875
+cpcb_byculla_mumbai_bmc,"Byculla, Mumbai - BMC",Mumbai,18.9767,72.838,93.0,303.6574074074074
+cpcb_sewri_mumbai_bmc,"Sewri, Mumbai - BMC",Mumbai,19.000084,72.85673,118.0,251.875
+cpcb_chakala_andheri_east_mumbai_iitm,"Chakala-Andheri East, Mumbai - IITM",Mumbai,19.11074,72.86084,120.0,251.875
+cpcb_mazgaon_mumbai_iitm,"Mazgaon, Mumbai - IITM",Mumbai,18.96702,72.84214,130.0,303.6574074074074
+cpcb_malad_west_mumbai_iitm,"Malad West, Mumbai - IITM",Mumbai,19.19709,72.82204,124.0,251.875
+cpcb_khindipada_bhandup_west_mumbai_iitm,"Khindipada-Bhandup West, Mumbai - IITM",Mumbai,19.1653323,72.922099,105.0,251.875
+cpcb_ram_nagar_nagpur_mpcb,"Ram Nagar, Nagpur - MPCB",Nagpur,21.143383,79.048912,272.0,133.63970588235293
+cpcb_ambazari_nagpur_mpcb,"Ambazari, Nagpur - MPCB",Nagpur,21.121801,79.04952,233.0,133.63970588235293
+cpcb_opp_gpo_civil_lines_nagpur_mpcb,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur,21.152875,79.0517531,247.0,133.63970588235293
+cpcb_mahal_nagpur_mpcb,"Mahal, Nagpur - MPCB",Nagpur,21.14472,79.107595,260.0,133.63970588235293
+cpcb_pandav_nagari_nashik_mpcb,"Pandav Nagari, Nashik - MPCB",Nashik,19.9591346,73.7788008,120.0,129.0441176470588
+cpcb_gangapur_road_nashik_mpcb,"Gangapur Road, Nashik - MPCB",Nashik,20.0073285,73.7762427,92.0,129.0441176470588
+cpcb_hirawadi_nashik_mpcb,"Hirawadi, Nashik - MPCB",Nashik,20.021503,73.813844,133.0,133.08823529411765
+cpcb_tondare_taloja_navi_mumbai_mpcb,"Tondare-Taloja, Navi Mumbai - MPCB",Navi Mumbai,19.063,73.1209,121.0,173.16176470588235
+cpcb_kopripada_vashi_navi_mumbai_mpcb,"Kopripada-Vashi, Navi Mumbai - MPCB",Navi Mumbai,19.090337,73.014232,123.0,173.16176470588235
+cpcb_sanpada_navi_mumbai_mpcb,"Sanpada, Navi Mumbai - MPCB",Navi Mumbai,19.0575752,73.0151367,89.0,173.16176470588235
+cpcb_savta_mali_nagar_pimpri_chinchwad_iitm,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,18.614767,73.799516,143.0,150.91911764705884
+cpcb_thergaon_pimpri_chinchwad_mpcb,"Thergaon, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,18.616318,73.765797,116.0,150.91911764705884
+cpcb_dnyaneshwar_nagar_solapur_mpcb,"Dnyaneshwar Nagar, Solapur - MPCB",Solapur,17.6336264,75.9132495,68.0,135.29411764705884
+cpcb_kasarvadavali_thane_mpcb,"Kasarvadavali, Thane - MPCB",Thane,19.26777,72.97182,64.0,251.875
+cpcb_upvan_fort_thane_mpcb,"Upvan Fort, Thane - MPCB",Thane,19.222279,72.957979,97.0,251.875
+cpcb_sidhi_vinayak_nagar_ulhasnagar_mpcb,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Ulhasnagar,19.235581,73.159121,123.0,173.16176470588235
+cpcb_mulgaon_vasai_mpcb,"Mulgaon, Vasai-MPCB",Vasai,19.348465,72.811098,146.0,251.875
+cpcb_golani_naka_vasai_mpcb,"Golani Naka, Vasai-MPCB",Vasai,19.409313,72.86661,141.0,184.19117647058823
+cpcb_bolinj_virar_mpcb,"Bolinj, Virar - MPCB",Virar,19.445821,72.7988231,103.0,184.19117647058823
+cpcb_bhosari_pimpri_chinchwad_iitm,"Bhosari, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,18.640051,73.848956,164.0,138.0514705882353
+cpcb_park_street_wakad_pimpri_chinchwad_mpcb,"Park Street Wakad, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,18.59051,73.77946,116.0,185.11029411764707
+cpcb_gavalinagar_pimpri_chinchwad_mpcb,"Gavalinagar, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,18.63673,73.82487,127.0,138.0514705882353
+cpcb_katraj_dairy_pune_mpcb,"Katraj Dairy, Pune - MPCB",Pune,18.45445,73.854155,89.0,164.70588235294116
+cpcb_hadapsar_pune_iitm,"Hadapsar, Pune - IITM",Pune,18.501793,73.927532,148.0,164.70588235294116
+cpcb_mhada_colony_pune_iitm,"Mhada Colony, Pune - IITM",Pune,18.57304,73.927715,163.0,164.70588235294116
+cpcb_lumpyngngad_shillong_meghalaya_pcb,"Lumpyngngad, Shillong - Meghalaya PCB",Shillong,25.5586,91.8985,24.0,86.625
+cpcb_jn_stadium_shillong_meghalaya_pcb,"JN Stadium, Shillong - Meghalaya PCB",Shillong,25.5803419,91.8942571,67.0,86.625
+cpcb_hakimapada_angul_ospcb,"Hakimapada, Angul - OSPCB",Angul,20.832874,85.104082,102.0,211.16666666666669
+cpcb_kalidaspur_balasore_ospcb,"Kalidaspur, Balasore - OSPCB",Balasore,21.51161,86.89088,139.0,240.41666666666666
+cpcb_meher_colony_baripada_ospcb,"Meher Colony, Baripada - OSPCB",Baripada,21.941841,86.728318,144.0,264.69444444444446
+cpcb_lingraj_mandir_bhubaneswar_ospcb,"Lingraj Mandir, Bhubaneswar - OSPCB",Bhubaneswar,20.24079,85.836784,154.0,250.19444444444446
+cpcb_gm_office_brajrajnagar_ospcb,"GM Office, Brajrajnagar - OSPCB",Brajrajnagar,21.8004996,83.8396977,63.0,176.86111111111114
+cpcb_ferro_chrome_colony_byasanagar_ospcb,"Ferro Chrome Colony, Byasanagar - OSPCB",Byasanagar,20.94185,86.1151,132.0,219.59722222222226
+cpcb_vijay_nagar_sangli_mpcb,"Vijay Nagar, Sangli - MPCB",Sangli,16.5038,74.3623,82.0,166.1764705882353
+cpcb_koyana_nagar_satara_mpcb,"Koyana Nagar, Satara - MPCB",Satara,17.696651,74.003387,83.0,151.28676470588235
+cpcb_ratandeep_housing_society_solapur_mpcb,"Ratandeep Housing Society, Solapur - MPCB",Solapur,17.65439,75.90649,73.0,135.29411764705884
+cpcb_dhankawadi_pune_iitm,"Dhankawadi, Pune - IITM",Pune,18.459883,73.852193,153.0,164.70588235294116
+cpcb_panchawati_pashan_pune_iitm,"Panchawati_Pashan, Pune - IITM",Pune,18.536457,73.805454,118.0,164.70588235294116
+cpcb_revenue_colony_shivajinagar_pune_iitm,"Revenue Colony-Shivajinagar, Pune - IITM",Pune,18.530085,73.849598,127.0,164.70588235294116
+cpcb_forest_office_barbil_ospcb,"Forest Office, Barbil - OSPCB",Barbil,22.1166054,85.3945546,78.0,167.99999999999997
+cpcb_police_commissionerate_jaipur_rspcb,"Police Commissionerate, Jaipur - RSPCB",Jaipur,26.9164092,75.7994901,151.0,139.52205882352942
+cpcb_sadar_bazar_jaisalmer_rspcb,"Sadar Bazar, Jaisalmer - RSPCB",Jaisalmer,26.912329,70.909168,181.0,105.69852941176471
+cpcb_mudtra_sili_jalore_rspcb,"Mudtra Sili, Jalore - RSPCB",Jalore,25.344694,72.626208,176.0,152.38970588235293
+cpcb_rajlaxmi_nagar_jhalawar_rspcb,"Rajlaxmi Nagar, Jhalawar - RSPCB",Jhalawar,24.588397,76.172782,221.0,126.65441176470588
+cpcb_indra_nagar_jhunjhunu_rspcb,"Indra Nagar, Jhunjhunu - RSPCB",Jhunjhunu,28.108988,75.386577,151.0,134.00735294117646
+cpcb_collectorate_jodhpur_rspcb,"Collectorate, Jodhpur - RSPCB",Jodhpur,26.268249,73.0193853,153.0,142.46323529411765
+cpcb_samrat_ashok_udhyan_jodhpur_rspcb,"Samrat Ashok Udhyan, Jodhpur - RSPCB",Jodhpur,26.253384,72.976571,150.0,148.34558823529412
+cpcb_digari_kalan_jodhpur_rspcb,"Digari Kalan, Jodhpur - RSPCB",Jodhpur,26.29581,73.082283,146.0,142.46323529411765
+cpcb_pratap_nagar_bhilwara_rspcb,"Pratap Nagar, Bhilwara - RSPCB",Bhilwara,25.339605,74.618883,113.0,137.5
+cpcb_vasundhara_nagar_uit_bhiwadi_rspcb,"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Bhiwadi,28.207266,76.829265,269.0,173.81944444444443
+cpcb_mm_ground_bikaner_rspcb,"MM Ground, Bikaner - RSPCB",Bikaner,28.018792,73.292658,216.0,150.18382352941177
+cpcb_new_colony_bundi_rspcb,"New Colony, Bundi - RSPCB",Bundi,25.435774,75.644272,125.0,129.22794117647058
+cpcb_shastri_nagar_chittorgarh_rspcb,"Shastri Nagar, Chittorgarh - RSPCB",Chittorgarh,24.892047,74.623527,185.0,138.60294117647058
+cpcb_subash_chowk_churu_rspcb,"Subash Chowk, Churu - RSPCB",Churu,28.296139,74.961696,215.0,133.27205882352942
+cpcb_khatikan_mohalla_dausa_rspcb,"Khatikan Mohalla, Dausa - RSPCB",Dausa,26.895552,76.334753,124.0,132.72058823529412
+cpcb_talcher_coalfields_talcher_ospcb,"Talcher Coalfields,Talcher - OSPCB",Talcher,20.9360711,85.1707021,203.0,211.16666666666669
+cpcb_jawahar_nagar_puducherry_ppcc,"Jawahar Nagar, Puducherry - PPCC",Puducherry,11.9309,79.8027,31.0,55.0
+cpcb_hardev_nagar_bathinda_ppcb,"Hardev Nagar, Bathinda - PPCB",Bathinda,30.233011,74.907758,201.0,241.30555555555551
+cpcb_civil_line_jalandhar_ppcb,"Civil Line, Jalandhar - PPCB",Jalandhar,31.321907,75.578914,187.0,337.0096153846154
+cpcb_kalal_majra_khanna_ppcb,"Kalal Majra, Khanna - PPCB",Khanna,30.736056,76.209694,250.0,327.63461538461536
+cpcb_punjab_agricultural_university_ludhiana_ppcb,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,30.9028,75.8086,180.0,334.3269230769231
+cpcb_rimt_university_mandi_gobindgarh_ppcb,"RIMT University, Mandi Gobindgarh - PPCB",Mandi Gobindgarh,30.649961,76.331442,242.0,327.63461538461536
+cpcb_civil_lines_ajmer_rspcb,"Civil Lines,  Ajmer - RSPCB",Ajmer,26.470859,74.646594,104.0,135.29411764705884
+cpcb_vigyan_nagar_alwar_rspcb,"Vigyan Nagar, Alwar - RSPCB",Alwar,27.598796,76.63861,128.0,130.6985294117647
+cpcb_moti_doongri_alwar_rspcb,"Moti Doongri, Alwar - RSPCB",Alwar,27.554793,76.611536,124.0,130.6985294117647
+cpcb_rati_talai_banswara_rspcb,"Rati Talai, Banswara - RSPCB",Banswara,23.55519,74.44001,131.0,140.80882352941177
+cpcb_bamboliya_baran_rspcb,"Bamboliya, Baran - RSPCB",Baran,25.106006,76.469948,148.0,97.75
+cpcb_jagamohanpur_keonjhar_ospcb,"Jagamohanpur, Keonjhar - OSPCB",Keonjhar,21.6439,85.599355,96.0,150.81944444444446
+cpcb_nua_sandhakuda_paradeep_ospcb,"Nua Sandhakuda, Paradeep - OSPCB",Paradeep,20.258828,86.665185,246.0,188.23529411764707
+cpcb_divisional_forest_office_rairangpur_ospcb,"Divisional Forest Office, Rairangpur - OSPCB",Rairangpur,22.265816,86.174829,97.0,263.8333333333333
+cpcb_fertilizer_township_rourkela_ospcb,"Fertilizer Township, Rourkela - OSPCB",Rourkela,22.18972222,84.86277778,77.0,157.35294117647058
+cpcb_housing_board_hanumangarh_rspcb,"Housing Board, Hanumangarh - RSPCB",Hanumangarh,29.61075,74.283608,173.0,101.65277777777779
+cpcb_shastri_nagar_jaipur_rspcb,"Shastri Nagar, Jaipur - RSPCB",Jaipur,26.9502929,75.730943,175.0,139.52205882352942
+cpcb_mansarovar_sector_12_jaipur_rspcb,"Mansarovar Sector-12, Jaipur - RSPCB",Jaipur,26.843698,75.766894,221.0,139.52205882352942
+cpcb_sector_2_rourkela_ospcb,"Sector-2, Rourkela - OSPCB",Rourkela,22.245,84.88111111,72.0,157.18055555555551
+cpcb_omc_colony_suakati_ospcb,"OMC Colony, Suakati - OSPCB",Suakati,21.606865,85.510538,179.0,150.81944444444446
+cpcb_raja_ganj_dholpur_rspcb,"Raja Ganj, Dholpur - RSPCB",Dholpur,26.699557,77.898881,77.0,166.04166666666669
+cpcb_bhoiwada_dungarpur_rspcb,"Bhoiwada, Dungarpur - RSPCB",Dungarpur,23.837789,73.714926,97.0,140.44117647058823
+cpcb_cda_area_cuttack_ospcb,"CDA Area, Cuttack - OSPCB",Cuttack,20.48891,85.84768,105.0,250.19444444444446
+cpcb_manali_village_chennai_tnpcb,"Manali Village, Chennai - TNPCB",Chennai,13.1662,80.2584,40.0,59.625
+cpcb_manali_chennai_cpcb,"Manali, Chennai - CPCB",Chennai,13.164544,80.26285,96.0,59.625
+cpcb_velachery_res_area_chennai_cpcb,"Velachery Res. Area, Chennai - CPCB",Chennai,13.0052189,80.2398125,67.0,59.625
+cpcb_kodungaiyur_chennai_tnpcb,"Kodungaiyur, Chennai - TNPCB",Chennai,13.1278,80.2642,52.0,59.625
+cpcb_perungudi_chennai_tnpcb,"Perungudi, Chennai - TNPCB",Chennai,12.9533,80.2357,34.0,58.875
+cpcb_arumbakkam_chennai_tnpcb,"Arumbakkam, Chennai - TNPCB",Chennai,13.0664,80.2112,66.0,59.625
+cpcb_royapuram_chennai_tnpcb,"Royapuram, Chennai - TNPCB",Chennai,13.1036,80.2909,32.0,59.625
+cpcb_anthoni_pillai_nagar_gummidipoondi_tnpcb,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Gummidipoondi,13.4127,80.1081,60.0,53.5
+cpcb_ecil_kapra_hyderabad_tspcb,"ECIL Kapra, Hyderabad - TSPCB",Hyderabad,17.470431,78.566959,66.0,117.27941176470588
+cpcb_mandor_jodhpur_rspcb,"Mandor, Jodhpur - RSPCB",Jodhpur,26.358805,73.047444,118.0,142.46323529411765
+cpcb_jhalamand_jodhpur_rspcb,"Jhalamand, Jodhpur - RSPCB",Jodhpur,26.215415,73.070156,122.0,142.46323529411765
+cpcb_satyawati_vihar_karauli_rspcb,"Satyawati Vihar, Karauli - RSPCB",Karauli,26.506177,77.025989,106.0,137.68382352941177
+cpcb_new_anaj_mandi_khairthal_rspcb,"New Anaj Mandi, Khairthal - RSPCB",Khairthal,27.8015617,76.6365217,273.0,119.85294117647058
+cpcb_dhanmandi_kota_rspcb,"Dhanmandi, Kota - RSPCB",Kota,25.16409,75.858137,181.0,111.94852941176471
+cpcb_shrinath_puram_kota_rspcb,"Shrinath Puram, Kota - RSPCB",Kota,25.14389,75.821256,239.0,111.94852941176471
+cpcb_dhoinda_rajsamand_rspcb,"Dhoinda, Rajsamand - RSPCB",Rajsamand,25.03636,73.883502,90.0,144.3014705882353
+cpcb_sahu_nagar_sawai_madhopur_rspcb,"Sahu Nagar, Sawai Madhopur - RSPCB",Sawai Madhopur,26.031443,76.359327,149.0,126.28676470588235
+cpcb_vedhaynath_colony_sirohi_rspcb,"Vedhaynath Colony, Sirohi - RSPCB",Sirohi,24.885261,72.857549,103.0,152.5735294117647
+cpcb_old_city_sri_ganganagar_rspcb,"Old City, Sri Ganganagar - RSPCB",Sri Ganganagar,29.931624,73.864511,189.0,121.05555555555554
+cpcb_shastri_nagar_tonk_rspcb,"Shastri Nagar, Tonk - RSPCB",Tonk,26.159933,75.780517,211.0,129.0441176470588
+cpcb_ashok_nagar_udaipur_rspcb,"Ashok Nagar, Udaipur - RSPCB",Udaipur,24.5886166,73.6321397,264.0,145.40441176470588
+cpcb_ida_pashamylaram_hyderabad_tspcb,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad,17.5316895,78.218939,31.0,117.27941176470588
+cpcb_somajiguda_hyderabad_tspcb,"Somajiguda, Hyderabad - TSPCB",Hyderabad,17.417094,78.457437,55.0,117.27941176470588
+cpcb_ramachandrapuram_hyderabad_tspcb,"Ramachandrapuram, Hyderabad - TSPCB",Hyderabad,17.528544,78.286195,70.0,117.27941176470588
+cpcb_kompally_municipal_office_hyderabad_tspcb,"Kompally Municipal Office, Hyderabad - TSPCB",Hyderabad,17.544899,78.486949,69.0,117.27941176470588
+cpcb_new_malakpet_hyderabad_tspcb,"New Malakpet, Hyderabad - TSPCB",Hyderabad,17.37206,78.50864,57.0,116.54411764705883
+cpcb_bollaram_industrial_area_hyderabad_tspcb,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,17.518,78.383,74.0,117.27941176470588
+cpcb_sanathnagar_hyderabad_tspcb,"Sanathnagar, Hyderabad - TSPCB",Hyderabad,17.4559458,78.4332152,46.0,117.27941176470588
+cpcb_zoo_park_hyderabad_tspcb,"Zoo Park, Hyderabad - TSPCB",Hyderabad,17.349694,78.451437,71.0,116.54411764705883
+cpcb_bardowali_agartala_tripura_spcb,"Bardowali, Agartala - Tripura SPCB",Agartala,23.8175497,91.2726974,88.0,113.05147058823529
+cpcb_govt_iti_kotputli_rspcb,"Govt ITI, Kotputli-RSPCB",Kotputli,27.701529,76.20681,86.0,136.58088235294116
+cpcb_karni_colony_nagaur_rspcb,"Karni Colony, Nagaur - RSPCB",Nagaur,27.213494,73.734444,232.0,140.99264705882354
+cpcb_indira_colony_vistar_pali_rspcb,"Indira Colony Vistar, Pali - RSPCB",Pali,25.771061,73.340227,107.0,145.77205882352942
+cpcb_pragati_nagar_pratapgarh_rspcb,"Pragati Nagar, Pratapgarh - RSPCB",Pratapgarh,24.041198,74.780702,123.0,134.9264705882353
+cpcb_zero_point_gici_gangtok_sspcb,"Zero Point GICI, Gangtok - SSPCB",Gangtok,27.33853,88.614099,36.0,102.0220588235294
+cpcb_knowledge_park_iii_greater_noida_uppcb,"Knowledge Park-III, Greater Noida - UPPCB",Greater Noida,28.47272,77.482,257.0,319.62820512820514
+cpcb_shiv_nadar_university_greater_noida_uppcb,"Shiv Nadar University, Greater Noida-UPPCB",Greater Noida,28.524866,77.576516,265.0,319.62820512820514
+cpcb_gautam_buddha_university_greater_noida_uppcb,"Gautam Buddha University, Greater Noida-UPPCB",Greater Noida,28.4165,77.52034,268.0,319.62820512820514
+cpcb_knowledge_park_v_greater_noida_uppcb,"Knowledge Park - V, Greater Noida - UPPCB",Greater Noida,28.557054,77.453663,325.0,319.62820512820514
+cpcb_rauni_greater_noida_uppcb,"Rauni, Greater Noida-UPPCB",Greater Noida,28.415872,77.616979,270.0,319.62820512820514
+cpcb_anand_vihar_hapur_uppcb,"Anand Vihar, Hapur - UPPCB",Hapur,28.725645,77.749675,185.0,322.46794871794873
+cpcb_nsi_kalyanpur_kanpur_uppcb,"NSI Kalyanpur, Kanpur - UPPCB",Kanpur,26.509954,80.249612,112.0,311.7916666666667
+cpcb_nehru_nagar_kanpur_uppcb,"Nehru Nagar, Kanpur - UPPCB",Kanpur,26.4703136,80.3229863,149.0,311.7916666666667
+cpcb_manoharpur_agra_uppcb,"Manoharpur, Agra - UPPCB",Agra,27.23711,78.01936,128.0,304.94871794871796
+cpcb_sector_3b_avas_vikas_colony_agra_uppcb,"Sector-3B Avas Vikas Colony, Agra - UPPCB",Agra,27.19412,77.96237,168.0,304.94871794871796
+cpcb_shahjahan_garden_agra_uppcb,"Shahjahan Garden, Agra - UPPCB",Agra,27.169338,78.03582,126.0,304.94871794871796
+cpcb_sanjay_palace_agra_uppcb,"Sanjay Palace, Agra - UPPCB",Agra,27.19865833,78.00598056,199.0,304.94871794871796
+cpcb_atp_colony_anpara_uppcb,"ATP Colony, Anpara - UPPCB",Anpara,24.206626,82.775274,311.0,170.0
+cpcb_sardar_patel_inter_college_baghpat_uppcb,"Sardar Patel Inter College, Baghpat - UPPCB",Baghpat,28.964949,77.278761,229.0,321.71153846153845
+cpcb_civil_lines_bareilly_uppcb,"Civil Lines, Bareilly - UPPCB",Bareilly,28.359581,79.414455,77.0,317.00320512820514
+cpcb_yamunapuram_bulandshahr_uppcb,"Yamunapuram, Bulandshahr - UPPCB",Bulandshahr,28.406963,77.849831,223.0,325.30128205128204
+cpcb_dadupura_fatehpur_sikri_uppcb,"Dadupura, Fatehpur Sikri - UPPCB",Fatehpur Sikri,27.097694,77.671335,102.0,217.44444444444446
+cpcb_vibhab_nagar_firozabad_uppcb,"Vibhab Nagar, Firozabad - UPPCB",Firozabad,27.1594,78.3953,97.0,318.0769230769231
+cpcb_rajanpur_gajraula_uppcb,"Rajanpur, Gajraula - UPPCB",Gajraula,28.829109,78.248796,272.0,331.85897435897436
+cpcb_dasna_dehat_ghaziabad_uppcb,"Dasna Dehat, Ghaziabad-UPPCB",Ghaziabad,28.684514,77.536291,283.0,322.46794871794873
+cpcb_loni_ghaziabad_uppcb,"Loni, Ghaziabad - UPPCB",Ghaziabad,28.757294,77.278792,257.0,321.71153846153845
+cpcb_ved_vihar_loni_ghaziabad_uppcb,"Ved Vihar-Loni, Ghaziabad - UPPCB",Ghaziabad,28.739153,77.273668,377.0,321.71153846153845
+cpcb_new_tehsil_loni_ghaziabad_uppcb,"New Tehsil-Loni, Ghaziabad-UPPCB",Ghaziabad,28.737621,77.311662,303.0,321.71153846153845
+cpcb_indirapuram_ghaziabad_uppcb,"Indirapuram, Ghaziabad - UPPCB",Ghaziabad,28.646233,77.358075,193.0,321.71153846153845
+cpcb_govindpuram_ghaziabad_uppcb,"Govindpuram, Ghaziabad - UPPCB",Ghaziabad,28.694528,77.494705,221.0,322.46794871794873
+cpcb_sanjay_nagar_ghaziabad_uppcb,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad,28.685382,77.453839,241.0,322.46794871794873
+cpcb_madan_mohan_malaviya_university_of_technology_gorakhpur_uppcb,"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",Gorakhpur,26.730136,83.433859,135.0,315.23397435897436
+cpcb_ghodi_bachheda_greater_noida_uppcb,"Ghodi Bachheda, Greater Noida-UPPCB",Greater Noida,28.472822,77.588066,180.0,319.62820512820514
+cpcb_prashant_garden_khora_uppcb,"Prashant Garden, Khora - UPPCB",Khora,28.61119,77.34206,205.0,321.71153846153845
+cpcb_kalindi_kunj_khurja_uppcb,"Kalindi Kunj, Khurja - UPPCB",Khurja,28.2348927,77.8683002,221.0,325.30128205128204
+cpcb_kukrail_picnic_spot_1_lucknow_uppcb,"Kukrail Picnic Spot-1, Lucknow - UPPCB",Lucknow,26.90723,80.98579,92.0,324.74679487179486
+cpcb_pali_dungra_mathura_uppcb,"Pali Dungra, Mathura - UPPCB",Mathura,27.410954,77.550619,68.0,231.74999999999997
+cpcb_miet_college_meerut_uppcb,"MIET College, Meerut - UPPCB",Meerut,28.972677,77.641018,362.0,322.46794871794873
+cpcb_ganga_nagar_meerut_uppcb,"Ganga Nagar, Meerut - UPPCB",Meerut,28.999264,77.7590354,346.0,322.46794871794873
+cpcb_fti_kidwai_nagar_kanpur_uppcb,"FTI Kidwai Nagar, Kanpur - UPPCB",Kanpur,26.428282,80.327067,165.0,311.7916666666667
+cpcb_bhelupur_varanasi_uppcb,"Bhelupur, Varanasi - UPPCB",Varanasi,25.301778,82.996789,251.0,304.9711538461538
+cpcb_chhatikara_vrindavan_uppcb," Chhatikara, Vrindavan - UPPCB",Vrindavan,27.57194,77.62346,130.0,231.74999999999997
+cpcb_omex_eternity_vrindavan_uppcb,"Omex Eternity, Vrindavan - UPPCB",Vrindavan,27.571409,77.655757,100.0,231.74999999999997
+cpcb_doon_university_dehradun_ukpcb,"Doon University, Dehradun - UKPCB",Dehradun,30.269444,78.044167,90.0,178.5694444444444
+cpcb_govt_girls_inter_college_kashipur_ukpcb,"Govt. Girls Inter College, Kashipur - UKPCB",Kashipur,29.2124114,78.9611753,118.0,310.10897435897436
+cpcb_trivenidevi_bhalotia_college_asansol_wbpcb,"Trivenidevi Bhalotia College, Asansol - WBPCB",Asansol,23.616515,87.119133,94.0,283.9861111111111
+cpcb_mahabir_colliery_asansol_wbpcb,"Mahabir Colliery, Asansol - WBPCB",Asansol,23.618183,87.105718,179.0,283.9861111111111
+cpcb_evelyn_lodge_asansol_wbpcb,"Evelyn Lodge, Asansol - WBPCB",Asansol,23.697936,86.944395,140.0,258.4861111111111
+cpcb_sector_4c_shatabdi_nagar_meerut_uppcb,"Sector-4C Shatabdi Nagar, Meerut-UPPCB",Meerut,28.917088,77.664015,315.0,322.46794871794873
+cpcb_transport_nagar_moradabad_uppcb,"Transport Nagar, Moradabad - UPPCB",Moradabad,28.802625,78.753728,167.0,330.8974358974359
+cpcb_buddhi_vihar_moradabad_uppcb,"Buddhi Vihar, Moradabad - UPPCB",Moradabad,28.83526,78.7446,143.0,330.8974358974359
+cpcb_jigar_colony_moradabad_uppcb,"Jigar Colony, Moradabad - UPPCB",Moradabad,28.856664,78.772638,132.0,330.8974358974359
+cpcb_kashiram_nagar_moradabad_uppcb,"Kashiram Nagar, Moradabad - UPPCB",Moradabad,28.849399,78.742362,170.0,330.8974358974359
+cpcb_pcbl_residential_complex_durgapur_wbpcb,"PCBL Residential Complex, Durgapur - WBPCB",Durgapur,23.508764,87.35444,98.0,283.9861111111111
+cpcb_priyambada_housing_estate_haldia_wbpcb,"Priyambada Housing Estate, Haldia - WBPCB",Haldia,22.06047,88.109737,146.0,309.3653846153846
+cpcb_botanical_garden_howrah_wbpcb,"Botanical Garden, Howrah - WBPCB",Howrah,22.554954,88.292568,120.0,317.67628205128204
+cpcb_dasnagar_howrah_wbpcb,"Dasnagar, Howrah - WBPCB",Howrah,22.6025571,88.3105664,167.0,309.59615384615387
+cpcb_ghusuri_howrah_wbpcb,"Ghusuri, Howrah - WBPCB",Howrah,22.611968,88.347422,239.0,309.59615384615387
+cpcb_eco_herbal_park_moradabad_uppcb,"Eco Herbal Park, Moradabad - UPPCB",Moradabad,28.840739,78.697531,200.0,330.8974358974359
+cpcb_new_mandi_muzaffarnagar_uppcb,"New Mandi, Muzaffarnagar - UPPCB",Muzaffarnagar,29.4723508,77.7194031,226.0,326.9935897435897
+cpcb_sector_39_noida_uppcb,"Sector-39, Noida-UPPCB",Noida,28.5721609,77.355669,271.0,315.97115384615387
+cpcb_sector_125_noida_uppcb,"Sector-125, Noida - UPPCB",Noida,28.5447608,77.3231257,254.0,315.97115384615387
+cpcb_asansol_court_area_asansol_wbpcb,"Asansol Court Area, Asansol - WBPCB",Asansol,23.685297,86.945968,140.0,258.4861111111111
+cpcb_svspa_campus_barrackpore_wbpcb,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,22.7605581,88.3617589,94.0,309.59615384615387
+cpcb_womens_college_city_center_durgapur_wbpcb,"Womens College_City Center, Durgapur - WBPCB",Durgapur,23.549395,87.300496,97.0,283.9861111111111
+cpcb_motilal_nehru_nit_prayagraj_uppcb,"Motilal Nehru NIT, Prayagraj - UPPCB",Prayagraj,25.494,81.863,104.0,309.43589743589746
+cpcb_anand_nagar_raebareli_uppcb,"Anand Nagar, Raebareli - UPPCB",Raebareli,26.219512,81.237648,172.0,319.5064102564103
+cpcb_new_tehsil_shamli_uppcb,"New Tehsil, Shamli - UPPCB",Shamli,29.4603683,77.3410291,178.0,311.52564102564105
+cpcb_ardhali_bazar_varanasi_uppcb,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,25.3505986,82.9083074,139.0,304.9711538461538
+cpcb_sector_116_noida_uppcb,"Sector-116, Noida - UPPCB",Noida,28.56923,77.393848,284.0,315.97115384615387
+cpcb_jhunsi_prayagraj_uppcb,"Jhunsi, Prayagraj - UPPCB",Prayagraj,25.425602,81.917152,112.0,309.43589743589746
+cpcb_nagar_nigam_prayagraj_uppcb,"Nagar Nigam, Prayagraj - UPPCB",Prayagraj,25.44919916,81.82735986,117.0,309.43589743589746
+cpcb_victoria_kolkata_wbpcb,"Victoria, Kolkata - WBPCB",Kolkata,22.5448082,88.3403691,196.0,317.67628205128204
+cpcb_sector_143_noida_uppcb,"Sector-143, Noida-UPPCB",Noida,28.505678,77.426785,271.0,319.62820512820514
+cpcb_sector_62_noida_iitm,"Sector-62, Noida - IITM",Noida,28.625115,77.360097,288.0,321.71153846153845
+cpcb_rabindra_sarobar_kolkata_wbpcb,"Rabindra Sarobar, Kolkata - WBPCB",Kolkata,22.51106,88.35142,104.0,317.67628205128204
+cpcb_jadavpur_kolkata_wbpcb,"Jadavpur, Kolkata - WBPCB",Kolkata,22.49929,88.36917,147.0,317.67628205128204
+cpcb_ward_32_bapupara_siliguri_wbpcb,"Ward-32 Bapupara, Siliguri - WBPCB",Siliguri,26.6879226,88.4152495,95.0,103.67647058823529
+cpcb_darshan_nagar_chhapra_bspcb,"Darshan Nagar, Chhapra - BSPCB",Chhapra,25.7808257,84.7446768,119.0,315.3044871794872
+cpcb_lgbi_airport_guwahati_pcba,"LGBI Airport, Guwahati - PCBA",Guwahati,26.10887,91.589544,84.0,90.5
+cpcb_anand_kala_kshetram_rajamahendravaram_appcb,"Anand Kala Kshetram, Rajamahendravaram - APPCB",Rajamahendravaram,16.9872867,81.7363176,77.0,141.72794117647058
+cpcb_new_dm_office_arrah_bspcb,"New DM Office, Arrah - BSPCB",Arrah,25.5626095,84.663264,138.0,315.3044871794872
+cpcb_rajiv_gandhi_park_vijayawada_appcb,"Rajiv Gandhi Park, Vijayawada - APPCB",Vijayawada,16.509717,80.612222,62.0,120.95588235294117
+cpcb_bhatagaon_new_isbt_raipur_cecb,"Bhatagaon New ISBT, Raipur - CECB",Raipur,21.219665,81.630094,80.0,143.13888888888889
+cpcb_pusa_delhi_dpcc,"Pusa, Delhi - DPCC",Delhi,28.636818,77.173597,156.0,321.71153846153845
+cpcb_32bungalows_bhilai_cecb,"32Bungalows, Bhilai - CECB",Bhilai,21.194815,81.31477,65.0,193.02777777777783
+cpcb_najafgarh_delhi_dpcc,"Najafgarh, Delhi - DPCC",Delhi,28.570173,76.933762,151.0,173.81944444444443
+cpcb_anand_vihar_delhi_dpcc,"Anand Vihar, Delhi - DPCC",Delhi,28.647622,77.315809,249.0,321.71153846153845
+cpcb_jharoda_kalan_delhi_dpcc,"Jharoda Kalan, Delhi-DPCC",Delhi,28.645274,76.956375,164.0,256.08333333333337
+cpcb_aya_nagar_delhi_iitm,"Aya Nagar, Delhi - IITM",Delhi,28.4706914,77.1099364,264.0,315.97115384615387
+cpcb_mundka_delhi_dpcc,"Mundka, Delhi - DPCC",Delhi,28.684678,77.076574,239.0,321.71153846153845
+cpcb_nangloi_delhi_dpcc,"Nangloi, Delhi-DPCC",Delhi,28.6835525,77.0742812,260.0,321.71153846153845
+cpcb_major_dhyan_chand_national_stadium_delhi_dpcc,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,28.611281,77.237738,131.0,321.71153846153845
+cpcb_gidc_ankleshwar_gpcb,"GIDC, Ankleshwar - GPCB",Ankleshwar,21.613267,73.010555,153.0,174.81617647058823
+cpcb_sector_10_gandhinagar_gpcb,"Sector-10, Gandhinagar - GPCB",Gandhinagar,23.221714,72.654328,120.0,138.0514705882353
+cpcb_sadanand_nagar_mehsana_nexteng_enviro,"Sadanand Nagar, Mehsana - Nexteng Enviro",Mehsana,23.59315,72.372792,79.0,138.60294117647058
+cpcb_gidc_nandesari_nandesari_ind_association,"GIDC, Nandesari - Nandesari Ind. Association",Nandesari,22.410802,73.097923,70.0,151.83823529411765
+cpcb_mavdi_rajkot_nexteng_enviro,"Mavdi, Rajkot - Nexteng Enviro ",Rajkot,22.248853,70.776774,147.0,160.11029411764707
+cpcb_nathu_colony_ballabgarh_hspcb,"Nathu Colony, Ballabgarh - HSPCB",Ballabgarh,28.3419248,77.319699,372.0,315.97115384615387
+cpcb_h_b_colony_bhiwani_hspcb,"H.B. Colony, Bhiwani - HSPCB",Bhiwani,28.806223,76.141105,233.0,111.02941176470588
+cpcb_mini_secretariat_charkhi_dadri_hspcb,"Mini Secretariat, Charkhi Dadri - HSPCB",Charkhi Dadri,28.593883,76.270653,147.0,107.3529411764706
+cpcb_municipal_corporation_office_dharuhera_hspcb,"Municipal Corporation Office, Dharuhera -  HSPCB",Dharuhera,28.2068,76.7997,222.0,173.81944444444443
+cpcb_sector_11_faridabad_hspcb,"Sector 11, Faridabad - HSPCB",Faridabad,28.376058,77.315741,249.0,315.97115384615387
+cpcb_police_lines_jind_hspcb,"Police Lines, Jind - HSPCB",Jind,29.307814,76.337619,150.0,248.56944444444443
+cpcb_sector_12_karnal_hspcb,"Sector-12, Karnal - HSPCB",Karnal,29.6953,77.0027,188.0,311.52564102564105
+cpcb_bapuji_nagar_bengaluru_kspcb,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,12.951913,77.539784,31.0,66.625
+cpcb_paryavaran_parisar_bhopal_mppcb,"Paryavaran Parisar, Bhopal - MPPCB",Bhopal,23.210494,77.425409,240.0,122.42647058823529
+cpcb_maharaj_bada_gwalior_mppcb,"Maharaj Bada, Gwalior - MPPCB",Gwalior,26.200388,78.147714,204.0,128.125
+cpcb_regional_park_indore_imc,"Regional Park, Indore - IMC",Indore,22.678,75.8559,56.0,130.51470588235293
+cpcb_govindh_bhavan_colony_jabalpur_jmc,"Govindh Bhavan Colony, Jabalpur - JMC",Jabalpur,23.163174,79.973061,91.0,127.38970588235294
+cpcb_gole_bazar_katni_mppcb,"Gole Bazar, Katni - MPPCB",Katni,23.50016,80.23284,138.0,138.23529411764707
+cpcb_udyogamandal_eloor_kerala_pcb,"Udyogamandal, Eloor - Kerala PCB",Eloor,10.073232,76.302765,30.0,118.01470588235294
+cpcb_thavakkara_kannur_kerala_pcb,"Thavakkara, Kannur - Kerala PCB",Kannur,11.875,75.3732,70.0,91.375
+cpcb_khb_colony_karwar_kspcb,"KHB Colony, Karwar - KSPCB",Karwar,14.816666,74.141003,36.0,130.14705882352942
+cpcb_diwator_nagar_koppal_kspcb,"Diwator Nagar, Koppal - KSPCB",Koppal,15.34763,76.181767,57.0,124.81617647058823
+cpcb_vijay_nagar_ramanagara_kspcb,"Vijay Nagar, Ramanagara - KSPCB",Ramanagara,12.733409,77.298051,44.0,84.125
+cpcb_lingaraj_nagar_hubballi_kspcb,"Lingaraj Nagar, Hubballi - KSPCB",Hubballi,15.3714823,75.1160168,63.0,111.3970588235294
+cpcb_chikkaballapur_rural_chikkaballapur_kspcb,"Chikkaballapur Rural, Chikkaballapur - KSPCB",Chikkaballapur,13.428828,77.731418,27.0,67.375
+cpcb_ashta_vinayak_nagar_hingoli_mpcb,"Ashta Vinayak Nagar, Hingoli - MPCB",Hingoli,19.710842,77.151824,137.0,146.13970588235293
+cpcb_khadakpada_kalyan_mpcb,"Khadakpada, Kalyan - MPCB",Kalyan,19.25292,73.142019,167.0,173.16176470588235
+cpcb_mahashweta_nagar_ujjain_mppcb,"Mahashweta Nagar, Ujjain - MPPCB",Ujjain,23.1633321,75.800225,143.0,126.83823529411765
+cpcb_midc_khutala_chandrapur_mpcb,"MIDC Khutala, Chandrapur - MPCB",Chandrapur,19.9775302,79.2337086,184.0,166.91176470588235
+cpcb_sawe_wadi_latur_mpcb,"Sawe Wadi, Latur - MPCB",Latur,18.39963,76.57452,68.0,136.58088235294116
+cpcb_chembur_mumbai_mpcb,"Chembur, Mumbai - MPCB",Mumbai,19.0364585,72.8954371,99.0,251.875
+cpcb_mindspace_malad_west_mumbai_mpcb,"Mindspace-Malad West, Mumbai - MPCB",Mumbai,19.1878657,72.8304069,128.0,251.875
+cpcb_savitribai_phule_pune_university_pune_mpcb,"Savitribai Phule Pune University, Pune - MPCB",Pune,18.547056,73.826908,116.0,164.70588235294116
+cpcb_mahape_navi_mumbai_mpcb,"Mahape, Navi Mumbai - MPCB",Navi Mumbai,19.1135051,73.008978,119.0,173.16176470588235
+cpcb_sector_2e_kalamboli_navi_mumbai_mpcb,"Sector-2E Kalamboli, Navi Mumbai - MPCB",Navi Mumbai,19.02579,73.10297,106.0,173.16176470588235
+cpcb_borivali_east_mumbai_iitm,"Borivali East, Mumbai - IITM",Mumbai,19.23241,72.86895,97.0,251.875
+cpcb_15th_mile_nongthymmai_byrnihat_meghalaya_pcb,"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",Byrnihat,26.079047,91.875185,110.0,92.875
+cpcb_sikulpuikawn_aizawl_mizoram_pcb,"Sikulpuikawn, Aizawl - Mizoram PCB",Aizawl,23.7176342,92.7192841,26.0,70.5
+cpcb_vithalwadi_ulhasnagar_mpcb,"Vithalwadi, Ulhasnagar - MPCB",Ulhasnagar,19.2307571,73.155192,109.0,173.16176470588235
+cpcb_railway_lines_solapur_mpcb_formerly_know_as_solapur_solapur_mpcb,"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",Solapur,17.668924,75.901173,74.0,135.29411764705884
+cpcb_krishna_nagar_bharatpur_rspcb,"Krishna Nagar, Bharatpur - RSPCB",Bharatpur,27.215415,77.50873,200.0,217.44444444444446
+cpcb_riico_ind_area_iii_bhiwadi_rspcb,"RIICO Ind. Area III, Bhiwadi - RSPCB",Bhiwadi,28.194909,76.862296,243.0,119.85294117647058
+cpcb_shyopura_deeg_rspcb,"Shyopura, Deeg-RSPCB",Deeg,27.46701,77.30081,65.0,147.30555555555554
+cpcb_riico_sitapura_jaipur_rspcb,"RIICO Sitapura, Jaipur - RSPCB",Jaipur,26.786682,75.827928,215.0,136.58088235294116
+cpcb_adarsh_nagar_jaipur_rspcb,"Adarsh Nagar, Jaipur - RSPCB",Jaipur,26.902909,75.836858,145.0,136.58088235294116
+cpcb_gandhi_nagar_jaipur_rspcb,"Gandhi Nagar, Jaipur-RSPCB",Jaipur,26.883708,75.802868,132.0,136.58088235294116
+cpcb_golden_temple_amritsar_ppcb,"Golden Temple, Amritsar - PPCB",Amritsar,31.62,74.876512,178.0,323.9230769230769
+cpcb_model_town_patiala_ppcb,"Model Town, Patiala - PPCB",Patiala,30.349388,76.366642,158.0,321.0705128205128
+cpcb_railway_colony_barmer_rspcb,"Railway Colony, Barmer - RSPCB",Barmer,25.747299,71.393989,139.0,149.26470588235293
+cpcb_sector_2_murlipura_jaipur_rspcb,"Sector-2 Murlipura, Jaipur - RSPCB",Jaipur,26.960669,75.771817,170.0,139.52205882352942
+cpcb_dabuna_nayagarh_ospcb,"Dabuna, Nayagarh - OSPCB",Nayagarh,21.847279,85.416905,155.0,188.09722222222223
+cpcb_raghunathpali_rourkela_ospcb,"Raghunathpali, Rourkela - OSPCB",Rourkela,22.220833,84.809444,116.0,157.18055555555551
+cpcb_meelavittan_thoothukudi_tnpcb,"Meelavittan, Thoothukudi - TNPCB",Thoothukudi,8.816428,78.099039,31.0,54.25
+cpcb_nacharam_tsiic_iala_hyderabad_tspcb,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Hyderabad,17.429398,78.569354,50.0,117.27941176470588
+cpcb_nayapura_kota_rspcb,"Nayapura, Kota - RSPCB",Kota,25.196024,75.855668,143.0,111.94852941176471
+cpcb_central_university_hyderabad_tspcb,"Central University, Hyderabad - TSPCB",Hyderabad,17.460103,78.334361,64.0,117.27941176470588
+cpcb_radhakishan_pura_sikar_rspcb,"Radhakishan Pura, Sikar - RSPCB",Sikar,27.608912,75.153302,200.0,137.31617647058823
+cpcb_iith_kandi_hyderabad_tspcb,"IITH Kandi, Hyderabad - TSPCB",Hyderabad,17.585705,78.126199,63.0,129.77941176470588
+cpcb_gaur_yamuna_city_greater_noida_uppcb,"Gaur Yamuna City, Greater Noida-UPPCB",Greater Noida,28.303897,77.562774,186.0,319.62820512820514
+cpcb_shivaji_nagar_jhansi_uppcb,"Shivaji Nagar, Jhansi - UPPCB",Jhansi,25.4547,78.6039,91.0,130.88235294117646
+cpcb_nagla_bhau_firozabad_uppcb,"Nagla Bhau, Firozabad - UPPCB",Firozabad,27.168897,78.37696,145.0,318.0769230769231
+cpcb_shastripuram_agra_uppcb,"Shastripuram, Agra - UPPCB",Agra,27.19862,77.92066,85.0,304.94871794871796
+cpcb_gomti_nagar_lucknow_uppcb,"Gomti Nagar, Lucknow - UPPCB",Lucknow,26.86812,81.005119,90.0,330.74038461538464
+cpcb_lalbagh_lucknow_cpcb,"Lalbagh, Lucknow - CPCB",Lucknow,26.8458805,80.9365541,154.0,324.74679487179486
+cpcb_vasundhara_ghaziabad_uppcb,"Vasundhara, Ghaziabad - UPPCB",Ghaziabad,28.6603346,77.3572563,230.0,321.71153846153845
+cpcb_rohta_agra_uppcb,"Rohta, Agra - UPPCB",Agra,27.106972,78.000111,148.0,304.94871794871796
+cpcb_kendriya_vidyalaya_lucknow_cpcb,"Kendriya Vidyalaya, Lucknow - CPCB",Lucknow,26.906111,80.948222,250.0,324.74679487179486
+cpcb_b_r_ambedkar_university_lucknow_uppcb,"B R Ambedkar University, Lucknow - UPPCB",Lucknow,26.766433,80.927299,112.0,324.74679487179486
+cpcb_indira_nagar_raebareli_ntpc_unchahar," Indira Nagar, Raebareli - NTPC Unchahar",Raebareli,26.207781,81.245571,117.0,319.5064102564103
+cpcb_maldahiya_varanasi_uppcb,"Maldahiya, Varanasi - UPPCB",Varanasi,25.32393,82.99687,149.0,304.9711538461538
+cpcb_iesd_banaras_hindu_university_varanasi_uppcb,"IESD Banaras Hindu University, Varanasi - UPPCB",Varanasi,25.262326,82.995408,156.0,304.9711538461538
+cpcb_sector_150_noida_uppcb,"Sector-150, Noida-UPPCB",Noida,28.433336,77.479508,232.0,319.62820512820514
+cpcb_pallavpuram_phase_2_meerut_uppcb,"Pallavpuram Phase 2, Meerut - UPPCB",Meerut,29.06351,77.709723,258.0,319.2083333333333
+cpcb_sector_110_noida_uppcb,"Sector-110, Noida-UPPCB",Noida,28.538314,77.377366,249.0,315.97115384615387
+cpcb_padmapukur_howrah_wbpcb,"Padmapukur, Howrah - WBPCB",Howrah,22.5687319,88.2797276,127.0,317.67628205128204
+cpcb_belur_math_howrah_wbpcb,"Belur Math, Howrah - WBPCB",Howrah,22.629801,88.352017,188.0,309.59615384615387
+cpcb_rabindra_bharati_university_kolkata_wbpcb,"Rabindra Bharati University, Kolkata - WBPCB",Kolkata,22.627847,88.380669,90.0,309.59615384615387
+cpcb_ballygunge_kolkata_wbpcb,"Ballygunge, Kolkata - WBPCB",Kolkata,22.5367507,88.3638022,139.0,317.67628205128204
+cpcb_bidhannagar_kolkata_wbpcb,"Bidhannagar, Kolkata - WBPCB",Kolkata,22.58157048,88.41002457,105.0,317.67628205128204
+cpcb_commonwealth_sports_complex_delhi_dpcc,"Commonwealth Sports Complex, Delhi - DPCC",Delhi,28.615828,77.271992,236.0,321.71153846153845
+cpcb_chandni_chowk_delhi_iitm,"Chandni Chowk, Delhi - IITM",Delhi,28.656756,77.227234,278.0,321.71153846153845
+cpcb_chitragupta_nagar_siwan_bspcb,"Chitragupta Nagar, Siwan - BSPCB",Siwan,26.2271665,84.3570427,110.0,321.0480769230769
+cpcb_svpi_airport_hansol_ahmedabad_iitm,"SVPI Airport Hansol, Ahmedabad - IITM",Ahmedabad,23.076793,72.627874,156.0,138.0514705882353
+cpcb_nsit_dwarka_delhi_cpcb,"NSIT Dwarka, Delhi - CPCB",Delhi,28.60909,77.0325413,165.0,321.71153846153845
+cpcb_airport_area_indore_imc,"Airport Area, Indore - IMC",Indore,22.7289,75.8076,89.0,130.51470588235293
+cpcb_stuart_hill_madikeri_kspcb,"Stuart Hill, Madikeri - KSPCB",Madikeri,12.415911,75.73505,33.0,83.5
+cpcb_kamble_tarf_birwadi_mahad_mpcb,"Kamble Tarf Birwadi, Mahad - MPCB",Mahad,18.1023399,73.4783687,111.0,193.38235294117646
+cpcb_masoom_colony_parbhani_mpcb,"Masoom Colony, Parbhani - MPCB",Parbhani,19.265594,76.761463,108.0,144.11764705882354
+cpcb_bhumkar_nagar_pimpri_chinchwad_iitm,"Bhumkar Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,18.60577,73.749976,188.0,150.91911764705884
+cpcb_wave_city_ghaziabad_uppcb,"Wave City, Ghaziabad - UPPCB",Ghaziabad,28.646675,77.489049,253.0,322.46794871794873
+cpcb_employment_office_moradabad_uppcb,"Employment Office, Moradabad - UPPCB",Moradabad,28.88528,78.7388,142.0,330.8974358974359
+cpcb_sector_1_noida_uppcb,"Sector-1, Noida - UPPCB",Noida,28.5898,77.3101,169.0,315.97115384615387
+cpcb_talkatora_district_industries_center_lucknow_cpcb,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow,26.83399722,80.8917361,177.0,324.74679487179486
+cpcb_mahishkapur_road_b_zone_durgapur_wbpcb,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,23.567923,87.306843,90.0,283.9861111111111

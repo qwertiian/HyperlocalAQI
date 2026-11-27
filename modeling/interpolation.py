@@ -157,7 +157,7 @@ def evaluate_snapshot(df, hour):
         iw = idw(lat[m], lon[m], z[m], lat[i], lon[i])
         rows.append({"hour": hour, "protocol": "loso", "station_id": df.station_id.iat[i], "y": z[i],
                      "nearest": z[m][d.argmin()], "idw": iw,
-                     "ok_pykrige": okp, "ok_backend": okb if okb is not None else iw,  # server falls back to IDW "ok_backend_sd": np.sqrt(var) if var is not None else np.nan,
+                     "ok_pykrige": okp, "ok_backend": okb if okb is not None else iw, "ok_backend_sd": np.sqrt(var) if var is not None else np.nan,
                      "nn_dist_km": d.min()})
     # spatial-block CV (2-degree blocks)
     blk = (np.floor(lat / 2) * 1000 + np.floor(lon / 2)).astype(int)
