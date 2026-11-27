@@ -1908,10 +1908,11 @@ app.get("/api/aqi/interpolate", async (req, res) => {
       lat, lon, aqi: spot, category: getCategory(spot).category, color: getCategory(spot).color, description: cat.desc,
       measuredAtStation: true,
       dailyMetrics: { dailyAverageAqi: s.aqi, dailyMinAqi: s.dominantMin, dailyMaxAqi: s.dominantMax, category: cat.category, color: cat.color,
-        benchmark: `Official CPCB AQI (24-h averaged sub-indices), updated ${s.lastUpdateIst} IST`, method: "CPCB real-time feed" },
+        benchmark: s.averagingHours ? `CPCB station via OpenAQ relay · ${Math.max(...Object.values(s.averagingHours))}-h average so far · updated ${s.lastUpdateIst} IST` : `Official CPCB AQI (24-h averaged sub-indices), updated ${s.lastUpdateIst} IST`,
+        method: s.averagingHours ? "CPCB via OpenAQ, rolling CPCB averaging" : "CPCB real-time feed" },
       interpolationMethod: "Measured (live CPCB station)",
       kriging: null,
-      pollutants: { pm25: c.pm25, pm10: c.pm10, no2: c.no2, so2: c.so2, o3: c.o3, co: c.co, nh3: c.nh3, basis: "24-h average, derived from CPCB sub-indices" },
+      pollutants: { pm25: c.pm25, pm10: c.pm10, no2: c.no2, so2: c.so2, o3: c.o3, co: c.co, nh3: c.nh3, basis: s.averagingHours ? "rolling average of hourly CPCB values (OpenAQ relay)" : "24-h average, derived from CPCB sub-indices" },
       subIndex: s.subIndex, dominantPollutant: s.dominantPollutant,
       hourlySeries: anchorSeries(liveAir, spot),
       source: s.source,
@@ -2291,7 +2292,7 @@ app.get("/api/aqi/grid", (req, res) => {
     grid: live.getGrid(),
     method: "Ordinary Kriging on live CPCB stations",
     variogram: variogramLabel(),
-    live: { source: st.source, stale: st.stale, feedUpdatedAt: st.feedUpdatedAt, fetchedAt: st.fetchedAt, stationsActive: st.stationsActive, stationsReported: st.stationsReported },
+    live: { source: st.source, sourceLabel: st.sourceLabel, stale: st.stale, feedUpdatedAt: st.feedUpdatedAt, fetchedAt: st.fetchedAt, stationsActive: st.stationsActive, stationsReported: st.stationsReported },
   });
 });
 

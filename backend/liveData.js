@@ -184,6 +184,114 @@ function parseCpcbRecords(records) {
   return stations;
 }
 
+// ------------------------------------------------------------------ fallback source: OpenAQ relay of CPCB
+// data.gov.in (NIC) refuses connections from many non-Indian hosts (e.g. overseas cloud servers).
+// OpenAQ relays the same CPCB CAAQMS stations worldwide. It provides hourly concentrations, so the
+// server keeps a rolling buffer per station and averages it the CPCB way (24 h; 8 h for O3 and CO).
+const OPENAQ_PARAMS = [
+  { id: 2, key: "pm25", toCpcb: (v) => v },            // µg/m³
+  { id: 1, key: "pm10", toCpcb: (v) => v },            // µg/m³
+  { id: 3, key: "o3", toCpcb: (v) => v },              // µg/m³
+  { id: 15, key: "no2", toCpcb: (v) => v * 1.88 },     // ppb → µg/m³ (25 °C, 1 atm)
+  { id: 101, key: "so2", toCpcb: (v) => v * 2.62 },    // ppb → µg/m³
+  { id: 102, key: "co", toCpcb: (v) => v * 0.001145 }, // ppb → mg/m³
+];
+const AVG_HOURS = { pm25: 24, pm10: 24, no2: 24, so2: 24, nh3: 24, o3: 8, co: 8 };
+const OFFICIAL_PROVIDERS = new Set(["CPCB", "caaqm", "data.gov.in"]);
+const oaq = { locations: null, locationsAt: 0, buffer: {} }; // buffer[locId][param] = Map(isoHour -> value)
+
+function getJsonWithHeaders(url, headers, timeoutMs = 30000) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { headers: { "User-Agent": "HyperlocalAQI/2.0", ...headers } }, (res) => {
+      let body = "";
+      res.on("data", (c) => (body += c));
+      res.on("end", () => {
+        if (res.statusCode !== 200) return reject(new Error(`OpenAQ HTTP ${res.statusCode}`));
+        try { resolve({ json: JSON.parse(body), remaining: Number(res.headers["x-ratelimit-remaining"]), reset: Number(res.headers["x-ratelimit-reset"]) }); } catch (e) { reject(e); }
+      });
+    });
+    req.setTimeout(timeoutMs, () => req.destroy(new Error("OpenAQ timeout")));
+    req.on("error", reject);
+  });
+}
+
+async function openaqGet(path, key) {
+  const r = await getJsonWithHeaders(`https://api.openaq.org${path}`, { "X-API-Key": key });
+  // stay well inside the free-tier limit (60 requests / minute)
+  const wait = r.remaining != null && r.remaining < 5 ? (r.reset + 1) * 1000 : 1100;
+  await new Promise((res) => setTimeout(res, wait));
+  return r.json;
+}
+
+async function fetchOpenAQStations(key) {
+  const now = Date.now();
+  if (!oaq.locations || now - oaq.locationsAt > 6 * 3600 * 1000) {
+    const js = await openaqGet("/v3/locations?countries_id=9&limit=1000", key);
+    const locs = {};
+    for (const l of js.results || []) {
+      const provider = (l.provider || {}).name;
+      if (!OFFICIAL_PROVIDERS.has(provider) || !l.coordinates) continue;
+      const name = l.name || `OpenAQ ${l.id}`;
+      const m = /,\s*([^,]+?)\s*-\s*[A-Z][A-Za-z.]*\s*$/.exec(name);
+      locs[l.id] = { name, city: l.locality || (m ? m[1] : "India"), lat: l.coordinates.latitude, lon: l.coordinates.longitude, provider };
+    }
+    oaq.locations = locs; oaq.locationsAt = now;
+  }
+  const cutoff = now - STALE_HOURS * 3600 * 1000;
+  for (const p of OPENAQ_PARAMS) {
+    for (let page = 1; page <= 40; page++) {
+      const js = await openaqGet(`/v3/parameters/${p.id}/latest?limit=1000&page=${page}`, key);
+      const rows = js.results || [];
+      for (const r of rows) {
+        if (!oaq.locations[r.locationsId] || r.value == null || r.value < 0) continue;
+        const t = Date.parse((r.datetime || {}).utc);
+        if (!t || t < cutoff) continue;
+        const hour = new Date(Math.floor(t / 3.6e6) * 3.6e6).toISOString();
+        const b = (oaq.buffer[r.locationsId] = oaq.buffer[r.locationsId] || {});
+        (b[p.key] = b[p.key] || new Map()).set(hour, p.toCpcb(r.value));
+      }
+      if (rows.length < 1000) break;
+    }
+  }
+  // build station objects in the same shape as the data.gov.in parser
+  const stations = [];
+  for (const [id, loc] of Object.entries(oaq.locations)) {
+    const b = oaq.buffer[id];
+    if (!b) continue;
+    const subIdx = {}, subMin = {}, subMax = {}, conc = {}, hoursUsed = {};
+    let last = 0;
+    for (const [k, series] of Object.entries(b)) {
+      for (const h of [...series.keys()]) if (now - Date.parse(h) > 24 * 3600 * 1000) series.delete(h); // keep 24 h
+      const win = [...series.entries()].filter(([h]) => now - Date.parse(h) <= AVG_HOURS[k] * 3600 * 1000);
+      if (!win.length) continue;
+      const vals = win.map(([, v]) => v);
+      const mean = vals.reduce((a, c) => a + c, 0) / vals.length;
+      subIdx[k] = Math.round(subIndex(k, mean));
+      subMin[k] = Math.round(subIndex(k, Math.min(...vals)));
+      subMax[k] = Math.round(subIndex(k, Math.max(...vals)));
+      conc[k] = Number(mean.toFixed(k === "co" ? 2 : 1));
+      hoursUsed[k] = vals.length;
+      last = Math.max(last, ...win.map(([h]) => Date.parse(h)));
+    }
+    const valid = Object.entries(subIdx).filter(([, v]) => v != null && !isNaN(v));
+    if (!valid.length) continue;
+    const hasPm = subIdx.pm25 != null || subIdx.pm10 != null;
+    let aqi = null, dominant = null;
+    if (valid.length >= 3 && hasPm) for (const [k, v] of valid) if (aqi == null || v > aqi) { aqi = v; dominant = k; }
+    const lu = new Date(last + 3.6e6); // OpenAQ stamps the start of the hour
+    stations.push({
+      station_id: "cpcb_" + slug(loc.name), name: loc.name, city: loc.city, state: null, lat: loc.lat, lon: loc.lon,
+      value: aqi, aqi, dominantPollutant: dominant, pollutantsReported: valid.length,
+      subIndex: subIdx, dominantMin: dominant ? subMin[dominant] : null, dominantMax: dominant ? subMax[dominant] : null,
+      concentrations: conc, averagingHours: hoursUsed,
+      lastUpdate: lu.toISOString(),
+      lastUpdateIst: lu.toLocaleString("en-GB", { timeZone: "Asia/Kolkata", hour12: false }).replace(",", ""),
+      source: "CPCB CAAQMS via OpenAQ relay (hourly values, rolling CPCB averaging)",
+    });
+  }
+  return stations;
+}
+
 // ------------------------------------------------------------------ geostatistics
 const DEFAULT_VARIOGRAM = { model: "spherical", nugget: 400, psill: 2000, range: 150, fitted: false, note: "default until first live fit" };
 let VARIOGRAM = { ...DEFAULT_VARIOGRAM };
@@ -361,6 +469,7 @@ const state = {
   stale: true,
   error: null,
   refreshing: false,
+  sourceLabel: null,
 };
 
 let DATA_DIR = null, ARCHIVE_DIR = null, SNAPSHOT_FILE = null;
@@ -373,14 +482,14 @@ function cityMeans(stations) {
   return out;
 }
 
-function archiveSnapshot(stations) {
+function archiveSnapshot(stations, suffix = "") {
   try {
     const fresh = stations.filter((s) => s.lastUpdate);
     if (!fresh.length) return;
     const latest = fresh.map((s) => s.lastUpdate).sort().pop();
     const day = latest.slice(0, 10);
-    const file = path.join(ARCHIVE_DIR, `${day}.csv`);
-    const marker = path.join(ARCHIVE_DIR, ".last_archived");
+    const file = path.join(ARCHIVE_DIR, `${day}${suffix}.csv`);  // OpenAQ-relay rows kept separate from official feed rows
+    const marker = path.join(ARCHIVE_DIR, `.last_archived${suffix}`);
     const last = fs.existsSync(marker) ? fs.readFileSync(marker, "utf8").trim() : "";
     if (last === latest) return; // this hour already archived
     const header = "station_id,name,city,state,lat,lon,last_update_utc,aqi,dominant,pm25_si,pm10_si,no2_si,so2_si,co_si,o3_si,nh3_si\n";
@@ -420,16 +529,33 @@ async function refresh() {
   if (state.refreshing) return;
   state.refreshing = true;
   const key = process.env.DATA_GOV_IN_API_KEY;
+  const oaqKey = process.env.OPENAQ_API_KEY;
+  let stations = null, label = null, errors = [];
   try {
     if (!key) throw new Error("DATA_GOV_IN_API_KEY is not set");
     const records = await fetchAllRecords(key);
     if (!records.length) throw new Error("feed returned no records");
-    const stations = parseCpcbRecords(records);
+    stations = parseCpcbRecords(records);
+    label = "CPCB real-time feed (data.gov.in)";
+  } catch (e) {
+    errors.push(`data.gov.in: ${e.message}`);
+    // Fallback: the same CPCB stations relayed by OpenAQ (reachable from servers outside India)
+    if (oaqKey) {
+      try {
+        stations = await fetchOpenAQStations(oaqKey);
+        if (!stations.filter((s) => s.aqi != null).length) throw new Error("no fresh CPCB stations");
+        label = "CPCB stations via OpenAQ relay";
+      } catch (e2) { errors.push(`OpenAQ: ${e2.message}`); stations = null; }
+    }
+  }
+  try {
+    if (!stations) throw new Error(errors.join(" | "));
     applySnapshot(stations, "live", new Date().toISOString());
-    state.error = null;
-    try { fs.writeFileSync(SNAPSHOT_FILE, JSON.stringify({ fetchedAt: state.fetchedAt, stations }, null, 0)); } catch (e) {}
-    archiveSnapshot(stations);
-    console.log(`[live] ${stations.length} CPCB stations (${state.active.length} active), feed time ${state.feedUpdatedAt}; variogram nugget=${VARIOGRAM.nugget} psill=${VARIOGRAM.psill} range=${VARIOGRAM.range}km; LOSO RMSE OK=${state.cv.ordinaryKriging.rmse} IDW=${state.cv.idw.rmse} NN=${state.cv.nearest.rmse}`);
+    state.sourceLabel = label;
+    state.error = errors.length ? `primary feed unavailable (${errors.join(" | ")}); using ${label}` : null;
+    try { fs.writeFileSync(SNAPSHOT_FILE, JSON.stringify({ fetchedAt: state.fetchedAt, sourceLabel: label, stations }, null, 0)); } catch (e) {}
+    archiveSnapshot(stations, /OpenAQ/.test(label) ? ".openaq" : "");
+    console.log(`[live] ${label}: ${stations.length} stations (${state.active.length} active), feed time ${state.feedUpdatedAt}; variogram nugget=${VARIOGRAM.nugget} psill=${VARIOGRAM.psill} range=${VARIOGRAM.range}km; LOSO RMSE OK=${state.cv.ordinaryKriging.rmse} IDW=${state.cv.idw.rmse} NN=${state.cv.nearest.rmse}`);
   } catch (e) {
     state.error = e.message;
     console.warn("[live] refresh failed:", e.message);
@@ -447,6 +573,7 @@ function loadSnapshotFromDisk() {
       const snap = JSON.parse(fs.readFileSync(f, "utf8"));
       if (snap.stations && snap.stations.length) {
         applySnapshot(snap.stations, "snapshot", snap.fetchedAt);
+        state.sourceLabel = `last saved snapshot (${snap.sourceLabel || "CPCB real-time feed"})`;
         console.warn(`[live] serving last real snapshot from ${snap.fetchedAt} (${path.basename(f)})`);
         return;
       }
@@ -476,6 +603,7 @@ async function ensureReady(timeoutMs = 20000) {
 function status() {
   return {
     source: state.source,
+    sourceLabel: state.sourceLabel || null,
     stale: state.stale,
     error: state.error,
     fetchedAt: state.fetchedAt,

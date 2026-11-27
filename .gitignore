@@ -42,3 +42,9 @@ generate_seminar2_presentation.py
 # Live data runtime files (the hourly CSV archive in data/live/archive/ IS committed: it is the evaluation dataset)
 data/live/latest_snapshot.json
 data/live/archive/.last_archived
+
+# Founder-only operational files (kept locally, not published)
+docs/PHASE_GUIDE.md
+docs/github-actions/
+.env.example
+data/live/archive/*.openaq.csv

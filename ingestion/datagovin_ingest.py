@@ -188,7 +188,7 @@ def archive_csv(stations, archive_dir=ARCHIVE_DIR):
 def load_archive(archive_dir=ARCHIVE_DIR):
     """All archived station-hours as a pandas DataFrame (real CPCB observations only)."""
     import pandas as pd
-    files = sorted(Path(archive_dir).glob("*.csv"))
+    files = sorted(f for f in Path(archive_dir).glob("*.csv") if ".openaq" not in f.name)  # official feed rows only
     if not files:
         return pd.DataFrame(columns=ARCHIVE_FIELDS)
     df = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)

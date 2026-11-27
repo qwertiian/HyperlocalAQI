@@ -2368,7 +2368,7 @@ function updateActiveLocationDirect(st) {
     nearestStation: { name: st.name, city: st.city, distanceKm: 0.0 },
     dailyMetrics: {
       dailyAverageAqi: st.aqi, dailyMinAqi: st.dominantMin, dailyMaxAqi: st.dominantMax,
-      benchmark: `Official CPCB AQI · updated ${st.lastUpdateIst} IST`
+      benchmark: st.averagingHours ? `CPCB station via OpenAQ · ${Math.max(...Object.values(st.averagingHours))}-h average so far · updated ${st.lastUpdateIst} IST` : `Official CPCB AQI · updated ${st.lastUpdateIst} IST`
     }
   };
   currentActiveLocationData = directObj;
@@ -2680,7 +2680,7 @@ async function loadSpatialGrid() {
     const lv = data.live || {};
     const t = lv.feedUpdatedAt ? new Date(lv.feedUpdatedAt).toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }) : "—";
     document.getElementById("sysStatus").textContent = lv.stationsActive
-      ? `${lv.stale ? "⚠️ Last snapshot" : "🟢 Live"} · ${lv.stationsActive} CPCB stations reporting · updated ${t} IST`
+      ? `${lv.stale ? "⚠️ Last snapshot" : "🟢 Live"} · ${lv.stationsActive} CPCB stations · updated ${t} IST${lv.sourceLabel && /OpenAQ/.test(lv.sourceLabel) ? " · via OpenAQ" : ""}`
       : "Live CPCB feed unavailable";
 
     (data.stations || []).forEach(s => {
@@ -2698,7 +2698,7 @@ async function loadSpatialGrid() {
             <div style="font-size:11px; color:#64748b; margin-top:2px;">📍 ${s.city}, ${s.state || ""}</div>
             <div style="font-size:22px; font-weight:800; color:${stColor}; margin-top:6px;">${s.aqi != null ? s.aqi : "—"} <span style="font-size:12px; font-weight:600;">AQI</span></div>
             <div style="font-size:11px; font-weight:700; color:${stColor};">${stCat}${s.dominantPollutant ? ` · dominant ${s.dominantPollutant.toUpperCase().replace("PM25", "PM2.5")}` : ""}</div>
-            <div style="font-size:10px; color:#334155; margin-top:4px;">Sub-indices (24-h avg): ${siRows || "n/a"}</div>
+            <div style="font-size:10px; color:#334155; margin-top:4px;">Sub-indices (${s.averagingHours ? `rolling ${Math.max(...Object.values(s.averagingHours))}-h avg, via OpenAQ` : "24-h avg"}): ${siRows || "n/a"}</div>
             <div style="font-size:10px; color:#94a3b8; margin-top:5px; border-top:1px solid #f1f5f9; padding-top:5px;">📡 CPCB real-time feed · updated ${s.lastUpdateIst || "?"} IST${s.isStale ? " (stale, excluded from interpolation)" : ""}<br/>Click for live analytics →</div>
           </div>`)
         .on("click", async (e) => {
