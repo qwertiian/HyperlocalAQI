@@ -2678,6 +2678,9 @@ async function loadSpatialGrid() {
     });
 
     const lv = data.live || {};
+    // Server just restarted or its data are old: re-check every 30 s instead of waiting 15 min
+    clearTimeout(window._staleRetry);
+    if (lv.stale || !lv.stationsActive) window._staleRetry = setTimeout(() => { loadSpatialGrid(); loadMetrosTicker(); }, 30000);
     const t = lv.feedUpdatedAt ? new Date(lv.feedUpdatedAt).toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }) : "—";
     document.getElementById("sysStatus").textContent = lv.stationsActive
       ? `${lv.stale ? "⚠️ Last snapshot" : "🟢 Live"} · ${lv.stationsActive} CPCB stations · updated ${t} IST${lv.sourceLabel && /OpenAQ/.test(lv.sourceLabel) ? " · via OpenAQ" : ""}`
@@ -3530,6 +3533,32 @@ async function loadInitialLiveLocation() {
   }
 }
 
+// Opt-in relay of the official CPCB feed: data.gov.in allows cross-origin GETs and is reachable from
+// India even when the cloud server is not. Runs only if the server provides a dedicated relay key.
+async function relayOfficialCpcbFeed() {
+  try {
+    const cfg = await (await fetch(`${API_BASE}/config`)).json();
+    if (!cfg.cpcbRelayKey) return false;
+    const st = await (await fetch(`${API_BASE}/live/status`)).json();
+    const ageMin = st.feedUpdatedAt ? (Date.now() - Date.parse(st.feedUpdatedAt)) / 60000 : 1e9;
+    if (/data\.gov\.in/.test(st.sourceLabel || "") && ageMin < 70) return false; // server already has a current official hour
+    const records = [];
+    for (let offset = 0, total = 1; offset < total; offset += 1000) {
+      const url = `https://api.data.gov.in/resource/${cfg.cpcbResource}?api-key=${encodeURIComponent(cfg.cpcbRelayKey)}&format=json&limit=1000&offset=${offset}`;
+      const js = await (await fetch(url)).json();
+      const batch = js.records || [];
+      total = Number(js.total || 0);
+      if (!batch.length) break;
+      batch.forEach(r => records.push({ station: r.station, city: r.city, state: r.state, latitude: r.latitude, longitude: r.longitude,
+        last_update: r.last_update, pollutant_id: r.pollutant_id, min_value: r.min_value, max_value: r.max_value, avg_value: r.avg_value }));
+    }
+    const res = await fetch(`${API_BASE}/live/ingest`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ records }) });
+    const out = await res.json();
+    if (out.accepted) { loadSpatialGrid(); loadMetrosTicker(); loadInitialLiveLocation(); }
+    return !!out.accepted;
+  } catch (e) { console.warn("CPCB relay skipped:", e.message); return false; }
+}
+
 window.onload = () => {
   initMap();
   loadCitiesDirectory();
@@ -3537,6 +3566,8 @@ window.onload = () => {
   loadSpatialGrid();
   // CPCB publishes hourly; the server polls every 15 min — refresh the live layers on the same cadence
   setInterval(() => { loadSpatialGrid(); loadMetrosTicker(); }, 15 * 60 * 1000);
+  relayOfficialCpcbFeed();
+  setInterval(relayOfficialCpcbFeed, 10 * 60 * 1000);
   initChart();
   loadWeather(21.1458, 79.0882, 'Nagpur Base');
   loadInitialLiveLocation();

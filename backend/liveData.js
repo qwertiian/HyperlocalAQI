@@ -102,7 +102,11 @@ async function fetchAllRecords(key, page = 1000) {
     const url = `https://api.data.gov.in/resource/${RESOURCE_ID}?api-key=${encodeURIComponent(key)}&format=json&limit=${page}&offset=${offset}`;
     let json = null, lastErr = null;
     for (let attempt = 0; attempt < 3 && !json; attempt++) {
-      try { json = await getJson(url, 30000); } catch (e) { lastErr = e; await new Promise((r) => setTimeout(r, 3000 * (attempt + 1))); }
+      try { json = await getJson(url, 30000); } catch (e) {
+        lastErr = e;
+        if (/ECONNREFUSED|EHOSTUNREACH|ENETUNREACH|ENOTFOUND/.test(e.message)) break; // blocked network: retrying won't help
+        await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+      }
     }
     if (!json) throw lastErr || new Error("feed unavailable");
     const batch = json.records || [];
@@ -470,6 +474,8 @@ const state = {
   error: null,
   refreshing: false,
   sourceLabel: null,
+  knownStations: null,
+  primaryBlockedUntil: 0,
 };
 
 let DATA_DIR = null, ARCHIVE_DIR = null, SNAPSHOT_FILE = null;
@@ -502,7 +508,13 @@ function archiveSnapshot(stations, suffix = "") {
   } catch (e) { console.warn("[live] archive failed:", e.message); }
 }
 
+function rememberNetwork(stations) {
+  if (!stations.some((s) => s.state)) return; // only official data.gov.in snapshots carry the state field
+  state.knownStations = new Map(stations.map((s) => [s.station_id, { lat: s.lat, lon: s.lon }]));
+}
+
 function applySnapshot(stations, source, fetchedAt) {
+  rememberNetwork(stations);
   const now = Date.now();
   for (const s of stations) {
     s.ageHours = s.lastUpdate ? Number(((now - Date.parse(s.lastUpdate)) / 3.6e6).toFixed(1)) : null;
@@ -533,12 +545,14 @@ async function refresh() {
   let stations = null, label = null, errors = [];
   try {
     if (!key) throw new Error("DATA_GOV_IN_API_KEY is not set");
+    if (state.primaryBlockedUntil && Date.now() < state.primaryBlockedUntil) throw new Error("not reachable from this server (rechecking hourly)");
     const records = await fetchAllRecords(key);
     if (!records.length) throw new Error("feed returned no records");
     stations = parseCpcbRecords(records);
     label = "CPCB real-time feed (data.gov.in)";
   } catch (e) {
     errors.push(`data.gov.in: ${e.message}`);
+    if (/ECONNREFUSED|EHOSTUNREACH|ENETUNREACH|ENOTFOUND/.test(e.message)) state.primaryBlockedUntil = Date.now() + 60 * 60 * 1000;
     // Fallback: the same CPCB stations relayed by OpenAQ (reachable from servers outside India)
     if (oaqKey) {
       try {
@@ -550,6 +564,11 @@ async function refresh() {
   }
   try {
     if (!stations) throw new Error(errors.join(" | "));
+    const newFeed = stations.map((s) => s.lastUpdate).filter(Boolean).sort().pop();
+    if (state.source === "live" && /data\.gov\.in/.test(state.sourceLabel || "") && state.feedUpdatedAt && newFeed && newFeed <= state.feedUpdatedAt) {
+      state.error = `kept fresher official feed (${state.feedUpdatedAt}); fallback data were older (${newFeed})`;
+      return;
+    }
     applySnapshot(stations, "live", new Date().toISOString());
     state.sourceLabel = label;
     state.error = errors.length ? `primary feed unavailable (${errors.join(" | ")}); using ${label}` : null;
@@ -579,6 +598,36 @@ function loadSnapshotFromDisk() {
       }
     } catch (e) {}
   }
+}
+
+/** Official CPCB records relayed by a visitor's browser; validated before use. */
+let lastRelayAt = 0;
+function ingestRelayedRecords(records) {
+  if (!Array.isArray(records) || records.length < 1000) return { accepted: false, reason: "too few records" };
+  if (Date.now() - lastRelayAt < 60 * 1000) return { accepted: false, reason: "a relay was just applied" };
+  const required = ["station", "latitude", "longitude", "pollutant_id", "avg_value", "last_update"];
+  if (!records.every((r) => r && required.every((k) => k in r))) return { accepted: false, reason: "malformed records" };
+  const stations = parseCpcbRecords(records);
+  const valid = stations.filter((s) => s.aqi != null);
+  if (valid.length < 300) return { accepted: false, reason: "too few valid stations" };
+  if (valid.some((s) => s.aqi < 0 || s.aqi > 500)) return { accepted: false, reason: "AQI out of range" };
+  const feed = stations.map((s) => s.lastUpdate).filter(Boolean).sort().pop();
+  const ageH = (Date.now() - Date.parse(feed)) / 3.6e6;
+  if (!feed || ageH < -0.25 || ageH > STALE_HOURS) return { accepted: false, reason: "feed time not current" };
+  if (state.feedUpdatedAt && feed <= state.feedUpdatedAt && /data\.gov\.in/.test(state.sourceLabel || "")) return { accepted: false, reason: "not newer than current data", feedUpdatedAt: state.feedUpdatedAt };
+  const known = state.knownStations;
+  if (known && known.size > 100) {
+    const matched = stations.filter((s) => { const k = known.get(s.station_id); return k && Math.abs(k.lat - s.lat) < 0.01 && Math.abs(k.lon - s.lon) < 0.01; }).length;
+    if (matched / stations.length < 0.7) return { accepted: false, reason: "stations do not match the CPCB network" };
+  }
+  applySnapshot(stations, "live", new Date().toISOString());
+  state.sourceLabel = "CPCB real-time feed (data.gov.in, relayed by browser)";
+  state.error = null;
+  lastRelayAt = Date.now();
+  try { fs.writeFileSync(SNAPSHOT_FILE, JSON.stringify({ fetchedAt: state.fetchedAt, sourceLabel: state.sourceLabel, stations }, null, 0)); } catch (e) {}
+  archiveSnapshot(stations, "");
+  console.log(`[live] relayed official feed accepted: ${stations.length} stations, feed time ${state.feedUpdatedAt}`);
+  return { accepted: true, feedUpdatedAt: state.feedUpdatedAt, stationsActive: state.active.length };
 }
 
 let started = false;
@@ -622,7 +671,7 @@ function status() {
 }
 
 module.exports = {
-  start, refresh, ensureReady, status,
+  start, refresh, ensureReady, status, ingestRelayedRecords,
   getStations: () => state.active,
   getAllStations: () => state.stations,
   getGrid: () => state.grid,

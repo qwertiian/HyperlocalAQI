@@ -29,7 +29,7 @@ const https = require("https");
 
 const app = express();
 app.use(cors());
-app.use(express.json());
+app.use(express.json({ limit: "4mb" }));  // large enough for a relayed CPCB feed
 app.use(express.static(path.join(__dirname, "..", "frontend")));
 
 // Wait (up to 20 s) for the first live CPCB snapshot before serving data endpoints.
@@ -1601,7 +1601,21 @@ app.get("/api/health", (req, res) => res.json({ ok: true, timestamp: new Date().
 app.get("/api/config", (req, res) => {
   res.json({
     cartoApiKey: process.env.CARTO_API_KEY || null,
+    // Opt-in browser relay: only a dedicated, separately issued key may be shared with browsers.
+    // The primary DATA_GOV_IN_API_KEY is never sent to clients.
+    cpcbRelayKey: process.env.DATA_GOV_IN_BROWSER_KEY || null,
+    cpcbResource: "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
   });
+});
+
+// Browser relay of the official CPCB feed (validated in liveData.ingestRelayedRecords)
+const relayHits = new Map();
+app.post("/api/live/ingest", (req, res) => {
+  const ip = (req.headers["x-forwarded-for"] || req.socket.remoteAddress || "").split(",")[0].trim();
+  if (Date.now() - (relayHits.get(ip) || 0) < 2 * 60 * 1000) return res.status(429).json({ accepted: false, reason: "rate limited" });
+  relayHits.set(ip, Date.now());
+  const result = live.ingestRelayedRecords((req.body || {}).records);
+  res.status(result.accepted ? 200 : 202).json(result);
 });
 
 // Live weather from Open-Meteo for any coordinate (completely free, no key)
